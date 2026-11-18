@@ -32,6 +32,34 @@ Goal: Users see when each merchant is scanned next, scan it when they need to, a
 
 <br>
 
+## Prototype
+
+[Open prototype](https://claude.ai/artifact/Q5LghGnmPje2fw5f2x76gJ)
+
+The role switch in the prototype's settings menu exists only in the prototype.
+
+**1. Next scheduled scans and Scan Now**
+
+<img src="../prototype/screenshots/3-01-next-scans-and-scan-now.png" alt="1. Next scheduled scans and Scan Now" width="1442">
+
+**2. Clean scan**
+
+<img src="../prototype/screenshots/3-02-clean-scan.png" alt="2. Clean scan" width="1442">
+
+**3. Services column**
+
+<img src="../prototype/screenshots/3-03-services-column.png" alt="3. Services column" width="1442">
+
+**4. Manual scan started**
+
+<img src="../prototype/screenshots/3-04-scan-started.png" alt="4. Manual scan started" width="422">
+
+**5. Manual scan blocked while a scan is running**
+
+<img src="../prototype/screenshots/3-05-scan-already-running.png" alt="5. Manual scan blocked while a scan is running" width="422">
+
+<br>
+
 ## Feature Behavior
 
 ### Prerequisites
@@ -51,7 +79,7 @@ Goal: Users see when each merchant is scanned next, scan it when they need to, a
 
 **Manual scan**
 
-A user can scan any merchant that is not Rejected or Terminated in the current portfolio.
+A user can scan any merchant that is not Rejected, Terminated, or removed from the current portfolio.
 1. The user starts a manual scan from the merchant page or row.
 2. Atlas starts the scan and confirms that it started.
 - Manual scans have no quota.
