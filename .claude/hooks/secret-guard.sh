@@ -29,7 +29,10 @@ while IFS= read -r p; do
   [[ -n "$p" && -f "$p" ]] && payload_text+=$'\n'"$(cat "$p" 2>/dev/null || true)"
 done < <(hook_file_paths)
 
-[[ -z "${payload_text//[[:space:]]/}" ]] && exit 0
+# Empty-content check via grep. The bash form ${payload_text//[[:space:]]/}
+# runs for minutes under macOS /bin/bash 3.2 on a full-size PRD (about 16KB),
+# which stalled every Edit to those files.
+printf '%s' "$payload_text" | grep -q '[^[:space:]]' || exit 0
 
 token_pattern='(-----BEGIN (RSA |DSA |EC |OPENSSH |PGP )?PRIVATE KEY-----|AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|ghp_[A-Za-z0-9_]{30,}|gho_[A-Za-z0-9_]{30,}|github_pat_[A-Za-z0-9_]{40,}|xox[baprs]-[A-Za-z0-9-]{20,}|sk-[A-Za-z0-9]{32,}|sk-ant-[A-Za-z0-9_-]{20,}|glpat-[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{35}|eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,})'
 assignment_pattern="(api[_-]?key|secret|token|password|passwd|pwd|client[_-]?secret|private[_-]?key|access[_-]?key|bearer)[[:space:]]*[:=][[:space:]]*[\"']?[A-Za-z0-9_./+=-]{20,}"
