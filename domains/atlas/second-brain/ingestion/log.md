@@ -3,6 +3,15 @@
 Append-only. Newest first. One line per ingest/update: what came in, which pages
 were created/updated, which links were drawn.
 
+- **2026-11-19** - Unattributed internal answer on disputes and false
+  positives, pasted by the PM, ingested to domain brain. Stored at
+  `source/2026-11-19-dispute-process-and-false-positive-handling.md`.
+  Created [[finding-disputes]]. Linked to [[merchantview]] (adds 5-day
+  first response to "SLA-backed responses"),
+  [[cross-portfolio-merchant-decision-scope]] (disputes are per merchant),
+  and [[front-site-detection-in-app]]. Added the link on [[merchantview]].
+  No conflicts with existing pages.
+
 - **2026-11-16** - Confluence CATS 4349263873 "FSD Current Detection Logic
   and Integration in Legacy Core and CMP" (Gal Sahar, updated 2026-10-15)
   ingested to domain brain. Stored at

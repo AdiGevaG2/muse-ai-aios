@@ -26,15 +26,18 @@ Goal: [1 sentence: what success looks like.]
 
 <br>
 
+## Key Requirements
+
+1. [One line per thing the feature must do, stated as an outcome, not a step.]
+2. [3-7 items. The step-by-step detail lives in Feature Behavior.]
+
+<br>
+
 ## Prototype
 
 [Open prototype]([hosted link])
 
-**1. [Screen and state]**
-
-![1. Screen and state](../prototype/screenshots/01-[screen].png)
-
-[One captioned screenshot per screen, in flow order, left-aligned under its numbered caption. Omit this section if the feature has no prototype. See `.claude/skills/_shared/prototype-screenshots.md`.]
+[Link only. Screenshots go in the Requirements steps. Omit this section if the feature has no prototype.]
 
 <br>
 
@@ -47,6 +50,10 @@ Goal: [1 sentence: what success looks like.]
 ### Requirements
 
 1. [Numbered happy-path steps, one action per step, ending in the outcome and confirmation.]
+
+   ![1. Screen and state](../prototype/screenshots/01-[screen].png)
+
+2. [Next step. Place a screenshot under the step that shows that screen, left-aligned. Not every step needs one. See `.claude/skills/_shared/prototype-screenshots.md` for capture rules.]
 
 **[Named sub-choice, if the flow branches — e.g. "Option A vs. option B"]**
 - [Option]: [what it does].
