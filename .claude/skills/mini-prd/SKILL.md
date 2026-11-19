@@ -23,14 +23,22 @@ straight to a developer.
 ## Write
 
 - Preserve the template's sections and order: TL;DR, Definitions, Problem and
-  Goal, Prototype, Feature Behavior, Acceptance Criteria, Data, Open Questions /
-  Assumptions.
+  Goal, Key Requirements, Prototype, Feature Behavior, Acceptance Criteria,
+  Data, Open Questions / Assumptions.
+- Key Requirements: a short numbered list of what the feature must do, one
+  line each, so the reader gets the "what" at a glance before the journey.
+  State outcomes, not steps; the step-by-step detail stays in Feature
+  Behavior. Every item must be covered by Feature Behavior and Acceptance
+  Criteria.
 - Prototype: required when `outputs/<feature-name>/prototype/` holds a
-  prototype. An `Open prototype` link plus 4-5 captioned screenshots, captured
-  from the prototype per `../_shared/prototype-screenshots.md`: the entry
-  screen, the main action, one error, the confirmation, and the empty state if
-  the flow has one. Never one per state. Omit the section only when no
-  prototype exists.
+  prototype. The section holds only the `Open prototype` link. Omit the
+  section only when no prototype exists.
+- Screenshots: 4-5, captured from the prototype per
+  `../_shared/prototype-screenshots.md`: the entry screen, the main action,
+  one error, the confirmation, and the empty state if the flow has one. Never
+  one per state. Each sits in Feature Behavior under the Requirements step (or
+  error/empty-state item) that shows that screen, not in the Prototype
+  section.
   Drop "Open Questions / Assumptions" entirely if there is nothing to put in
   it — don't leave it empty with a placeholder. Separate top-level sections
   with a `<br>` line, matching the template.

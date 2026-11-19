@@ -1,20 +1,21 @@
-# Prototype section: link and screenshots
+# Prototype link and journey screenshots
 
 Used by `/prd`, `/mini-prd`, and `/publish`. Applies when the feature has a
 prototype in `outputs/<feature-name>/prototype/`. If none exists, omit the
 Prototype section.
 
-## What the section contains
+## What goes where
 
-1. One link, with the text `Open prototype`, to the hosted prototype.
-2. One screenshot per screen of the flow, in flow order, left-aligned with
-   its caption. Each screenshot has a bold numbered caption naming the screen
-   and its state, e.g.
-   `**2. Lifecycle step, Onboarding selected**`. Include the entry point, every
-   step of the happy path, at least one validation-error state, and the
-   confirmation.
-3. If the prototype has prototype-only controls (demo toggles, simulated
-   states), one line saying they exist only in the prototype.
+1. The Prototype section holds one link, with the text `Open prototype`, to
+   the hosted prototype. No screenshots in it.
+2. If the prototype has prototype-only controls (demo toggles, simulated
+   states), the Prototype section adds one line saying they exist only in the
+   prototype.
+3. Screenshots sit in the user journey steps: each one left-aligned under the
+   step (or error/empty-state item) that shows that screen. In a PRD that is
+   User Journeys; in a mini PRD it is Feature Behavior > Requirements. Cover
+   the entry point, the main action, at least one validation-error state, and
+   the confirmation. Not every step needs one.
 
 Markdown form:
 
@@ -23,9 +24,11 @@ Markdown form:
 
 [Open prototype](<hosted link>)
 
-**1. [Screen and state]**
+...
 
-<img src="../prototype/screenshots/01-<screen>.png" alt="1. Screen and state" width="<image pixel width>">
+1. User opens [screen].
+
+   <img src="../prototype/screenshots/01-<screen>.png" alt="1. Screen and state" width="<image pixel width>">
 ```
 
 **Screenshot format, required for every screenshot in a doc:**

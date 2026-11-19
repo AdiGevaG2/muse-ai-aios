@@ -41,8 +41,9 @@ missing its rationale or does not belong in the PRD — surface which.
 - Direct, concise, verdict first. No hype or invented precision.
 - Keep product behavior in the PRD, not implementation or Figma detail.
 - Prototype section: when `outputs/<feature-name>/prototype/` holds a
-  prototype, add an `Open prototype` link and one captioned screenshot per
-  screen, captured from the prototype per `../_shared/prototype-screenshots.md`.
+  prototype, the section holds only the `Open prototype` link. Screenshots,
+  captured from the prototype per `../_shared/prototype-screenshots.md`, sit
+  in User Journeys under the step that shows each screen.
 - AC as Gherkin: happy paths, failures, permissions, stale/conflicting state,
   empty data, boundaries. Before writing them, run the two-pass exploration in
   `../_shared/scenario-exploration.md`.

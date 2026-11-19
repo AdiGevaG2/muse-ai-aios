@@ -68,7 +68,7 @@ Sessions 3 and 4 each end with a knowledge check.
 - MerchantView, WebShield, and Single Platform keep running for each client until that client moves to Atlas.
 - Do not share a date for retiring the legacy products. No date is committed.
 - Never show the Atlas Internal Training deck to a client. It holds client names, usage numbers, and pain points.
-- For clients, use the Atlas Overview deck without its internal-only migration slides, slides 14 to 16.
+- For clients, use the Atlas Overview deck without its internal-only migration slides, slides 15 to 17.
 - External use of the Atlas Overview deck needs Marketing approval.
 
 ## How We Know It Worked
@@ -90,5 +90,5 @@ Each attendee passes the knowledge check at the end of their role session, sessi
 ## Sources
 
 - Atlas Internal Training deck: https://claude.ai/artifact/TwthVVb2AtJMr86eXCJmgW. Source files are in `outputs/atlas-training-for-csm-and-sales/deck/`. MerchantView usage comes from Looker and Mixpanel, pulled November 17, 2026.
-- Atlas Overview deck: https://claude.ai/artifact/3dH16ncVcV8tmxSGDMTBi7. Source files are in `outputs/atlas-decks/atlas-overview/`, slides 14 to 16 for the roadmap and migration.
+- Atlas Overview deck: https://claude.ai/artifact/3dH16ncVcV8tmxSGDMTBi7. Source files are in `outputs/atlas-decks/atlas-overview/`, slides 15 to 17 for the roadmap and migration.
 - Confluence search on 2026-11-16 found no existing Atlas training or enablement plan.

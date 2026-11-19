@@ -20,6 +20,9 @@ Updated on every ingest.
 - [[cross-portfolio-merchant-decision-scope]] - should Approved, Rejected, or
   Terminated apply org-wide or per portfolio; manager's jurisdiction, vertical,
   and Intuit product-line cases, and the missing identity layer question.
+- [[finding-disputes]] - Support reviews disputes, 5-day first response; bulk
+  dispute max 100 findings, one merchant each, each finding decided alone.
+  Only internal analysts mark false positives; clients dispute or mark No Risk.
 
 ## Entities
 
