@@ -142,6 +142,21 @@ Then [the system handles it safely and shows a clear recovery path]
 
 ### Requirements
 
+- Part 1, [Flow name]: [one line on what this part covers.]
+- Part 2, [Flow name]: [one line, one bullet per part.]
+
+#### Part 1: [Flow name]
+
+1. [Mandatory summary of the flow: numbered happy-path steps, one short line per action, ending in the outcome. Never cut it as duplication.]
+
+**1.1 [Item title]**
+1. [Requirement. Every line under an item title is numbered.]
+2. [Requirement that introduces a list, e.g. "Atlas shows:"]
+   - [Bullets only for sub-lines under a numbered line.]
+
+**1.2 [Item title]**
+1. [Requirement.]
+
 | Area | Requirement |
 | --- | --- |
 | Entry point | [Requirement] |

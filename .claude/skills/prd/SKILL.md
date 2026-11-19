@@ -43,7 +43,25 @@ missing its rationale or does not belong in the PRD — surface which.
 - Prototype section: when `outputs/<feature-name>/prototype/` holds a
   prototype, the section holds only the `Open prototype` link. Screenshots,
   captured from the prototype per `../_shared/prototype-screenshots.md`, sit
-  in User Journeys under the step that shows each screen.
+  in User Journeys under the step that shows each screen, with no caption text
+  above them.
+- Requirements structure: group requirements into parts, one per user flow,
+  under `Part 1: <flow name>` headers (colon, not period), with items labeled
+  `1.1 <title>`, `1.2 <title>`, in the order the user moves through the flow.
+  Never label items "Step N.". Cross-references use the number: "See 1.4."
+  Directly under `### Requirements`, before the first part header, put a
+  bullet list with one bullet per part: `- Part 1, <flow name>: <one line on
+  what it covers>`. Each part header then opens with a numbered summary list
+  of its flow, one short line per action, before the `1.1` items. Both
+  summaries are mandatory: never cut them as duplication, even when a
+  critique flags it. Every line under an item title is numbered (1., 2.).
+  Bullets appear only as sub-lines under a numbered line that introduces
+  them, such as "Atlas shows:".
+- Heading hierarchy, so sizes step down in the preview: `#` title, `##`
+  section, `###` sub-section, `#### Part N: <flow name>`, then each item as a
+  bold line `**1.1 <title>**` with its list on the very next line, no blank
+  line between. Never make an item a heading. Size and spacing come from
+  `.vscode/markdown-headings.css`; never add styling inside the doc.
 - AC as Gherkin: happy paths, failures, permissions, stale/conflicting state,
   empty data, boundaries. Before writing them, run the two-pass exploration in
   `../_shared/scenario-exploration.md`.
