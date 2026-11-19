@@ -1,15 +1,19 @@
 # Existing Merchant Management - 0. Overview
 
+**TL;DR:**
+The terms, statuses, and actions per state that the four Existing Merchant Management mini PRDs share.
+
+<br>
+
 Existing Merchant Management is split into four mini PRDs, one for each user journey. This overview holds what every journey uses: the terms, the statuses, and what a user can do with a merchant in each state. Read it first. The requirements are in the journey PRDs.
 
 <br>
 
-## The Four Journeys
+## The Journeys
 
 | # | Journey | Who | Starts when | Ends when |
 | --- | --- | --- | --- | --- |
-| 1 | Decide on a New Merchant | Risk analyst, risk manager | A merchant is added to a portfolio | The merchant is Approved or Rejected in that portfolio |
-| 2 | Monitor a Merchant | Risk analyst, risk manager | The merchant is Approved | The merchant is Terminated in that portfolio |
+| 1 | Decide on and Monitor a Merchant | Risk analyst, risk manager | The merchant is in a portfolio, sent to Onboarding or Monitoring | The merchant is Rejected or Terminated in that portfolio |
 | 3 | Manage a Merchant Across Portfolios | Risk analyst, risk manager | Another portfolio needs the merchant, or a portfolio no longer needs it | The merchant is added to or removed from the portfolio |
 | 4 | Act Across the Organization as Org Admin | Org admin | The org admin needs to act on a merchant in several portfolios | The change applies in each selected portfolio |
 
@@ -19,12 +23,13 @@ Existing Merchant Management is split into four mini PRDs, one for each user jou
 
 ```
 Added to portfolio
+   -> Awaiting Results                   Journey 1. Atlas sets it until the first scan results arrive.
    -> To Review                          Journey 1
    -> Under Review                       Journey 1
    -> Approved            or  Rejected   Journey 1. A user can change Rejected after confirming.
-   -> Monitoring on                      Journey 2
-   -> New risk finding -> To Review      Journey 2. The analyst reviews the merchant again.
-   -> Terminated                         Journey 2. A user can change Terminated after confirming.
+   -> Monitoring on                      Journey 1
+   -> New risk finding -> To Review      Journey 1. The analyst reviews the merchant again.
+   -> Terminated                         Journey 1. A user can change Terminated after confirming.
 ```
 
 Monitoring can also start before approval: when the merchant is added and sent to Monitoring, or with the Turn On Monitoring link. See Journeys 1 and 2.
@@ -40,7 +45,8 @@ At any point, a user can add the merchant to another portfolio or remove it from
 - **Portfolio user**: a user with access to one or more of the organization's portfolios. They see and act only in those portfolios.
 - **Risk analyst** and **Risk manager**: roles a portfolio user can have. Both can change a merchant's status in the portfolios they have access to.
 - **Org admin**: a user with access to every portfolio in the organization.
-- **Merchant status**: the client's decision on a merchant in one portfolio. The statuses are To Review, Under Review, Approved, Rejected, and Terminated.
+- **Merchant status**: the merchant's status in one portfolio. The statuses are Awaiting Results, To Review, Under Review, Approved, Rejected, and Terminated.
+- **Awaiting Results**: a system status. Atlas sets it when a merchant is added to a portfolio, and keeps it until the first scan results arrive there. Users cannot select it, and cannot change the status while the merchant is Awaiting Results.
 - **New risk finding**: a finding at Low, Medium, High, or Critical risk that a scan of the merchant in one portfolio finds. It belongs to that scan and to that portfolio, including a finding that an earlier scan also found. The risk level decides this, not the severity.
 - **Monitoring**: recurring scans of a merchant in one portfolio, run on the portfolio's schedule for each service.
 - **Service**: a G2 service the merchant is registered for, such as Content Compliance. Each service runs its own scans.
@@ -59,7 +65,8 @@ Each status applies to one portfolio. Changing it in one portfolio does not chan
 
 | Status | Current behavior in Atlas | Proposed behavior | Change |
 | --- | --- | --- | --- |
-| To Review | Default when the merchant has no status in the portfolio. A scan with a risk-increasing finding sets it. | Atlas sets it when the merchant is added to the portfolio, when its Onboarding scan finishes with or without findings, and when an Onboarding scan, scheduled scan, or manual scan in the portfolio finds a new risk finding. Users can select it at any time. | New logic: adding the merchant to a portfolio sets it, and the risk level of a new finding decides. |
+| Awaiting Results | Does not exist. | Atlas sets it when the merchant is added to the portfolio, by Onboarding or Monitoring. It stays until the first scan results arrive in the portfolio. With Onboarding, the scan runs at once. With Monitoring, it runs in the portfolio's next scan cycle. Only Atlas sets it. The status list is disabled, and users cannot select it from another status. | New system status. |
+| To Review | Default when the merchant has no status in the portfolio. A scan with a risk-increasing finding sets it. | Atlas sets it when the first scan results arrive in the portfolio, with or without findings, and when an Onboarding scan, scheduled scan, or manual scan in the portfolio finds a new risk finding. Users can select it at any time. | New logic: the first scan results set it, and the risk level of a new finding decides. |
 | Under Review | Named In Process. | A user selects it to show others in the portfolio that someone is reviewing the merchant. Users can select it at any time. | Renamed from In Process. |
 | Approved | A user selects it. | A user approved the merchant in this portfolio. If monitoring is off there, Atlas asks whether to add the merchant to monitoring. | New logic: approval asks about monitoring. |
 | Rejected | Does not exist. | A user rejected a merchant that was never Approved in this portfolio. Monitoring turns off there. A user can change the status after confirming. Monitoring stays off. | New status. |
@@ -69,6 +76,7 @@ Current behavior sources: Atlas status code, read in this feature's current-stat
 
 **Who can change a status**
 - Risk analysts, risk managers, and the org admin can change a status.
+- No user can change the status while the merchant is Awaiting Results.
 - Risk analysts and risk managers change it in one portfolio at a time.
 - The org admin can also change it in one selected portfolio, or in every portfolio the merchant is associated with. See Journey 4.
 
@@ -80,6 +88,7 @@ The state is the merchant's state in the current portfolio.
 
 | State | Status list shows | Turn On Monitoring link | Manual scan | Remove from portfolio | Scheduled scans |
 | --- | --- | --- | --- | --- | --- |
+| Awaiting Results | Disabled | When monitoring is off | No | When the merchant is in more than one portfolio | When monitoring is on |
 | To Review or Under Review, never Approved in this portfolio | To Review, Under Review, Approved, Rejected | When monitoring is off | Yes | When the merchant is in more than one portfolio | When monitoring is on |
 | To Review, Under Review, or Approved, Approved before in this portfolio | To Review, Under Review, Approved, Terminated | When monitoring is off | Yes | When the merchant is in more than one portfolio | When monitoring is on |
 | Rejected or Terminated | To Review, Under Review, Approved, after a confirmation | No | No | When the merchant is in more than one portfolio | None |
@@ -87,7 +96,7 @@ The state is the merchant's state in the current portfolio.
 | Inactive | No status list | No | No | No | None |
 
 - A user can change a Rejected or Terminated merchant's status after a confirmation. Monitoring stays off until a user turns it on with the Turn On Monitoring link. See Journeys 1 and 2.
-- A user can also add a Rejected or Terminated merchant to that portfolio again by single add or bulk upload. Its status there becomes To Review. See Journey 1.
+- A user can also add a Rejected or Terminated merchant to that portfolio again by single add or bulk upload. Its status there becomes Awaiting Results, then To Review when the first scan results arrive. See Journey 1.
 - To work with a removed merchant again in a portfolio, a user adds it with Add to portfolio. See Journey 3.
 - Deactivate merchant shows to the org admin only, in every status, until the merchant is Inactive. It makes the merchant Inactive in every portfolio. See Journey 4.
 
@@ -108,6 +117,7 @@ The state is the merchant's state in the current portfolio.
 | --- | --- |
 | Merchant rejected | Journey 1 |
 | Merchant terminated | Journey 2 |
+
 <br>
 
 ## Open Questions / Assumptions

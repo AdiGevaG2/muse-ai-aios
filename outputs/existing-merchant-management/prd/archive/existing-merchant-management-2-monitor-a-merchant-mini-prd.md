@@ -1,13 +1,22 @@
 # Existing Merchant Management - 2. Monitor a Merchant - Mini PRD
 
 **TL;DR:**
-After approval, the analyst adds the merchant to monitoring in the current portfolio. Atlas scans it on the portfolio's schedule and shows when it scans next. A scan with a risk finding sets the merchant back to To Review. The analyst can scan it now, and can terminate it in the portfolio.
+Users monitor an approved merchant in one portfolio: they turn Monitoring on, see the next scan date, scan on demand, review the merchant again after a new risk finding, and terminate it there.
 
 <br>
 
 ## Definitions
 
-Terms, statuses, and the actions available in each state are in the Overview.
+- **Merchant**: a business in the client's organization, identified by its client merchant key. A merchant can be associated with one or more portfolios. A merchant removed from a portfolio is not associated with it. Its details, such as legal name and URL, are the same in every portfolio. Its status and monitoring are set separately in each portfolio.
+- **Portfolio**: a group of the client's merchants. A client can have several portfolios.
+- **Org admin**: a user with access to every portfolio in the organization.
+- **Merchant status**: the merchant's status in one portfolio. The statuses are Awaiting Results, To Review, Under Review, Approved, Rejected, and Terminated.
+- **Awaiting Results**: a system status. Atlas sets it when a merchant is added to a portfolio, and keeps it until the first scan results arrive there. Users cannot select it, and cannot change the status while the merchant is Awaiting Results.
+- **Service**: a G2 service the merchant is registered for, such as Content Compliance. Each service runs its own scans.
+- **Monitoring**: recurring scans of a merchant in one portfolio, run on the portfolio's schedule for each service.
+- **Scheduled scan**: a scan Monitoring runs for one service on the portfolio's schedule.
+- **Manual scan**: a scan a user starts with Scan now, outside the schedule.
+- **New risk finding**: a finding at Low, Medium, High, or Critical risk that a scan of the merchant in one portfolio finds. It belongs to that scan and to that portfolio, including a finding that an earlier scan also found. The risk level decides this, not the severity.
 
 <br>
 
@@ -25,47 +34,25 @@ Goal: Users choose whether each approved merchant is monitored in their portfoli
 
 <br>
 
-## The Journey
+## Key Requirements
 
-1. After an approval, Atlas asks whether to add the merchant to monitoring in the current portfolio.
-2. The analyst selects Add to monitoring. Monitoring turns on in the current portfolio.
-3. If the analyst skipped this, they turn on monitoring later with the Turn On Monitoring link.
-4. The merchant shows the date of the next scheduled scan for each service.
-5. The analyst can scan the merchant now.
-6. A scan with a new risk finding sets the status to To Review. The analyst reviews the merchant again.
-7. When the portfolio stops working with the merchant, the analyst terminates it there. Monitoring turns off there. Atlas emails the org admin.
+1. Users can turn on monitoring after approval or later from the merchant page.
+2. The merchant page shows the next scan date for each service.
+3. Users can scan a merchant now, outside the schedule.
+4. A scan with a new risk sets the merchant back to To Review.
+5. Terminating stops monitoring in that portfolio and emails the org admin.
 
 <br>
 
 ## Prototype
 
-Prototypes: [Review and decide](https://claude.ai/artifact/Qnp3LHzsJHEtwJUmcmLZtq), [Portfolio assignment and monitoring](https://claude.ai/artifact/LsZrgU3Gfy8S3SG5BGw6VF), [Scan visibility and manual scans](https://claude.ai/artifact/Q5LghGnmPje2fw5f2x76gJ)
+[Open prototype: Review and decide](https://claude.ai/artifact/Qnp3LHzsJHEtwJUmcmLZtq)
+
+[Open prototype: Portfolio assignment and monitoring](https://claude.ai/artifact/LsZrgU3Gfy8S3SG5BGw6VF)
+
+[Open prototype: Scan visibility and manual scans](https://claude.ai/artifact/Q5LghGnmPje2fw5f2x76gJ)
 
 The role switch in the prototype's settings menu exists only in the prototype. The prototype still shows a monitoring modal with a list of portfolios. That modal no longer applies: monitoring turns on in the current portfolio only.
-
-**1. Monitoring question after approval, step 1**
-
-<img src="../prototype/screenshots/1-02-monitoring-question.png" alt="1. Monitoring question after approval" width="482">
-
-**2. Turn On Monitoring link, step 3**
-
-<img src="../prototype/screenshots/2-02-turn-on-monitoring-link.png" alt="2. Turn On Monitoring link" width="1442">
-
-**3. Next scheduled scans and Scan Now, steps 4 and 5**
-
-<img src="../prototype/screenshots/3-01-next-scans-and-scan-now.png" alt="3. Next scheduled scans and Scan Now" width="1442">
-
-**4. Manual scan started, step 5**
-
-<img src="../prototype/screenshots/3-04-scan-started.png" alt="4. Manual scan started" width="422">
-
-**5. Manual scan blocked while a scan is running, step 5**
-
-<img src="../prototype/screenshots/3-05-scan-already-running.png" alt="5. Manual scan blocked while a scan is running" width="422">
-
-**6. Terminate warning with notes, step 7**
-
-<img src="../prototype/screenshots/1-03-terminate-with-notes.png" alt="6. Terminate warning with notes" width="482">
 
 <br>
 
@@ -77,6 +64,14 @@ The role switch in the prototype's settings menu exists only in the prototype. T
 
 ### Requirements
 
+1. After an approval, Atlas asks whether to add the merchant to monitoring in the current portfolio.
+2. The analyst selects Add to monitoring. Monitoring turns on in the current portfolio.
+3. If the analyst skipped this, the analyst turns on monitoring later with the Turn On Monitoring link.
+4. The merchant shows the date of the next scheduled scan for each service.
+5. The analyst can scan the merchant now.
+6. A scan with a new risk finding sets the status to To Review. The analyst reviews the merchant again.
+7. When the portfolio stops working with the merchant, the analyst terminates it there. Monitoring turns off there. Atlas emails the org admin.
+
 **Steps 1 and 2. Monitoring question**
 
 After a user approves a merchant whose monitoring is off in the current portfolio, Atlas asks about monitoring in the current portfolio only. The user does not choose portfolios. What Atlas shows depends on whether the current portfolio has monitoring services.
@@ -85,6 +80,10 @@ When the current portfolio has monitoring services, Atlas shows:
 - Heading: "Add [merchant name] to monitoring?"
 - Message: "[Merchant name] is Approved. Monitoring scans this merchant on a schedule and notifies you when a new risk finding appears."
 - The buttons Add to monitoring and Not now.
+
+**1. Monitoring question after approval**
+
+<img src="../prototype/screenshots/1-02-monitoring-question.png" alt="1. Monitoring question after approval" width="482">
 
 When the user selects Add to monitoring:
 1. Monitoring turns on in the current portfolio, and its schedule starts.
@@ -102,22 +101,29 @@ When the current portfolio has no monitoring services, Atlas shows:
 Add merchant to a different portfolio opens the Add to portfolio modal, described in Journey 3. Go back closes the message. In both cases, the merchant stays Approved with monitoring off in the current portfolio.
 
 **Step 3. Turn On Monitoring link**
-- When monitoring is off, the status is To Review, Under Review, or Approved, and the merchant is not removed from the current portfolio, the merchant page shows a Turn On Monitoring link next to the Monitoring off label.
+- When monitoring is off, the status is Awaiting Results, To Review, Under Review, or Approved, and the merchant is not removed from the current portfolio, the merchant page shows a Turn On Monitoring link next to the Monitoring off label.
 - The link does not show when monitoring is on, or when the status is Rejected or Terminated.
 - The link shows the same message as Steps 1 and 2, for the current portfolio, without the sentence "[Merchant name] is Approved." When the current portfolio has monitoring services, the message is "Monitoring scans this merchant on a schedule and notifies you when a new risk finding appears."
 - Turning on monitoring from the link does not change the status.
+
+**2. Turn On Monitoring link**
+
+<img src="../prototype/screenshots/2-02-turn-on-monitoring-link.png" alt="2. Turn On Monitoring link" width="1442">
 
 **Step 4. Next scheduled scan**
 - When monitoring is on, the merchant shows the date of the next scheduled scan for each service in the current portfolio.
 - When monitoring is off, it shows no date.
 
+**3. Next scheduled scans and Scan Now**
+
+<img src="../prototype/screenshots/3-01-next-scans-and-scan-now.png" alt="3. Next scheduled scans and Scan Now" width="1442">
+
 **Step 5. Manual scan**
 
-A user can scan any merchant that is not Rejected, Terminated, or removed from the current portfolio.
+A user can scan any merchant that is not Awaiting Results, Rejected, Terminated, or removed from the current portfolio.
 1. The user starts a manual scan with Scan now, from the merchant page or row.
 2. Atlas starts the scan and confirms that it started.
 - Manual scans have no quota.
-- When any scan, manual or scheduled, is running on a merchant, a manual scan of it is blocked. Atlas shows "A scan is already running for this merchant."
 
 **Step 6. Status after a later scan**
 - A scheduled scan or manual scan that finds a new risk finding sets the status to To Review in the portfolio where it ran. This includes a finding that an earlier scan also found.
@@ -137,6 +143,11 @@ A user can scan any merchant that is not Rejected, Terminated, or removed from t
    - Monitoring turns off in this portfolio, and no more scans run here.
    - A user can change the status later, after a confirmation.
    - The merchant's status in its other portfolios does not change.
+
+   **4. Terminate warning with notes**
+
+   <img src="../prototype/screenshots/1-03-terminate-with-notes.png" alt="4. Terminate warning with notes" width="482">
+
 3. The user selects Terminate merchant.
 4. The status changes to Terminated, and monitoring turns off, in the current portfolio. No scheduled scan runs there, and users cannot start a manual scan there.
 5. Atlas sends an email.
@@ -152,6 +163,12 @@ A user can scan any merchant that is not Rejected, Terminated, or removed from t
 - If the user selects Go back, nothing changes.
 - A user can also add it to that portfolio again by single add or bulk upload. See Journey 1.
 
+**Keep the termination record**
+- Changing a Terminated status does not overwrite or delete the termination. The client ended its relationship with the merchant, and that record stays for monitoring and resolution history, including MMP reporting.
+- The Activity Log keeps the termination as its own entry: the portfolio, the user, the date and time, and the notes.
+- The Activity Log records the change from Terminated as a new entry: the portfolio, the previous status, the new status, the user, and the date and time.
+- No user can edit or delete either entry.
+
 **Email**
 - Atlas sends an email when a merchant is Terminated. The email goes to the org admin only.
 - Subject: "[Merchant name] was terminated in [portfolio names]"
@@ -161,6 +178,13 @@ A user can scan any merchant that is not Rejected, Terminated, or removed from t
   - "Changed by: [user name]"
   - "Date: [date]"
   - "Notes: [notes]". This line shows only when the user entered notes.
+
+**Errors**
+1. A manual scan of a merchant with a manual or scheduled scan running is blocked, and Atlas shows "A scan is already running for this merchant."
+
+   **5. Manual scan blocked while a scan is running**
+
+   <img src="../prototype/screenshots/3-05-scan-already-running.png" alt="5. Manual scan blocked while a scan is running" width="422">
 
 <br>
 
@@ -206,6 +230,12 @@ A user can scan any merchant that is not Rejected, Terminated, or removed from t
 - When a user opens the merchant in portfolio A
 - Then manual scan is unavailable
 
+**Scenario: No manual scan while Awaiting Results**
+- Given a merchant that is Awaiting Results in portfolio A, with monitoring off
+- When a user opens the merchant in portfolio A
+- Then manual scan is unavailable
+- And the Turn On Monitoring link and Remove from portfolio are available
+
 **Scenario: Manual scan blocked during a running scan**
 - Given a merchant with a scheduled scan running
 - When a user starts a manual scan of it
@@ -243,6 +273,7 @@ A user can scan any merchant that is not Rejected, Terminated, or removed from t
 - When a user in portfolio A selects To Review and then Change status
 - Then it is To Review in portfolio A, and monitoring stays off
 - And the merchant page shows the Turn On Monitoring link next to the Monitoring off label
+- And the Activity Log shows the termination entry, with its user, date and time, and notes, and a new entry for the change from Terminated to To Review, with its user and date and time
 
 **Scenario: Termination email goes to the org admin only**
 - Given a merchant in portfolio A, and user X with access to portfolio A
@@ -265,7 +296,8 @@ Owner: @doron.muravnik@g2risksolutions.com
 **Recorded data**
 - The user who added each merchant to Monitoring.
 - For each manual scan: the merchant, the portfolio, the user, and the date.
-- For each termination: the portfolios and the notes.
+- For each termination: the portfolios, the user, the date and time, and the notes.
+- For each change from Terminated: the portfolio, the new status, the user, and the date and time.
 
 <br>
 
