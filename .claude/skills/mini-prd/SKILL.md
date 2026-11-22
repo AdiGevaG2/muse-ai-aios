@@ -91,6 +91,14 @@ straight to a developer.
   labeled items: **Why we need it**, **Value for the client**, and **Why now**.
   Source each from the README, brains, or tickets; if "why now" is unknown,
   omit that line and add it to Open Questions.
+- Keep Problem and Goal short (approved 2026-11-22): the problem in at most 3
+  short sentences, one per pain; the goal in one sentence; Why we need it and
+  Value for the client in 1-2 sentences each. No examples, lists of client
+  types, or restated requirements in this section.
+- Never frame Problem, Goal, or Why we need it around MerchantView ("Atlas
+  replaces MerchantView", "match MerchantView"). Atlas is not a MerchantView
+  parity build. State the client need directly. MerchantView behavior may
+  appear only as current-behavior evidence.
 - Length: 1-2 pages of text plus screenshots. Short does not mean cutting
   required sections or folding acceptance criteria into one-liners.
 - Errors: numbered list, each item one sentence — condition, then result
@@ -139,3 +147,17 @@ in parallel. Apply fixes, then
 recapture only the screenshots the fixes changed.
 
 After writing, report the artifact and any open items, then stop.
+
+## Confluence page layout
+
+When a mini PRD is saved to Confluence, render the requirements this way
+(approved on the Merchant Status and Monitoring per Portfolio page, 2026-11-20):
+
+- Part summary lists under each `Part N` heading stay real numbered lists.
+- Each subsection header (`1.1 Title`) is a bold paragraph indented one level
+  (`<p style="margin-left: 30px"><strong>1.1 Title</strong></p>`).
+- The numbered steps and any intro text under that header sit at the same
+  indent as the header (`margin-left: 30px`), with typed numbers ("1. ...").
+  Confluence cannot indent a real list, so these are paragraphs, not `<ol>`.
+- Bullets inside a step go one level deeper (`margin-left: 60px`, "• ...").
+- Every update sends the full page body, and the page keeps its parent page.
