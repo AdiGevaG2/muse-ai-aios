@@ -1,5 +1,6 @@
 ---
 name: publish
+model: sonnet
 description: Publish the PRD to Confluence and create Jira work items (Initiative/Milestone/Epic/Story/Bug/Subtask). Use when the user says "publish to Confluence", "create the Jira tickets", or "push to Jira". Approval-gated — shows a diff, writes only on approval.
 ---
 
@@ -43,10 +44,10 @@ and skip the rest cleanly — the PM may want Confluence without touching Jira.
    as page files embedded with `<ac:image>` — inline SVG does not work here.
    If the source artifact has a Figma link, embed it as a Figma embed card, not
    plain text — see `references/jira-confluence.md`.
-   If the source artifact has a Prototype section, upload its screenshots as
-   attachments, embed them inline left-aligned under their captions, and link
-   `Open prototype` to the hosted
-   copy — see `../_shared/prototype-screenshots.md`.
+   If the source artifact has a Prototype section, link `Open prototype` to
+   the hosted copy. Upload the journey screenshots as attachments and embed
+   each inline, left-aligned, under the journey step it sits under in the
+   source — see `../_shared/prototype-screenshots.md`.
    **Audit comments before any overwrite diff** (see
    `references/jira-confluence.md`): preserve comments whose referenced text is
    unchanged; if commented text will be deleted or amended, keep the original

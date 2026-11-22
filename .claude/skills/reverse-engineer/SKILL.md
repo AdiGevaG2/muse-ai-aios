@@ -1,5 +1,6 @@
 ---
 name: reverse-engineer
+model: sonnet
 description: Turn targeted legacy or current code into concise, source-cited product behavior evidence. Use for "reverse engineer", "analyze existing behavior", "what does this system do", or when implementation evidence is needed before discovery, PRD, spec, or validation.
 ---
 

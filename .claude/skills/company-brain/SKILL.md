@@ -1,5 +1,6 @@
 ---
 name: company-brain
+model: sonnet
 description: 'Route a question to the right repo, Confluence space, or Jira project across the evercompliant org, and trace why a line of code exists. Use when asked "which repo does X live in", "who owns X", "where is X implemented", "where is X documented", "why is this code like this", "what ticket caused this", "who wrote this and why", or when a question spans repos that are not checked out locally.'
 ---
 

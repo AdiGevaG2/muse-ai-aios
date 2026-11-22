@@ -1,5 +1,6 @@
 ---
 name: client-meeting-summary
+model: sonnet
 description: Write a client-facing meeting summary to send to a client after a meeting. Use when the user says "meeting summary for <client>", "write a summary to send to <client>", "recap email for the client", "follow-up after the client meeting". Not the internal leadership summary, which carries usage data and internal assessments.
 ---
 

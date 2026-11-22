@@ -1,0 +1,157 @@
+WEBHOOK: scanCompleted - proposed descriptions only (no field, required or enum
+changes)
+
+Sent to your HTTPS endpoint when G2 completes a scan of a merchant in one of
+your portfolios.
+
+What it contains depends on your client configuration, set by G2:
+- Merchant only: merchant identifiers and risk.
+- Stores: the above, plus each store's URL and risk.
+- Full: the above, plus each store's new findings and their evidence.
+A missing field means your configuration excludes that detail. An empty array
+means there are no stores or no new findings.
+
+A finding is in the callback when this scan found it for the first time, or
+added evidence to it. Each finding carries only the evidence this scan added or
+updated. Use List a merchant's findings for full history.
+
+To act on a finding, set its review status with portfolioId, merchantId, the
+store's id and the finding's category.
+
+Respond with any 2XX. A retried delivery has the same callbackId and payload, so
+use callbackId to drop duplicates.
+
+No callback is sent for a merchant whose monitoring is paused or terminated.
+
+== ScanCompletedCallback ==
+Schema: Sent when G2 completes a merchant's scan. The detail it contains depends
+on your client configuration.
++----------------------------+-----+-------------------------------------------+
+| Field                      | Req | Description                               |
++----------------------------+-----+-------------------------------------------+
+| callbackId                 | Yes | ID of this callback. A retried delivery   |
+|                            |     | keeps the same ID; use it to drop         |
+|                            |     | duplicates.                               |
++----------------------------+-----+-------------------------------------------+
+| type                       | Yes | MERCHANT_SCAN_COMPLETED: the scan         |
+|                            |     | finished. Ignore types you do not know;   |
+|                            |     | new ones may be added.                    |
++----------------------------+-----+-------------------------------------------+
+| productType                | Yes | Product the scan ran for: ONBOARDING or   |
+|                            |     | MONITORING. Ignore values you do not      |
+|                            |     | know.                                     |
++----------------------------+-----+-------------------------------------------+
+| timestamp                  | Yes | When G2 created this callback. A retried  |
+|                            |     | delivery keeps the same value.            |
++----------------------------+-----+-------------------------------------------+
+| portfolioId                | Yes | Portfolio ID, as in the API.              |
++----------------------------+-----+-------------------------------------------+
+| merchantId                 | Yes | Merchant ID, as in the API.               |
++----------------------------+-----+-------------------------------------------+
+| clientMerchantKey          | No  | Your ID for the merchant, sent when you   |
+|                            |     | created it.                               |
++----------------------------+-----+-------------------------------------------+
+| risk                       | No  | The merchant's risk in this portfolio     |
+|                            |     | when G2 created the callback, from G2's   |
+|                            |     | findings and your decisions on them. Same |
+|                            |     | value as Get a merchant in the portfolio. |
+|                            |     | Absent until G2 has scored the merchant.  |
++----------------------------+-----+-------------------------------------------+
+| stores                     | No  | Stores this scan covered. Omitted when    |
+|                            |     | your configuration excludes store detail. |
+|                            |     | An empty array means the scan covered no  |
+|                            |     | stores.                                   |
++----------------------------+-----+-------------------------------------------+
+
+== CallbackStore ==
+Schema: A store this scan covered, with its risk and, at full detail, its new
+findings.
++----------------------------+-----+-------------------------------------------+
+| Field                      | Req | Description                               |
++----------------------------+-----+-------------------------------------------+
+| id                         | Yes | Store ID, as in the API.                  |
++----------------------------+-----+-------------------------------------------+
+| storeUrl                   | Yes | Store URL.                                |
++----------------------------+-----+-------------------------------------------+
+| risk                       | Yes | The store's risk after your portfolio's   |
+|                            |     | risk rules and your decisions on its      |
+|                            |     | findings.                                 |
++----------------------------+-----+-------------------------------------------+
+| graphConnectedStore        | Yes | true for a store G2 discovered through    |
+|                            |     | graph connections; false for a store you  |
+|                            |     | reported.                                 |
++----------------------------+-----+-------------------------------------------+
+| graphConnectedStoreIgnored | Yes | true when the store does not count toward |
+|                            |     | the merchant's risk, so your team can     |
+|                            |     | usually skip its findings. Always false   |
+|                            |     | for a store you reported.                 |
++----------------------------+-----+-------------------------------------------+
+| findings                   | No  | Findings this scan found for the first    |
+|                            |     | time or added evidence to. Omitted on     |
+|                            |     | every store when your configuration       |
+|                            |     | excludes findings. An empty array means   |
+|                            |     | this store has no new or changed          |
+|                            |     | findings.                                 |
++----------------------------+-----+-------------------------------------------+
+
+== CallbackFinding ==
+Schema: A finding on the parent store that this scan found or added evidence to.
+A finding is a risk category on a store, not a single detection.
++----------------------------+-----+-------------------------------------------+
+| Field                      | Req | Description                               |
++----------------------------+-----+-------------------------------------------+
+| category                   | Yes | The finding's risk category. Together     |
+|                            |     | with the parent store's id, it identifies |
+|                            |     | the finding.                              |
++----------------------------+-----+-------------------------------------------+
+| categoryName               | No  | Category name, for display.               |
++----------------------------+-----+-------------------------------------------+
+| status                     | Yes | Your team's decision on the finding.      |
+|                            |     | Always TO_REVIEW in this callback,        |
+|                            |     | because a new or changed finding waits    |
+|                            |     | for review.                               |
++----------------------------+-----+-------------------------------------------+
+| severity                   | Yes | How serious G2 rates the finding's        |
+|                            |     | category, before your risk rules and your |
+|                            |     | decision.                                 |
++----------------------------+-----+-------------------------------------------+
+| risk                       | Yes | The finding's risk after your portfolio's |
+|                            |     | risk rules and your decision. It rolls up |
+|                            |     | to the merchant's risk.                   |
++----------------------------+-----+-------------------------------------------+
+| evidences                  | Yes | Evidence this scan added or updated,      |
+|                            |     | newest first. Use List a merchant's       |
+|                            |     | findings for all evidence on the finding. |
++----------------------------+-----+-------------------------------------------+
+
+== CallbackEvidence ==
+Schema: An evidence record, as in Get an evidence, without storeId and category,
+which are on the parent store and finding.
++----------------------------+-----+-------------------------------------------+
+| Field                      | Req | Description                               |
++----------------------------+-----+-------------------------------------------+
+| id                         | Yes | Evidence ID, as in Get an evidence.       |
++----------------------------+-----+-------------------------------------------+
+| url                        | No  | The page G2 scanned: the store's URL or   |
+|                            |     | another page of the same store, such as   |
+|                            |     | the page it redirects to. Use it as the   |
+|                            |     | link your reviewer opens to check the     |
+|                            |     | evidence.                                 |
++----------------------------+-----+-------------------------------------------+
+| redirectedUrl              | No  | Redirect evidence only: the address the   |
+|                            |     | store redirects to. Absent on other       |
+|                            |     | evidence and when the redirect address is |
+|                            |     | not known.                                |
++----------------------------+-----+-------------------------------------------+
+| evidenceUrl                | No  | The page the evidence was seen on, as the |
+|                            |     | scanner reported it. Usually a full URL,  |
+|                            |     | but it can be a bare host or N/A, so show |
+|                            |     | it as text and use url as the link.       |
++----------------------------+-----+-------------------------------------------+
+| evidenceText               | No  | The scanner's explanation of the          |
+|                            |     | evidence, when available.                 |
++----------------------------+-----+-------------------------------------------+
+| updatedAt                  | No  | When a scan last updated this evidence.   |
+|                            |     | Setting a review status does not change   |
+|                            |     | it.                                       |
++----------------------------+-----+-------------------------------------------+

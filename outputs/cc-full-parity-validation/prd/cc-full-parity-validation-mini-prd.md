@@ -12,6 +12,7 @@ Four Content Compliance capabilities that MerchantView clients have are missing 
 - **Reported URL**: a website URL the client submitted for the merchant.
 - **Unreported URL**: a website URL G2 found for the merchant that the client did not submit.
 - **Censored category**: a content category whose evidence images are hidden until a user reveals them.
+- **Auditor role**: the MerchantView user role whose users see censored evidence without the censored placeholder.
 
 <br>
 
@@ -133,6 +134,7 @@ Atlas shows uncensored images from a URL that has a censored finding. Atlas appl
 1. If any finding on a URL is in a censored category, Atlas censors every evidence image of every finding on that URL.
 2. Atlas decides censoring by one rule: the category's censor setting.
 3. Any client user can click a censored image to reveal it. No permission is required.
+4. A user with the Auditor role sees evidence images uncensored, without clicking. Gap 1 still applies: no user sees child sexual abuse imagery.
 
 <br>
 
@@ -405,6 +407,7 @@ Source: ContentCompliance_Categories.csv, the rows marked Active and not marked 
 - Decide whether the card-brand warning on regulated categories is in scope: "This category is regulated by the credit card brands and may incur fines." It is missing in Atlas and applies to any regulated category.
 - Check with engineering how content findings appear in Atlas reports: MerchantView reports link each content finding to its evidence and list keywords.
 - Confirm the migration date that sets why now.
+- Name the Atlas role that matches the MerchantView Auditor role, for Gap 3 requirement 4.
 - Check with engineering whether the Atlas scanning engine detects page language without an account setting; only the Atlas portal, account, finding and API layer code was searched.
 - List the MerchantView clients with each language turned on, to set the starting languages for each migrated client.
 - ASSUMED: Behavior comes from the MerchantView code last committed in August 2026 and the Atlas code on its default branch as of November 8, 2026.

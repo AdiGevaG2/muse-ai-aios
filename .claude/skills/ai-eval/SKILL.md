@@ -1,5 +1,6 @@
 ---
 name: ai-eval
+model: sonnet
 description: Define, run, or review an eval for a feature's AI behavior — accuracy bar, eval set, whether the model clears it. Use for "eval", "is the model good enough", "accuracy bar", "precision/recall", "build an eval set", or whether AI output is shippable. Not /validation, which checks build against spec.
 ---
 

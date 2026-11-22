@@ -1,5 +1,6 @@
 ---
 name: prd
+model: claude-opus-5-5
 description: Write or amend the feature PRD from approved discovery or explicit PM direction. Use when the user says "write the PRD", "draft the PRD", or asks to amend product intent. The PRD is product intent, not implementation detail.
 ---
 
@@ -41,9 +42,10 @@ missing its rationale or does not belong in the PRD — surface which.
 - Direct, concise, verdict first. No hype or invented precision.
 - Keep product behavior in the PRD, not implementation or Figma detail.
 - Prototype section: when `outputs/<feature-name>/prototype/` holds a
-  prototype, add an `Open prototype` link and one screenshot per screen, with
-  no caption text above it, captured from the prototype per
-  `../_shared/prototype-screenshots.md`.
+  prototype, the section holds only the `Open prototype` link. Screenshots,
+  captured from the prototype per `../_shared/prototype-screenshots.md`, sit
+  in User Journeys under the step that shows each screen, with no caption text
+  above them.
 - Requirements structure: group requirements into parts, one per user flow,
   under `Part 1: <flow name>` headers (colon, not period), with items labeled
   `1.1 <title>`, `1.2 <title>`, in the order the user moves through the flow.

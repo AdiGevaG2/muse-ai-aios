@@ -1,5 +1,6 @@
 ---
 name: ingest
+model: sonnet
 description: Ingest a source into the org or domain wiki, routing org-wide material to org-brain/ and domain material to the domain second brain. Use when the user says "ingest this", "add to the brain", "add this source", or drops an article/transcript/notes/data to capture.
 ---
 

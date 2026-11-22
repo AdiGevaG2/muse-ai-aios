@@ -1,5 +1,6 @@
 ---
 name: discovery
+model: claude-opus-5-5
 description: Write or amend a feature discovery artifact from a business requirement and only the relevant evidence. Use when the user says "write discovery", "start discovery", or has a requirement ready to explore. Stops after the artifact, before the PRD.
 ---
 

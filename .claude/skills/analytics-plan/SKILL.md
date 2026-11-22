@@ -1,5 +1,6 @@
 ---
 name: analytics-plan
+model: sonnet
 description: Write a feature's measurement plan — metrics, events, analysis design, governance. Use for "analytics plan", "measurement plan", "what should we instrument", "define the events", "how will we know it worked". Runs after the spec.
 ---
 

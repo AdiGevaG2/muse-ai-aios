@@ -1,5 +1,6 @@
 ---
 name: critique
+model: sonnet
 description: Critique a product document for contradictions, duplication, unclear or unnecessary statements, untestable requirements, and missing scope boundaries. Use for "critique this", "review my doc", "is this clear", "tighten this", "check for contradictions", or before sharing a PRD or spec. Judges the text as written — it does not check claims against evidence.
 ---
 
