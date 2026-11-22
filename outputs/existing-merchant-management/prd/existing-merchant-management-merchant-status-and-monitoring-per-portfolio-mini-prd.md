@@ -197,7 +197,7 @@ A user can request a rescan for a merchant in every status, with monitoring on o
 #### Part 3: Merchant status
 
 1. Each status applies to one portfolio. Changing it in one portfolio does not change the merchant's status or monitoring in its other portfolios.
-2. The org admin can also change it in several portfolios at once. See the Act Across the Organization as Org Admin mini PRD.
+2. The org admin can also change it in several portfolios at once. See the Manage a Merchant Across Portfolios mini PRD, 2.2.
 3. Turning monitoring on, off, or pausing it never changes the merchant's status. A user's selection or a scan's results change it, as described in 1.2 to 1.8 and 2.3.
 
 **Status descriptions**
