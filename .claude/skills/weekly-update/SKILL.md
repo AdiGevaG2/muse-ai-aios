@@ -1,5 +1,6 @@
 ---
 name: weekly-update
+model: sonnet
 description: Capture and draft the weekly Slack product-team update. Two modes — (1) continuous capture: after any substantive product/work task in this workspace, silently decide if the outcome belongs in the weekly update and log it to weekly-updates/current.md; also triggers on /weekly-capture <update> or phrases like "add this to my weekly update", "log this for the update", "note this for Slack". (2) Thursday draft: on /weekly-update, or "draft the weekly update", "write this week's Slack update", synthesize current.md, the week's repo evidence, and the PM's own Slack messages from the week into a copy-ready draft. Never posts to Slack or anywhere else — drafting and archiving only, sending is always a manual step.
 ---
 

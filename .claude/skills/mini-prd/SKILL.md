@@ -1,5 +1,6 @@
 ---
 name: mini-prd
+model: claude-opus-5-5
 description: Write a short (1-2 page) requirement doc for a dev handoff, skipping discovery/PRD ceremony. Use when the user says "mini prd", "quick requirement doc", "short spec for dev", or the ask is small/well-understood enough that full discovery is overkill. Not /prd, which carries personas, scope, and metrics for larger features.
 ---
 

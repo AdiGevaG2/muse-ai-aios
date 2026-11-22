@@ -1,5 +1,6 @@
 ---
 name: publish
+model: sonnet
 description: Publish the PRD to Confluence and create Jira work items (Initiative/Milestone/Epic/Story/Bug/Subtask). Use when the user says "publish to Confluence", "create the Jira tickets", or "push to Jira". Approval-gated — shows a diff, writes only on approval.
 ---
 

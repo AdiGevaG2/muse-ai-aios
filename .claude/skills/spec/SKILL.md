@@ -1,5 +1,6 @@
 ---
 name: spec
+model: claude-opus-5-5
 description: Write or amend the feature spec from the PRD and relevant design/code evidence. Use when the user says "write the spec", "draft the build behavior", "reconcile with Figma", or "check spec vs design". Resolves mismatches in the artifact, escalating only PRD drift.
 ---
 

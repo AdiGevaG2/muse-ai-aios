@@ -1,5 +1,6 @@
 ---
 name: retro
+model: sonnet
 description: Learning loop. Distill corrections, precedents, arbitration decisions, and repeated agent errors from a feature into the brains. Use at feature close, or for "capture learnings", "run a retro", "what should we remember". Brain writes are approval-gated.
 ---
 
