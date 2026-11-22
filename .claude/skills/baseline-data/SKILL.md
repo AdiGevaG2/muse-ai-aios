@@ -1,5 +1,6 @@
 ---
 name: baseline-data
+model: sonnet
 description: Pull current-state numbers from Mixpanel, Coralogix, or Looker. Use for "get the baseline", "pull current metrics", "what does the data say", "query Mixpanel", "check the error rate", or before a PRD needing metrics anchored to real figures.
 ---
 

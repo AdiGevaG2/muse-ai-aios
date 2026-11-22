@@ -1,5 +1,6 @@
 ---
 name: learn-feature
+model: sonnet
 description: Learn a feature by talking it through — a back-and-forth tutor session for a PM new to the product. Use for "teach me X", "explain this feature", "I don't understand X", "help me learn the product", "walk me through X", or when the PM says they are unfamiliar with an area. Not /reverse-engineer, which produces an evidence artifact without conversation.
 ---
 

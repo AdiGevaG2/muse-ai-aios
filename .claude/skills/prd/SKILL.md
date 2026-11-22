@@ -1,5 +1,6 @@
 ---
 name: prd
+model: claude-opus-5-5
 description: Write or amend the feature PRD from approved discovery or explicit PM direction. Use when the user says "write the PRD", "draft the PRD", or asks to amend product intent. The PRD is product intent, not implementation detail.
 ---
 

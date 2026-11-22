@@ -1,5 +1,6 @@
 ---
 name: wireframer
+model: sonnet
 description: 'Use this skill whenever the user asks to create a wireframe for a feature. Generates a wireframe, mockup, or low-fidelity clickable prototype of any web UI, written to outputs/<feature-name>/wireframes/. Invoke whenever the user mentions wireframing, mocking up, prototyping, or sketching out a UI — including phrases like "lo-fi prototype", "rough layout", "Balsamiq-style", "hand-drawn UI", "clickable prototype", "sketch the screens", "visualize the flow", or "show what the app would look like". Also use when the user wants to ideate before writing production code, prepare a concept for stakeholders, run a design sprint, or asks about react-doodle-icons. Produces a self-contained SPA with sketchy hand-drawn aesthetics: wired-elements interactive components, graph-paper background, and doodle icons. Not for design-system-accurate G2RS prototypes; use /prototype for those.'
 ---
 

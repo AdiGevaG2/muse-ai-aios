@@ -1,5 +1,6 @@
 ---
 name: validation
+model: sonnet
 description: Validate implementation, Figma, tests, or release evidence against the approved feature spec. Use when the user says "validate", "check acceptance", "verify implementation", "compare build to spec", or asks whether a feature is ready.
 ---
 
