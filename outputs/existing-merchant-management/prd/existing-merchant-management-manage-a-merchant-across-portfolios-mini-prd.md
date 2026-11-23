@@ -46,10 +46,8 @@ Goal: Users choose the portfolios a merchant is in, and the org admin acts on it
 
 ## Prototype
 
-- Part 1: [Open prototype](https://claude.ai/artifact/LsZrgU3Gfy8S3SG5BGw6VF)
-- Part 2: [Open prototype](https://claude.ai/artifact/Qnp3LHzsJHEtwJUmcmLZtq)
+@Dana Fridman, once the prototype is done, attach it here.
 
-The role switch in the prototypes' settings menu exists only in the prototypes. The Part 2 prototype shows Permanently delete. That option is now Deactivate merchant.
 
 <br>
 
@@ -69,7 +67,7 @@ The role switch in the prototypes' settings menu exists only in the prototypes. 
 #### Part 1: Manage a merchant across portfolios
 
 1. The user selects Add to portfolio on the merchant page.
-2. The user selects portfolios and sends the merchant to Onboarding or Monitoring there. The merchant is Awaiting Results there until its first scan results arrive, then To Review.
+2. The user selects portfolios and sends the merchant to Onboarding or Monitoring there. The merchant is To Review there until a user changes it.
 3. When a portfolio no longer needs the merchant, the user removes it from that portfolio.
 4. The removed merchant stays visible in that portfolio with its history. To work with it there again, the user adds it with Add to portfolio.
 5. The Merchant Activity Log records each addition and removal.
@@ -79,7 +77,7 @@ The role switch in the prototypes' settings menu exists only in the prototypes. 
 2. Atlas lists the portfolios the user has access to that the merchant is not in, including portfolios it was removed from. Each portfolio shows its services and each service's scan frequency. The user can select more than one. No portfolio is selected when the list opens.
 3. The user chooses Onboarding or Monitoring for the selected portfolios. The buttons are Add to portfolio and Go back. Add to portfolio is unavailable until at least one portfolio is selected.
 4. The user selects Add to portfolio.
-5. In each selected portfolio, the merchant is Awaiting Results until its first scan results arrive there, then To Review. See the Merchant Status and Monitoring per Portfolio mini PRD, 1.1.
+5. In each selected portfolio, the merchant is To Review until a user changes it. It does not wait in Awaiting Results. See the Merchant Status and Monitoring per Portfolio mini PRD, 1.1.
 6. With Onboarding, the Onboarding scan runs at once with that portfolio's Onboarding services, and the merchant shows on the Onboarding tab there.
 7. With Monitoring, monitoring turns on there, the first scan runs in that portfolio's next scan cycle, and the merchant shows on the Monitoring tab there.
 8. Its status and monitoring in its other portfolios do not change.
@@ -103,7 +101,7 @@ The role switch in the prototypes' settings menu exists only in the prototypes. 
 3. It stays on the tab it was on, and counts in that tab's total.
 4. Its last status, its findings, and its Merchant Activity Log stay visible there.
 5. No user can act on it there. The status list, the Turn On Monitoring link, Pause monitoring, and Scan are unavailable.
-6. To work with it there again, a user adds it with Add to portfolio. It is then Awaiting Results there, as in 1.1.
+6. To work with it there again, a user adds it with Add to portfolio. It is then To Review there, as in 1.1.
 
 **1.4 Merchant Activity Log**
 1. Each addition to a portfolio and each removal from a portfolio is its own entry: the portfolio, the action, the user, and the date and time.
@@ -166,20 +164,20 @@ The role switch in the prototypes' settings menu exists only in the prototypes. 
 **Scenario: Add a merchant to another portfolio with Monitoring**
 - Given a merchant Approved and monitored in portfolio A
 - When a user selects Add to portfolio on the merchant page, selects portfolio B, chooses Monitoring, and selects Add to portfolio
-- Then it is Awaiting Results in portfolio B, monitoring is on there, and it shows on the Monitoring tab of portfolio B
+- Then it is To Review in portfolio B, monitoring is on there, and it shows on the Monitoring tab of portfolio B
 - And its status and monitoring in portfolio A do not change
 
 **Scenario: Add a merchant to another portfolio with Onboarding**
 - Given a merchant in portfolio A
 - When a user adds it to portfolio B and chooses Onboarding
-- Then its Onboarding scan runs at once in portfolio B, it is Awaiting Results there, and it shows on the Onboarding tab of portfolio B
-- And when the Onboarding scan results arrive, it is To Review in portfolio B
+- Then its Onboarding scan runs at once in portfolio B, it is To Review there, and it shows on the Onboarding tab of portfolio B
+- And its status in portfolio A does not change
 
 **Scenario: Portfolio without monitoring services enabled**
 - Given portfolio B has no monitoring services enabled
 - When a user adds a merchant to portfolio B with Add to portfolio
 - Then Monitoring is unavailable for portfolio B
-- And the merchant is Awaiting Results in portfolio B, its Onboarding scan runs at once, and it shows on the Onboarding tab there
+- And the merchant is To Review in portfolio B, its Onboarding scan runs at once, and it shows on the Onboarding tab there
 
 **Scenario: Merchant in every accessible portfolio**
 - Given a merchant in portfolios A and B, and a user with access to portfolios A and B only
@@ -201,7 +199,7 @@ The role switch in the prototypes' settings menu exists only in the prototypes. 
 **Scenario: Add a removed merchant back**
 - Given a merchant removed from portfolio A
 - When a user adds it to portfolio A with Add to portfolio
-- Then it is Awaiting Results in portfolio A
+- Then it is To Review in portfolio A
 
 **Scenario: Merchant in one portfolio only**
 - Given a merchant in portfolio A only
