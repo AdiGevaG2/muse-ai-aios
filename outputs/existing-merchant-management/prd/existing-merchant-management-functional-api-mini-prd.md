@@ -8,7 +8,7 @@ Expose the existing merchant management workflows through an Atlas API. Authoriz
 
 ## Background
 
-Atlas stores one merchant record per organization. Profile details are shared across that organization's portfolios, while decision status and monitoring belong to each portfolio assignment. The feature adds portfolio-level decisions and scan controls, plus organization-wide actions for org admins. [Current ownership and status model](../current-state/merchant-ownership-and-status-reverse-engineering.md)
+Atlas stores one merchant record per organization. Profile details are shared across that organization's portfolios, while decision status, monitoring, and risk level belong to each portfolio assignment. Atlas shows risk level only per portfolio, never one risk level for the merchant across portfolios. The feature adds portfolio-level decisions and scan controls, plus organization-wide actions for org admins. [Current ownership and status model](../current-state/merchant-ownership-and-status-reverse-engineering.md)
 
 ## Objective
 

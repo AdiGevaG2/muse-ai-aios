@@ -1,7 +1,7 @@
 # Existing Merchant Management - Merchant Status and Monitoring per Portfolio - Mini PRD
 
 **TL;DR:**
-Users approve or reject each new merchant in each portfolio after its first scan results arrive. After approval, they can turn on monitoring for the merchant in that portfolio. Users see the next scan date, request a scan, and terminate a merchant in a portfolio that stops working with it.
+Users approve, reject, or terminate each merchant in each portfolio after its scan results arrive. After approval, they can turn on monitoring for the merchant in that portfolio. Users see the next scan date and request a scan.
 
 <br>
 
@@ -10,7 +10,7 @@ Users approve or reject each new merchant in each portfolio after its first scan
 - **Merchant**: a business in the client's organization. A merchant can be in several portfolios, and has its own status and monitoring in each.
 - **Onboarding**: a one-time scan that runs when a merchant is added to a portfolio and sent to Onboarding.
 - **Monitoring**: a merchant has monitoring on or off in each portfolio. When monitoring is on, the merchant is scanned in that portfolio on the portfolio's schedule.
-- **First scan**: the first scan that runs for a merchant added to the organization for the first time, from Onboarding or Monitoring.
+- **Scan type**: an attribute of each scan, Onboarding or Monitoring, set when the scan is requested and returned with its results. A merchant's scan type in a portfolio is the scan type of its current scan there, the scan whose results the merchant page shows. It sets whether the status list shows Rejected or Terminated.
 - **Ad-hoc scan**: a scan a user requests outside the schedule, for the services the user selects.
 - **New risk finding**: a finding at Low, Medium, High, or Critical risk level that a scan finds.
 
@@ -29,8 +29,8 @@ Goal: Users decide on each merchant in each portfolio, choose whether monitoring
 
 ## Key Requirements
 
-1. A merchant added to the organization for the first time is in "Awaiting Results" status until its first scan results arrive, from Onboarding or Monitoring, then To Review.
-2. Users approve or reject a merchant separately in each portfolio.
+1. A merchant added to the organization for the first time is in "Awaiting Results" status until its Onboarding scan or Monitoring scan results arrive, then To Review.
+2. Users approve, reject, or terminate a merchant separately in each portfolio. Rejected applies to a merchant with the Onboarding scan type, and Terminated to a merchant with the Monitoring scan type.
 3. If monitoring is off for this merchant in the current portfolio and the portfolio has monitoring services enabled, approval prompts users to turn it on. Users can also turn it on later from the merchant page. The answer to the monitoring question does not change the Approved status.
 4. The merchant page shows the next scan date for each service, and users can request a scan for the services they select, except while the merchant is Awaiting Results.
 5. A scan with a new risk finding sets an Approved or Under Review merchant back to To Review.
@@ -38,7 +38,7 @@ Goal: Users decide on each merchant in each portfolio, choose whether monitoring
 7. The merchant list shows To Review merchants first, then Awaiting Results, then Under Review. To Review and Under Review are each sorted by risk level, Critical first.
 8. The Merchant Activity Log records every status change, and every pause and resume of monitoring, with the user and the date and time. Rejections and terminations also show the notes.
 9. Turning monitoring on or off for this merchant in the current portfolio never changes its status. A user's selection or a scan's results change it.
-10. Users can pause monitoring for this merchant in the current portfolio once its first scan results arrive. While the status is Awaiting Results, users cannot turn monitoring off.
+10. Users can pause monitoring for this merchant in the current portfolio once its Onboarding scan or Monitoring scan results arrive. While the status is Awaiting Results, users cannot turn monitoring off.
 
 <br>
 
@@ -57,30 +57,31 @@ Download the prototype, then open it in Chrome: [merchant-decisions-sandbox.html
 
 ### Requirements
 
-- Part 1, Merchant status per portfolio: the user's decision on the merchant in a portfolio, from its first scan results to approval, rejection, or termination.
+- Part 1, Merchant status per portfolio: the user's decision on the merchant in a portfolio, from its Onboarding scan or Monitoring scan results to approval, rejection, or termination.
 - Part 2, Monitoring per portfolio: how the merchant is scanned and monitored in a portfolio after that.
 - Part 3, Status definitions: how each status applies in one portfolio, and what changes from Atlas today.
+- Part 4, Merchant list tabs: how the Onboarding and Monitoring tabs filter the merchant list.
 
 #### Part 1: Merchant status per portfolio
 
-1. A merchant added to the organization for the first time is in "Awaiting Results" status until its first scan results arrive, from an Onboarding scan or a scheduled scan. Then the status changes to To Review.
+1. A merchant added to the organization for the first time is in "Awaiting Results" status until its Onboarding scan or Monitoring scan results arrive. Then the status changes to To Review.
 2. The user can select Under Review.
-3. The user approves the merchant. If monitoring is off for this merchant in the current portfolio and the portfolio has monitoring services enabled, Atlas asks whether to add the merchant to monitoring. The user can also use the Turn On Monitoring link later.
-4. The user can reject a merchant that was never Approved in the portfolio. Monitoring turns off for this merchant in the current portfolio.
-5. The user can terminate a merchant that is Approved in the portfolio. Monitoring turns off for this merchant in the current portfolio.
+3. The user approves the merchant. If monitoring is off for this merchant in the current portfolio and the portfolio has monitoring services enabled, Atlas asks whether to add the merchant to monitoring. The user can also use the Turn On monitoring link button later.
+4. The user can reject a merchant with the Onboarding scan type in the portfolio. Monitoring turns off for this merchant in the current portfolio.
+5. The user can terminate a merchant with the Monitoring scan type in the portfolio. Monitoring turns off for this merchant in the current portfolio.
 6. A user can change a Rejected or Terminated status after a confirmation.
 7. The Merchant Activity Log records every status change.
 
-**1.1 Wait for the first scan results**
-1. Atlas sets Awaiting Results only when a merchant is added to the organization for the first time. The merchant is Awaiting Results in the portfolio until its first scan results arrive. An ad-hoc scan does not set Awaiting Results. See 2.2.
-2. With Onboarding, the first scan is the Onboarding scan, which runs at once. With Monitoring, the first scan is the scheduled scan in the portfolio's next scan cycle.
+**1.1 Wait for the scan results**
+1. Atlas sets Awaiting Results only when a merchant is added to the organization for the first time. The merchant is Awaiting Results in the portfolio until its Onboarding scan or Monitoring scan results arrive. An ad-hoc scan does not set Awaiting Results. See 2.2.
+2. With Onboarding, the Onboarding scan runs at once. With Monitoring, the Monitoring scan runs in the portfolio's next scan cycle.
 3. Awaiting Results is a system status. Only Atlas sets it, and no user can select it.
-4. While the merchant is Awaiting Results, the status list is disabled, and no user can change the status or turn off monitoring for this merchant in the current portfolio. If monitoring is off for this merchant in the current portfolio, the Turn On Monitoring link is available.
-5. When the first scan results arrive, from either scan, the status changes to To Review, with or without a finding. A user then decides whether to approve or reject the merchant.
+4. While the merchant is Awaiting Results, the status list is disabled, and no user can change the status or turn off monitoring for this merchant in the current portfolio. If monitoring is off for this merchant in the current portfolio, the Turn On monitoring link button is available.
+5. When the Onboarding scan or Monitoring scan results arrive, the status changes to To Review, with or without a finding. A user then approves, rejects, or terminates the merchant. See 1.6 and 1.7.
 6. A running scan does not change the status.
 
 **1.2 Start the review**
-1. For a merchant never Approved in the current portfolio, the status list shows To Review, Under Review, Approved, and Rejected.
+1. For a merchant with the Onboarding scan type in the current portfolio, the status list shows To Review, Under Review, Approved, and Rejected.
 
    <img src="../prototype/screenshots/06-status-list.png" alt="1.2 Status list" width="700">
 2. Users can select To Review or Under Review when the status is not Awaiting Results. Under Review shows others in the portfolio that the merchant is being reviewed. It does not show who is reviewing it.
@@ -108,13 +109,13 @@ After a user approves a merchant with monitoring off in the current portfolio, A
    <img src="../prototype/screenshots/02-add-to-monitoring-after-approval.png" alt="1.4 Add to monitoring after approval" width="480">
 
 2. If the user selects Add to monitoring, monitoring turns on for this merchant in the current portfolio, and scheduled scans begin on the portfolio's schedule. The merchant moves to the Monitoring tab of the current portfolio. The merchant page shows a Monitoring on label, and its row shows "Monitored". The merchant stays Approved.
-3. If the user selects Not now, or closes the question with X or Escape, the merchant stays Approved in the current portfolio. Monitoring stays off for this merchant there, and the merchant page shows the Turn On Monitoring link.
+3. If the user selects Not now, or closes the question with X or Escape, the merchant stays Approved in the current portfolio. Monitoring stays off for this merchant there, and the merchant page shows the Turn On monitoring link button.
 4. If the current portfolio has no monitoring services enabled, Atlas completes the approval without prompting to add the merchant to monitoring. Monitoring stays off for this merchant in the current portfolio.
 
-**1.5 Turn On Monitoring link**
-1. The merchant page shows a Turn On Monitoring link next to the Monitoring off label when monitoring is off for this merchant in the current portfolio and the status is Awaiting Results, To Review, Under Review, or Approved.
+**1.5 Turn On monitoring link button**
+1. The merchant page shows a Turn On monitoring link button next to the Monitoring off label when monitoring is off for this merchant in the current portfolio and the status is Awaiting Results, To Review, Under Review, or Approved.
 
-   <img src="../prototype/screenshots/01-to-review-merchant-page.png" alt="1.5 Merchant page with Turn On Monitoring link" width="700">
+   <img src="../prototype/screenshots/01-to-review-merchant-page.png" alt="1.5 Merchant page with Turn On monitoring link button" width="700">
 
 2. The link does not show when monitoring is on for this merchant in the current portfolio or when the status is Rejected or Terminated.
 3. When the current portfolio has monitoring services enabled, the link opens the dialog in 1.4 with this message: "Monitoring scans this merchant on a schedule. When a scan finds a new risk finding, the merchant's status changes to To Review." If the current portfolio has no monitoring services enabled, Atlas shows "[Portfolio name] does not have monitoring services enabled." with a Close button.
@@ -125,7 +126,7 @@ After a user approves a merchant with monitoring off in the current portfolio, A
 
 **1.6 Reject**
 
-Rejected shows only for a merchant that was never Approved in the current portfolio.
+Rejected shows only for a merchant with the Onboarding scan type in the current portfolio, whether or not it was Approved before.
 1. A user selects Rejected.
 2. Atlas shows a warning with an optional text box named "Merchant rejection notes" and the buttons Reject and Go back. The warning says:
    - The merchant will be rejected in the current portfolio, named in the warning.
@@ -143,9 +144,9 @@ Rejected shows only for a merchant that was never Approved in the current portfo
 
 **1.7 Terminate**
 
-Once the merchant has been Approved in the current portfolio, Terminated replaces Rejected in the status list. The list shows To Review, Under Review, Approved, and Terminated. Rejected and Terminated never show together.
+For a merchant with the Monitoring scan type in the current portfolio, Terminated replaces Rejected in the status list, whether or not it was Approved before. The list shows To Review, Under Review, Approved, and Terminated. Rejected and Terminated never show together.
 
-   <img src="../prototype/screenshots/11-status-list-after-approval.png" alt="1.7 Status list after approval" width="700">
+   <img src="../prototype/screenshots/11-status-list-after-approval.png" alt="1.7 Status list for the Monitoring scan type" width="700">
 1. A user selects Terminated.
 2. Atlas shows a warning with an optional text box named "Merchant termination notes" and the buttons Terminate merchant and Go back. The warning says the same as in 1.6, for termination.
 
@@ -167,7 +168,7 @@ Once the merchant has been Approved in the current portfolio, Terminated replace
    <img src="../prototype/screenshots/17-change-rejected-status-confirm.png" alt="1.8 Confirm status change" width="440">
 4. The user selects Change status. The status changes in the current portfolio, and monitoring stays off for this merchant there. The rejection or termination stays on record. See 1.9.
 5. If the new status is Approved and the current portfolio has monitoring services enabled, Atlas asks whether to add the merchant to monitoring. See 1.4.
-6. The merchant page shows the Turn On Monitoring link next to the Monitoring off label.
+6. The merchant page shows the Turn On monitoring link button button next to the Monitoring off label.
 7. If the user selects Go back, nothing changes.
 
 **1.9 Merchant Activity Log**
@@ -228,11 +229,11 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 
    <img src="../prototype/screenshots/19-merchant-actions-menu.png" alt="2.4 Three-dot menu" width="700">
 2. When a user selects Pause monitoring, monitoring turns off for this merchant in the current portfolio. Earlier scans and their results stay on the merchant page. Scheduled scans for this merchant in the current portfolio resume when the user turns monitoring back on. The merchant stays on the Monitoring tab.
-3. The merchant page shows the Monitoring off label and the Turn On Monitoring link. The user resumes monitoring with that link. See 1.5. After resume, the next scan for each service is the next date in the portfolio's schedule for that service.
+3. The merchant page shows the Monitoring off label and the Turn On monitoring link button. The user resumes monitoring with that link. See 1.5. After resume, the next scan for each service is the next date in the portfolio's schedule for that service.
 
    <img src="../prototype/screenshots/22-monitoring-paused.png" alt="2.4 Monitoring paused" width="700">
 4. Pause monitoring does not show when monitoring is off for the merchant in the current portfolio.
-5. While the merchant is Awaiting Results, Pause monitoring is hidden and Atlas blocks requests to turn monitoring off for this merchant in the current portfolio. Once the first scan results arrive and the status changes to To Review, the user can pause monitoring if it is on for this merchant in the current portfolio. The same option is available in every other status when monitoring is on.
+5. While the merchant is Awaiting Results, Pause monitoring is hidden and Atlas blocks requests to turn monitoring off for this merchant in the current portfolio. Once the Onboarding scan or Monitoring scan results arrive and the status changes to To Review, the user can pause monitoring if it is on for this merchant in the current portfolio. The same option is available in every other status when monitoring is on.
 
 #### Part 3: Status definitions
 
@@ -240,21 +241,26 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 2. Turning monitoring on or off for this merchant in the current portfolio never changes its status. A user's selection or a scan's results change it, as described in 1.2 to 1.8 and 2.3.
 
 **Status descriptions**
-- **Awaiting Results**: the merchant was added to the organization for the first time, and its first scan results have not arrived. Only Atlas sets this status, and no user can change it.
-- **To Review**: the first scan results arrived or a later scan found a new risk finding. A user needs to decide on the merchant. Atlas sets this status when scan results arrive, and a user can also select it.
+- **Awaiting Results**: the merchant was added to the organization for the first time, and its Onboarding scan or Monitoring scan results have not arrived. Only Atlas sets this status, and no user can change it.
+- **To Review**: the Onboarding scan or Monitoring scan results arrived, or a later scan found a new risk finding. A user needs to decide on the merchant. Atlas sets this status when scan results arrive, and a user can also select it.
 - **Under Review**: a user is reviewing the merchant. Others in the portfolio see that a review is in progress. A user sets this status.
 - **Approved**: the portfolio works with the merchant. A user sets this status.
-- **Rejected**: the portfolio decided not to work with a merchant it never approved. Monitoring turns off for this merchant in the current portfolio. A user sets this status.
-- **Terminated**: the portfolio stopped working with a merchant it approved before. Monitoring turns off for this merchant in the current portfolio. A user sets this status.
+- **Rejected**: the portfolio decided not to work with a merchant with the Onboarding scan type. Monitoring turns off for this merchant in the current portfolio. A user sets this status.
+- **Terminated**: the portfolio stopped working with a merchant with the Monitoring scan type. Monitoring turns off for this merchant in the current portfolio. A user sets this status.
 
 | Status | Current behavior in Atlas | Change |
 | --- | --- | --- |
 | Awaiting Results | Does not exist. | New system status, for a merchant added to the organization for the first time. |
-| To Review | Default when the merchant has no status in the portfolio. A scan with a new risk finding sets it. | The first scan results set it. A later scan sets it again when it finds a new risk finding and the status is Approved or Under Review. |
+| To Review | Default when the merchant has no status in the portfolio. A scan with a new risk finding sets it. | The Onboarding scan or Monitoring scan results set it. A later scan sets it again when it finds a new risk finding and the status is Approved or Under Review. |
 | Under Review | Named In Process. | Renamed. |
 | Approved | A user selects it. | Approval asks whether to add the merchant to monitoring. |
-| Rejected | Does not exist. | New status, for a merchant never Approved in the portfolio. |
-| Terminated | A user selects it. Reactivate returns the merchant to To Review. | Available only after Approved. Monitoring turns off for this merchant in the current portfolio. Changing the status after a confirmation replaces Reactivate. |
+| Rejected | Does not exist. | New status, for a merchant with the Onboarding scan type in the portfolio. |
+| Terminated | A user selects it. Reactivate returns the merchant to To Review. | Available only for a merchant with the Monitoring scan type in the portfolio. Monitoring turns off for this merchant in the current portfolio. Changing the status after a confirmation replaces Reactivate. |
+
+#### Part 4: Merchant list tabs
+
+1. The Onboarding and Monitoring tabs filter the portfolio's merchant list.
+2. A merchant's tab does not affect its status, or whether its status list shows Rejected or Terminated. The scan type sets that. See 1.6 and 1.7.
 
 <br>
 
@@ -262,17 +268,17 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 
 **Part 1: Merchant status per portfolio**
 
-**Scenario: First scan from Onboarding**
+**Scenario: Onboarding scan**
 - Given a merchant added to the organization for the first time, in portfolio A, sent to Onboarding
 - When its Onboarding scan has not finished
 - Then its status in portfolio A is Awaiting Results, and the status list is disabled
 - And when the Onboarding scan results arrive, its status is To Review, with or without a finding
 
-**Scenario: First scan from Monitoring**
+**Scenario: Monitoring scan**
 - Given a merchant added to the organization for the first time, in portfolio A, sent to Monitoring
 - When portfolio A's next scan cycle has not run
 - Then its status in portfolio A is Awaiting Results, and the status list is disabled
-- And when the first scheduled scan results arrive, its status is To Review, with or without a finding
+- And when the Monitoring scan results arrive, its status is To Review, with or without a finding
 
 **Scenario: Awaiting Results cannot be selected**
 - Given a merchant that is To Review in portfolio A
@@ -306,7 +312,7 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - When the user approves the merchant in portfolio A
 - Then it is Approved, monitoring stays off for this merchant in portfolio A, and Atlas skips the monitoring prompt
 
-**Scenario: Turn On Monitoring link without monitoring services enabled**
+**Scenario: Turn On monitoring link button without monitoring services enabled**
 - Given a To Review merchant with monitoring off in portfolio A, where no monitoring services are enabled
 - When the user selects Turn On Monitoring on the merchant page in portfolio A
 - Then Atlas shows that portfolio A has no monitoring services enabled, with a Close button
@@ -316,7 +322,7 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Given a merchant with monitoring off in portfolio A, where monitoring services are enabled
 - When a user in portfolio A approves it and selects Not now
 - Then the merchant is Approved, and monitoring stays off for this merchant in portfolio A
-- And the merchant page shows the Turn On Monitoring link next to the Monitoring off label
+- And the merchant page shows the Turn On monitoring link button next to the Monitoring off label
 
 **Scenario: Turn on monitoring from the link**
 - Given a To Review merchant with monitoring off in portfolio A, where portfolio A has monitoring services enabled
@@ -324,18 +330,18 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Then monitoring is on in portfolio A
 - And the merchant stays To Review
 
-**Scenario: Turn On Monitoring link while Awaiting Results**
+**Scenario: Turn On monitoring link button while Awaiting Results**
 - Given a merchant that is Awaiting Results with monitoring off in portfolio A
 - When a user opens the merchant page in portfolio A
-- Then the status list is disabled, and the Turn On Monitoring link shows
+- Then the status list is disabled, and the Turn On monitoring link button shows
 
-**Scenario: No Turn On Monitoring link for Rejected or Terminated**
+**Scenario: No Turn On monitoring link button for Rejected or Terminated**
 - Given a merchant Rejected in portfolio A and Terminated in portfolio B
 - When a user opens the merchant page in portfolio A, then in portfolio B
-- Then the Turn On Monitoring link does not show in either portfolio
+- Then the Turn On monitoring link button does not show in either portfolio
 
 **Scenario: Reject a merchant in one portfolio**
-- Given a merchant that is To Review in portfolios A and B and was never approved
+- Given a merchant that is To Review with the Onboarding scan type in portfolios A and B
 - When a user in portfolio A selects Rejected
 - Then the warning names portfolio A and says that monitoring turns off for this merchant in portfolio A, that a user can change the status later after a confirmation, and that its status in other portfolios does not change
 - And after the user selects Reject, it is Rejected with monitoring off in portfolio A, and To Review in portfolio B
@@ -345,8 +351,18 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - When a user selects Rejected and then Go back
 - Then it stays To Review in portfolio A, and monitoring does not change
 
-**Scenario: Terminated replaces Rejected**
-- Given a merchant that was Approved in portfolio A and is now To Review there
+**Scenario: Terminated for a merchant in Monitoring**
+- Given a merchant with the Monitoring scan type in portfolio A that was never Approved and is To Review there
+- When a user in portfolio A opens the status list
+- Then the list shows Terminated and not Rejected
+
+**Scenario: Rejected for a merchant in Onboarding after approval**
+- Given a merchant Approved with the Onboarding scan type in portfolio A, with monitoring off
+- When a user in portfolio A opens the status list
+- Then the list shows Rejected and not Terminated
+
+**Scenario: Terminated after Onboarding moves to Monitoring**
+- Given a merchant in portfolio A with an Onboarding scan, then added to monitoring, with a later Monitoring scan whose results the merchant page shows
 - When a user in portfolio A opens the status list
 - Then the list shows Terminated and not Rejected
 
@@ -368,7 +384,7 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Given a merchant Terminated in portfolio A, with monitoring off
 - When a user in portfolio A selects To Review and then Change status
 - Then it is To Review in portfolio A, and monitoring stays off for this merchant there
-- And the merchant page shows the Turn On Monitoring link next to the Monitoring off label
+- And the merchant page shows the Turn On monitoring link button next to the Monitoring off label
 - And the Merchant Activity Log shows the termination entry, with its user, date and time, and notes, and a new entry for the change from Terminated to To Review, with its user and date and time
 
 **Scenario: Merchant list order**
@@ -377,7 +393,7 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Then the list shows the To Review merchant at Critical risk, then the To Review merchant at Low risk, then the Awaiting Results merchant, then the Under Review merchant, then the Approved merchant
 
 **Scenario: Status change in the Merchant Activity Log**
-- Given a merchant that is To Review in portfolio A
+- Given a merchant that is To Review with the Onboarding scan type in portfolio A
 - When a user in portfolio A rejects it with notes
 - Then the Merchant Activity Log shows an entry with portfolio A, To Review, Rejected, the user, the date and time, and the notes
 
@@ -445,7 +461,7 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Given an Approved merchant with monitoring on in portfolio A and two earlier scans
 - When a user selects Pause monitoring
 - Then monitoring is off for this merchant in portfolio A, the two earlier scans and their results still show, and scheduled scans stop for this merchant there
-- And the merchant stays Approved and stays on the Monitoring tab, and the merchant page shows the Monitoring off label and the Turn On Monitoring link
+- And the merchant stays Approved and stays on the Monitoring tab, and the merchant page shows the Monitoring off label and the Turn On monitoring link button
 - And when the user selects Turn On Monitoring and then Add to monitoring, monitoring is on in portfolio A, and the next scan date for each service is the next date in portfolio A's schedule for that service
 - And the Merchant Activity Log shows a pause entry and a resume entry, each with the user and the date and time
 
@@ -453,7 +469,7 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Given monitoring is on for a merchant in portfolio A and its status is Awaiting Results
 - When a user opens the three-dot menu on the merchant page in portfolio A
 - Then Pause monitoring does not show, any request to turn monitoring off is blocked, and monitoring stays on for this merchant in portfolio A
-- And when the first scan results arrive, the merchant moves to To Review and Pause monitoring becomes available
+- And when the Onboarding scan or Monitoring scan results arrive, the merchant moves to To Review and Pause monitoring becomes available
 
 **Scenario: No Pause monitoring when monitoring is off**
 - Given a merchant with monitoring off in portfolio A
@@ -487,10 +503,10 @@ A user can request a scan for a merchant in any status except Awaiting Results, 
 - Then that scan's findings list shows finding Y and does not show finding X
 - And the merchant is To Review in portfolio A
 
-**Scenario: Scan finishes after rejection**
-- Given a merchant To Review in portfolio A with a scheduled scan running
-- When a user rejects it, and the scheduled scan then finds a new risk finding
-- Then it stays Rejected in portfolio A
+**Scenario: Scan finishes after termination**
+- Given a merchant To Review with the Monitoring scan type in portfolio A, with a scheduled scan running
+- When a user terminates it, and the scheduled scan then finds a new risk finding
+- Then it stays Terminated in portfolio A
 
 **Scenario: No risk finding**
 - Given an Approved merchant

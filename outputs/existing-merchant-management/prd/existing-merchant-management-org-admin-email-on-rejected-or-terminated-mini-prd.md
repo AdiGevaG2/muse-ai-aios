@@ -41,7 +41,7 @@ Goal: The org admin gets an email each time a merchant is Rejected or Terminated
 
 ### Prerequisites
 
-- A user changed a merchant's status to Rejected or Terminated in a portfolio, or the org admin changed it in several portfolios at once. See the Merchant Status and Monitoring per Portfolio mini PRD, 1.6 and 1.7, and the Manage a Merchant Across Portfolios mini PRD, 2.2.
+- A user changed a merchant's status to Rejected or Terminated in a portfolio, or the org admin changed it in several portfolios at once. See the Merchant Status per Portfolio mini PRD, 1.4 and 1.5, and the Manage a Merchant Across Portfolios mini PRD, 3.2.
 
 ### Requirements
 
