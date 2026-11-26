@@ -203,7 +203,7 @@ Goal: attendees can present the roadmap, guide a client through the move to Atla
 - MerchantView, WebShield, and Single Platform keep running for each client until that client moves to Atlas.
 - Do not share a date for retiring the legacy products. No date is committed.
 - Never show the Atlas Internal Training deck to a client. It holds client names, usage numbers, and pain points.
-- For clients, use the Atlas Overview deck without its internal-only migration slides, slides 14 to 16 of that deck.
+- For clients, use the Atlas Overview deck without its internal-only migration slides, slides 15 to 17 of that deck.
 - External use of the Atlas Overview deck needs Marketing approval.
 
 ## How We Know It Worked
@@ -225,6 +225,6 @@ Each attendee passes the knowledge check at the end of session 5.
 ## Sources
 
 - Atlas Internal Training deck: https://claude.ai/artifact/TwthVVb2AtJMr86eXCJmgW. Source files are in `outputs/atlas-knowledge-series/deck/`. The user journey comes from the deck's journey slide. Feature status comes from the label on each feature slide, read on 2026-11-17. Q3 and Q4 scope comes from the deck's roadmap slides and its Atlas capabilities slide. MerchantView usage comes from Looker and Mixpanel, pulled November 17, 2026.
-- Atlas Overview deck: https://claude.ai/artifact/3dH16ncVcV8tmxSGDMTBi7. Source files are in `outputs/atlas-decks/atlas-overview/`, slides 14 to 16 for the roadmap and migration.
+- Atlas Overview deck: https://claude.ai/artifact/3dH16ncVcV8tmxSGDMTBi7. Source files are in `outputs/atlas-decks/atlas-overview/`, slides 15 to 17 for the roadmap and migration.
 - System structure: Confluence "Draft: Account Hierarchy: Unified Platform" (PROD space, page 4031909778), read 2026-11-18. Merchant status names confirmed by the PM on 2026-11-16.
 - Confluence search on 2026-11-16 found no existing Atlas training or enablement plan.
