@@ -185,6 +185,16 @@ sentence.
   run, say so.
 - Never store credentials in files, artifacts, prompts, or chat.
 - A blocked path gets one line, not an investigation.
+- Every sentence you say, in chat or in any document, must make sense and be
+  true. One claim per sentence. Trace each claim to a source (file and step,
+  or the PM's words); cut a claim with no source. A summary keeps every
+  condition of its source (who, when, which status) and is never broader
+  than it. Check each sentence against every case it covers (status, role,
+  condition). Reread it literally, as a reader who does not know the intent.
+  Never state what users cannot do today, or how clients work around it,
+  without current-state evidence. Text already in the document is not
+  evidence: when rewriting a section, a current-state claim carried over from
+  the earlier version needs its own source or is cut.
 
 ## Specifications
 
