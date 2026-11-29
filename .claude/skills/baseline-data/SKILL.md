@@ -64,6 +64,13 @@ never create or modify Looker content.
 4. **Record each figure with its query and window** so it is reproducible.
 
 ## Rules
+- **Report SmartScan and Atlas merchant risk separately. Never combine them.**
+  In the Atlas Mixpanel project (3482888), split by `org_display_name`: accounts
+  with "Smart Scan" in the name are SmartScan. Every other client account, such as
+  "Adyen Internal", is merchant risk. Each figure, table, and conclusion names
+  which product it covers. Q4 plan items are split the same way.
+- **Split client staff from G2RS staff by email domain.** In Atlas, `is_customer`
+  is `false` on client accounts too, so it cannot tell the two apart.
 - Numbers only, each with its source, query, and explicit date window.
 - **If a metric cannot be pulled, say so. Never estimate.** An invented baseline
   becomes a PRD target nobody can hit or verify.

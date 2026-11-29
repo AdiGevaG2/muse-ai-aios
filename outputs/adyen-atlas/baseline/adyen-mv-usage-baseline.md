@@ -83,26 +83,26 @@ Users are split by email domain here: `@adyen.com` is Adyen, any other domain is
 
 ## Account size, Looker
 
-Merchant records under the Adyen billing account, not deleted, by portfolio:
+Merchant records under the Adyen billing account, not deleted, by portfolio. Corrected 2026-11-26: the first pull added the `mhu.count_urls_mhu` field, which counted a merchant once per URL and gave 635,177.
 
 | Portfolio | Merchants |
 |---|---|
-| Sonar - Advanced | 469,819 |
-| Sonar Acquiring | 61,645 |
-| Sonar AO - Acquiring | 61,274 |
-| Sonar Manage | 14,667 |
-| Sonar Entity | 14,533 |
-| Sonar PayFac | 9,456 |
-| Sonar non-Acquiring | 1,801 |
+| Sonar - Advanced | 266,239 |
+| Sonar Manage | 13,582 |
+| Sonar Entity | 12,097 |
+| Sonar Acquiring | 11,973 |
+| Sonar PayFac | 9,156 |
+| Sonar AO - Acquiring | 5,748 |
 | Sonar Lead Evaluation | 1,009 |
-| Sonar AO - Platforms | 568 |
-| Sonar Investigation | 405 |
-| **Total** | **635,177** |
+| Sonar non-Acquiring | 776 |
+| Sonar Investigation | 103 |
+| Sonar AO - Platforms | 5 |
+| **Total** | **320,688** |
 
 ## Conflicts
 
 - **Portfolio list.** The QBR deck lists Adyen's 6 portfolios as Sonar Advanced, Sonar Acquiring, Sonar AO, Managed, Payfac, Sonar Banking. Adyen users actually work in Sonar AO - Platforms and never open Sonar Banking. The deck's "Sonar AO" could mean AO - Acquiring, AO - Platforms, or both.
-- **Merchant count.** Looker has a yes/no field per merchant called `monitoring`. It says "No" for every Adyen merchant, which cannot be true while about 348K Adyen URLs are scanned a month (QBR deck). The field cannot be trusted, so Looker cannot say how many Adyen merchants are being scanned today. The 635,177 figure counts every merchant Adyen has added and not deleted, including ones no longer scanned.
+- **Merchant count.** Looker has a yes/no field per merchant called `monitoring`. It says "No" for every Adyen merchant, which cannot be true while about 348K Adyen URLs are scanned a month (QBR deck). The field cannot be trusted, so Looker cannot say how many Adyen merchants are being scanned today. The 320,688 figure counts every merchant Adyen has added and not deleted, including ones no longer scanned.
 
 ## What this means for the Atlas slides
 
@@ -112,7 +112,7 @@ Recommendation, not measured data. Each line ties an Atlas feature on QBR slide 
 |---|---|
 | Seamless portfolio navigation | 1,986 portfolio switches by 10 of 12 users in 90 days |
 | Cross-portfolio visibility, one dashboard | Adyen users work across 6 portfolios; 6 users already open the executive dashboard |
-| Flexible portfolio management, merchant groups | 635,177 merchant records across 10 portfolios |
+| Flexible portfolio management, merchant groups | 320,688 merchant records across 10 portfolios |
 | Self-service keyword management | Rules Customizer opened twice in 90 days, after Adyen reported it broken in July. A self-service story needs to show it works, not just that it exists. |
 
 Not on slide 24 but central to Adyen's day: the findings review workflow (status, notes, snooze, disputes, bulk actions). The deck does not tell Adyen how this carries over to Atlas.
