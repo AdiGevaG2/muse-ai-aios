@@ -1,0 +1,13 @@
+:root {
+  --navy: #03045E;
+  --violet: #832AD0;
+  --orange: #FF8500;
+  --blue: #1510FF;
+  --ink-2: #4A4D7A;
+  --ink-3: #7A7D9C;
+  --page: #F7F8FC;
+  --line: #E6E8F2;
+}
+section {
+  font-family: 'Inter', Arial, sans-serif;
+}
