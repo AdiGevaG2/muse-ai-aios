@@ -1,0 +1,15 @@
+# Payoneer wiki log (newest first)
+
+- 2026-11-26 - Ingested G2 vs EverC capability summary. Created [[payoneer-g2-vs-everc-capabilities]]; updated overview, services, pain points, gaps, index. Links drawn: QI 60-minute target to the Oct 2025 SLA breaches; Checkout's missing merchant-history signals to the RFI and At Risk status; two-vendor onboarding to the client's decision-orchestration ask. Monitoring comparison tagged hunch (no source comparison exists).
+
+- 2026-11-26 - Ingested product-definitions summary. Its first half repeats the core-vs-Checkout summary already stored, so only the new half was saved. Created [[payoneer-products-glossary]]; updated overview, contracts, At Risk page, services, gaps, index. Links drawn: PMM and GO definitions to the contract lines; HUMINT to Proactive (marked as the summary's inference). PMM expanded to Persistent Merchant Monitoring.
+
+- 2026-11-26 - Ingested internal QBR prep deck (5 slides). Created [[payoneer-at-risk-and-qbr-plan]]; rewrote [[payoneer-contracts-and-arr]] to add the G2RS platform (PMM, GO), group ACV $932K and an expiry calendar; updated overview, services, RFI and renewal, gaps, index. Links drawn: "At Risk" reason to the Checkout RFI; three expiries (1 Jan, 30 Apr, 1 Jun 2027) to the status. Resolved the unknown on legacy G2 products; $932K reconciles with the three totals, which supports $397K. Added conflicts 12-14.
+
+- 2026-11-26 - Ingested contracts and ARR slide (image plus transcription). Created [[payoneer-contracts-and-arr]]; updated overview, services, RFI and renewal, gaps, index. Links drawn: slide expiry dates to the CSM's June 2027 renewal; Checkout Transaction Laundering to the 2019 core custom service; core HUMINT (RIS) to Proactive. New finding: core MerchantView expires 1 Jan 2027. Added conflicts 8-11.
+
+- 2026-11-26 - Ingested CSM email on the Checkout call. Created [[payoneer-checkout-rfi-and-renewal]] and [[payoneer-client-needs-and-asks]]; updated overview, goals and history, gaps, index. Links drawn: client orchestration ask to the Mar 2025 real-time onboarding page; client AI agents to RIS analyst work; RFI to open pain points. Renewal date moved from Unknown to June 2027 (client-stated); contracts attached to the email were not provided.
+
+- 2026-11-26 - Ingested core-vs-Checkout research summary. Created [[payoneer-core-vs-checkout]]; updated overview, setup, pain points, gaps, index. Links drawn: Checkout issues to pain points; Checkout QI scans to the Oct 2025 SLA breach; Checkout auto-release to 2018 auto-hold goal. Added conflicts 5-7 and one unknown (contract/billing split).
+
+- 2026-11-26 - Ingested two sources: EverC case study (PDF) and internal research summary (18 Confluence/Jira/Slack refs). Created 6 pages in `ingestion/`, `index.md`, `log.md`. Links drawn: overview to all five detail pages; services to pain points (add-on upsell echoes 2018 asks); setup to pain points (dedicated tenant, incidents); goals to gaps (3x-5x claim unverified). 4 conflicts and 5 unknowns logged in [[payoneer-open-gaps-and-conflicts]].

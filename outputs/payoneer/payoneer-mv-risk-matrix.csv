@@ -1,0 +1,748 @@
+finding_type,finding_sub_type,category,system_default,Neer,Neer Social,Neer Checkout DS,Neer Checkout DTC
+3,10000,0742 - Veterinary Services,No risk,not set,not set,Critical,Critical
+3,11041,0743 - Wine Producers,No risk,not set,not set,Critical,Critical
+3,11042,0744 - Champagne Producers,No risk,not set,not set,Critical,Critical
+3,10001,0763 - Agricultural Co-Operatives,No risk,not set,not set,Critical,Critical
+3,10184,0780 - Horticultural Services,No risk,not set,not set,Critical,Critical
+3,10052,1520 - General Contractors-Residential And Commercial,No risk,not set,not set,High,High
+3,10099,1711 - Air Conditioning Contractors - Sales And Installation,No risk,not set,not set,High,High
+3,10053,1731 - Electrical Contractors,No risk,not set,not set,High,High
+3,10054,1740 - Insulation - Contractors,No risk,not set,not set,High,High
+3,10055,1750 - Carpentry Contractors,No risk,not set,not set,High,High
+3,10056,1761 - Roofing - Contractors,No risk,not set,not set,High,High
+3,10057,1771 - Contractors - Concrete Work,No risk,not set,not set,High,High
+3,10058,1799 - Contractors - Special Trade,No risk,not set,not set,High,High
+65,20176,24-pay s.r.o.,No risk,No risk,not set,not set,not set
+3,10226,2741 - Miscellaneous Publishing And Printing,No risk,not set,not set,Medium,Medium
+3,10243,"2791 - Typesetting, Plate Making and Related Services",No risk,not set,not set,High,High
+3,10021,2842 - Specialty Cleaning,No risk,not set,not set,High,High
+3,10678,3035 - (Tap) Portugal,No risk,not set,not set,Low,Low
+3,10690,3047 - (Thy) Turkey,No risk,not set,not set,Low,Low
+3,10687,3064 - Adria Airways,No risk,not set,not set,Critical,Critical
+3,10862,3354 - Action Auto Rental,No risk,not set,not set,Critical,Critical
+3,10868,3364 - Agency Rent-A-Car,No risk,not set,not set,Critical,Critical
+3,10872,3374 - Accent Rent-A-Car,No risk,not set,not set,Critical,Critical
+3,10893,3412 - A1 Rent-A-Car,No risk,not set,not set,Critical,Critical
+3,10914,3441 - Advantage Rent A Car,No risk,not set,not set,Critical,Critical
+65,20000,360 Photo Contest,No risk,No risk,not set,not set,not set
+3,10471,3681 - Adams Mark Hotels,No risk,not set,not set,Critical,Critical
+65,20001,3dcart Shopping Cart,No risk,No risk,not set,not set,not set
+3,10590,4011 - Railroads,No risk,not set,not set,Critical,Critical
+3,10591,"4111 - Commuter Transport, Ferries",No risk,not set,not set,Critical,Critical
+3,10592,4112 - Passenger Railways,No risk,not set,not set,Critical,Critical
+3,10189,4119 - Ambulance Services,No risk,not set,not set,Critical,Critical
+3,10593,4121 - Taxicabs/Limousines,No risk,not set,not set,Critical,Critical
+3,10594,4131 - Bus Lines,No risk,not set,not set,Critical,Critical
+3,10595,4214 - Delivery Services,No risk,not set,not set,Critical,Critical
+3,10596,4215 - Courier Services,No risk,not set,not set,Critical,Critical
+3,10244,4225 - Storage,No risk,not set,not set,Critical,Critical
+3,10295,4411 - Cruise Lines,No risk,not set,not set,Critical,Critical
+3,10597,4457 - Boat Rentals And Leases,No risk,not set,not set,Critical,Critical
+3,10598,"4468 - Marinas, Service And Supplies",No risk,not set,not set,Critical,Critical
+3,10600,"4582 - Airports, Flying Fields",No risk,not set,not set,Critical,Critical
+3,10296,"4722 - Travel Agencies, Tour Operators",No risk,not set,not set,Critical,Critical
+3,10297,4723 - Tui Travel - Germany,No risk,not set,not set,Critical,Critical
+3,10589,4761 - Telemarketing Of Travel Related Services,No risk,not set,not set,High,High
+3,10601,4784 - Tolls/Bridge Fees,No risk,not set,not set,Critical,Critical
+3,10602,4789 - Transportation Services,No risk,not set,not set,Critical,Critical
+3,10043,4812 - Telecommunications Equipment,No risk,not set,not set,Low,Low
+3,10047,4813 - Special Telecom Merchants,No risk,not set,not set,Low,Low
+3,10044,4814 - Fax Services,No risk,not set,not set,Low,Low
+3,10048,4815 - Visaphone,No risk,not set,not set,Low,Low
+3,10218,4816 - Computer Network Services,High,Medium,Medium,not set,not set
+3,10045,4821 - Telegraph Services,No risk,not set,not set,Critical,Critical
+3,10123,4829 - Money Orders - Wire Transfer,No risk,not set,not set,Critical,Critical
+3,10603,5013 - Motor Vehicle Supplies And New Parts,No risk,not set,not set,High,High
+3,10100,5021 - Office And Commercial Furniture,No risk,not set,not set,High,High
+3,10060,5039 - Construction Materials,No risk,not set,not set,High,High
+3,10236,5044 - Office and Photographic Equipment,No risk,not set,not set,Low,Low
+3,10219,"5045 - Computers, Computer Peripheral Equipment, Software",No risk,not set,not set,Low,Low
+3,10278,5046 - Commercial Equipment,No risk,not set,not set,High,High
+3,10190,"5047 - Medical, Dental, Hospital Equipment And Supplies",No risk,not set,not set,High,High
+3,10061,5051 - Metal Service Centers And Offices,No risk,not set,not set,High,High
+3,10050,5065 - Electrical Parts And Equipment,No risk,not set,not set,High,High
+3,10062,5072 - Hardware Equipment And Supplies,No risk,not set,not set,High,High
+3,10063,5074 - Plumbing And Heating Equipment And Supplies,No risk,not set,not set,High,High
+3,10064,5085 - Industrial Supplies,No risk,not set,not set,High,High
+3,10213,"5094 - Precious Stones And Metals, Watches And Jewelry",No risk,not set,not set,High,High
+3,10279,5099 - Durable Goods,No risk,not set,not set,Low,Low
+3,10005,5111 - Office Supplies,No risk,not set,not set,Low,Low
+3,10234,"5122 - Drugs, Drug Proprietors, And Druggists Sundries",High,Critical,Critical,Critical,Critical
+3,10029,"5131 - Piece Goods, Notions, And Other Dry Goods",No risk,not set,not set,High,High
+3,10030,5137 - Uniforms And Commercial Clothing,No risk,not set,not set,Low,Low
+3,10031,5139 - Commercial Footwear,No risk,not set,not set,Low,Low
+3,10065,5169 - Chemicals And Allied Products,No risk,not set,not set,High,High
+3,10604,5172 - Petroleum And Petroleum Products,No risk,not set,not set,Critical,Critical
+3,10011,"5192 - Books, Periodicals, And Newspapers",No risk,not set,not set,Low,Low
+3,10185,"5193 - Florists Supplies, Nursery Stock And Flowers",No risk,not set,not set,Critical,Critical
+3,10006,"5198 - Paints, Varnishes, And Supplies",No risk,not set,not set,Low,Low
+3,10280,5199 - Non-Durable Goods,No risk,not set,not set,Low,Low
+3,10101,5200 - Home Supply Warehouse Stores,No risk,not set,not set,Low,Low
+3,10066,5211 - Lumber And Building Materials Stores,No risk,not set,not set,Low,Low
+3,10007,5231 - Glass Stores,No risk,not set,not set,Low,Low
+3,10225,5251 - Hardware Stores,No risk,not set,not set,Low,Low
+3,10186,5261 - Nurseries - Lawn And Garden Supply Store,No risk,not set,not set,Low,Low
+3,10605,5271 - Mobile Home Dealers,No risk,not set,not set,High,High
+3,10281,5300 - Wholesale Clubs,No risk,not set,not set,Low,Low
+3,10292,5309 - Duty Free Store,No risk,not set,not set,Low,Low
+3,10282,5310 - Discount Stores,No risk,not set,not set,Low,Low
+3,10283,5311 - Department Stores,No risk,not set,not set,Low,Low
+3,10284,5331 - Variety Stores,No risk,not set,not set,Low,Low
+3,10285,5399 - Misc. General Merchandise,No risk,not set,not set,Low,Low
+3,10207,5407 - Security Credit,No risk,not set,not set,Critical,Critical
+3,10086,5411 - Grocery Stores,No risk,not set,not set,High,High
+3,10087,5422 - Freezer And Locker Meat Provisioners,No risk,not set,not set,Critical,Critical
+3,10088,5441 - Candy Stores,No risk,not set,not set,High,High
+3,10093,5451 - Dairy Products Stores,No risk,not set,not set,Critical,Critical
+3,10089,5462 - Bakeries,No risk,not set,not set,Critical,Critical
+3,10187,5499 - Misc. Food Stores,No risk,not set,not set,Critical,Critical
+3,10606,5511 - Car & Truck Dealers (New & Used),No risk,not set,not set,High,High
+3,10607,5521 - Car & Truck Dealers (Used Only),No risk,not set,not set,High,High
+3,10102,5531 - Automobile Supply Stores,No risk,not set,not set,High,High
+3,10609,5532 - Automotive Tire Stores,No risk,not set,not set,High,High
+3,10610,5533 - Automotive Parts And Accessories Stores,No risk,not set,not set,High,High
+3,10611,5541 - Service Stations,No risk,not set,not set,Critical,Critical
+3,10612,5542 - Automated Fuel Dispensers,No risk,not set,not set,Critical,Critical
+3,10613,5551 - Boat Dealers,No risk,not set,not set,Critical,Critical
+3,11053,5552 - Electric Vehicle Charging,No risk,not set,not set,High,High
+3,10614,"5561 - Camper, Recreational And Utility Trailer Dealers",No risk,not set,not set,High,High
+3,10615,5571 - Motorcycle Shops And Dealers,No risk,not set,not set,High,High
+3,10616,5592 - Motor Homes Dealers,No risk,not set,not set,Critical,Critical
+3,10617,5598 - Snowmobile Dealers,No risk,not set,not set,Critical,Critical
+3,10618,5599 - Miscellaneous Auto Dealers,No risk,not set,not set,High,High
+3,10032,5611 - Mens And Boys Clothing And Accessories Stores,No risk,not set,not set,Low,Low
+3,10033,5621 - Womens Ready-To-Wear Stores,No risk,not set,not set,Low,Low
+3,10078,5631 - Womens Accessory And Specialty Shops,No risk,not set,not set,Low,Low
+3,10034,5641 - Childrens And Infants Wear Stores,No risk,not set,not set,Low,Low
+3,10035,5651 - Family Clothing Stores,No risk,not set,not set,Low,Low
+3,10036,"5655 - Sports Apparel, Riding Apparel Stores",No risk,not set,not set,Low,Low
+3,10037,5661 - Shoe Stores,No risk,not set,not set,Low,Low
+3,10038,5681 - Furriers And Fur Shops,No risk,not set,not set,High,High
+3,10039,5691 - Mens And Womens Clothing Stores,No risk,not set,not set,Low,Low
+3,10040,"5697 - Tailors, Seamstress, Mending, And Alterations",No risk,not set,not set,Low,Low
+3,10079,5698 - Wig And Toupee Stores,No risk,not set,not set,Medium,Medium
+3,10080,5699 - Miscellaneous Apparel And Accessory Shops,No risk,not set,not set,Low,Low
+3,10103,"5712 - Furniture, Home Furnishing And Equipment Stores",No risk,not set,not set,High,High
+3,10104,5713 - Floor Covering Stores,No risk,not set,not set,Low,Low
+3,10105,"5714 - Drapery, Window Covering And Upholstery Stores",No risk,not set,not set,Low,Low
+3,11034,5715 - Alcoholic Beverage Wholesalers,No risk,not set,not set,Critical,Critical
+3,10106,"5718 - Fireplace, Fireplace Screens, And Accessories Stores",No risk,not set,not set,Low,Low
+3,10107,5719 - Miscellaneous Home Furnishing Specialty Stores,No risk,not set,not set,Low,Low
+3,10108,5722 - Household Appliance Stores,No risk,not set,not set,Low,Low
+3,10051,5732 - Electronic Sales,No risk,not set,not set,Low,Low
+3,10012,"5733 - Music Stores, Musical Instruments, Piano Sheet Music",No risk,not set,not set,High,High
+3,10220,5734 - Computer Software Stores,No risk,not set,not set,High,High
+3,10013,5735 - Record Shops,No risk,not set,not set,High,High
+3,10090,5811 - Caterers,No risk,not set,not set,Critical,Critical
+3,10091,5812 - Eating Places And Restaurants,No risk,not set,not set,Critical,Critical
+3,10002,5813 - Drinking Places,No risk,not set,not set,Critical,Critical
+3,10092,5814 - Fast Food Restaurants,No risk,not set,not set,Critical,Critical
+3,10018,5815 - Media,No risk,not set,not set,High,High
+3,11033,5816 - Digital Goods - Games,High,High,High,not set,High
+3,10224,5817 - Applications (Excludes Games),No risk,not set,not set,High,High
+3,11032,5818 - Digital Goods - Multi-Category,No risk,not set,not set,High,High
+3,10235,5912 - Drug Stores And Pharmacies,High,High,High,Critical,Critical
+3,10003,"5921 - Package Stores - Beer, Wine, And Liquor",No risk,not set,not set,Critical,Critical
+3,10286,5931 - Used Merchandise And Secondhand Stores,No risk,not set,not set,High,High
+3,10287,5932 - Antique Shops,No risk,not set,not set,Critical,Critical
+3,10293,5933 - Pawn Shops And Salvage Yards,No risk,not set,not set,Critical,Critical
+3,10619,5935 - Wrecking And Salvage Yards,No risk,not set,not set,Critical,Critical
+3,10067,5937 - Antique Reproductions,No risk,not set,not set,Critical,Critical
+3,10620,5940 - Bicycle Shops,No risk,not set,not set,Low,Low
+3,10270,5941 - Sporting Goods Stores,No risk,not set,not set,Low,Low
+3,10014,5942 - Book Stores,No risk,not set,not set,High,High
+3,10008,"5943 - Stationery Stores, Office And School Supply Stores",No risk,not set,not set,Low,Low
+3,10081,"5944 - Watch, Clock, Jewelry, And Silverware Stores",No risk,not set,not set,Low,Low
+3,10015,"5945 - Hobby, Toy, And Game Shops",No risk,not set,not set,Low,Low
+3,10237,5946 - Camera And Photographic Supply Stores,No risk,not set,not set,Low,Low
+3,10182,"5947 - Card Shops, Gift, Novelty, And Souvenir Shops",No risk,not set,not set,Low,Low
+3,10041,5948 - Leather Goods and Luggage Stores,No risk,not set,not set,Medium,Medium
+3,10042,"5949 - Sewing, Needle, Fabric, And Price Goods Stores",No risk,not set,not set,Low,Low
+3,10009,5950 - Glassware/Crystal Stores,No risk,not set,not set,Low,Low
+3,10111,5960 - Direct Marketing- Insurance Service,No risk,not set,not set,Critical,Critical
+3,10049,5961 - Mail Order Houses Including Catalog Order Stores,No risk,not set,not set,High,High
+3,10113,5963 - Door-To-Door Sales,No risk,not set,not set,Critical,Critical
+3,10114,5964 - Direct Marketing - Catalog Merchant,No risk,not set,not set,High,High
+3,10115,5965 - Direct Marketing,No risk,not set,not set,High,High
+3,10116,5966 - Direct Marketing- Outbound Telemarketing Merchant,High,Medium,Medium,not set,not set
+3,10118,5968 - Direct Marketing - Continuity/Subscription Merchant,High,Medium,Medium,not set,not set
+3,10119,5969 - Direct Marketing,No risk,not set,not set,High,High
+3,10010,5970 - Artists Supply And Craft Shops,No risk,not set,not set,High,High
+3,10070,5971 - Art Dealers And Galleries,No risk,not set,not set,High,High
+3,10212,5972 - Stamp And Coin Stores,No risk,not set,not set,Low,Low
+3,10261,5973 - Religious Goods Stores,No risk,not set,not set,Low,Low
+3,11040,5974 - Rubber Stamp Stores- Reserved For National Use,No risk,not set,not set,Low,Low
+3,10191,"5975 - Hearing Aids - Sales, Service, And Supply Stores",No risk,not set,not set,Critical,Critical
+3,10192,5976 - Orthopedic Goods Prosthetic Devices,No risk,not set,not set,Critical,Critical
+3,10188,5977 - Cosmetic Stores,No risk,not set,not set,Low,Low
+3,10227,"5978 - Typewriter Stores - Sales, Rental, Service",No risk,not set,not set,Low,Low
+3,10621,5983 - Fuel Dealers (,No risk,not set,not set,Critical,Critical
+3,10183,5992 - Florists,No risk,not set,not set,Critical,Critical
+3,10294,5993 - Cigar Stores And Stands,High,High,High,Critical,Critical
+3,10016,5994 - News Dealers And Newsstands,No risk,not set,not set,Low,Low
+3,11025,"5995 - Pet Shops, Pet Food, And Supplies",No risk,not set,not set,Low,Low
+3,10271,"5996 - Swimming Pools - Sales, Service, And Supplies",No risk,not set,not set,Low,Low
+3,10288,5997 - Electric Razor Stores - Sales And Service,No risk,not set,not set,Low,Low
+3,10298,5998 - Tent And Awning Shops,No risk,not set,not set,Low,Low
+3,10289,5999 - Miscellaneous And Specialty Retail Stores,No risk,not set,not set,Low,Low
+3,10124,6010 - Financial Institutions - Manual Cash Disbursements,No risk,not set,not set,Critical,Critical
+3,10125,6011 - Financial Institutions - Manual Cash Disbursements,No risk,not set,not set,Critical,Critical
+3,10141,6012 - Financial Institutions - Merchandise And Services,High,Critical,Critical,Critical,Critical
+3,10004,6050 - Quasi Cash - Member Financial Institution,No risk,not set,not set,Critical,Critical
+3,10210,"6051 - Non-FI - Foreign Currency, Money Orders",High,Critical,Critical,Critical,Critical
+3,10211,6211 - Security Brokers/Dealers,High,Critical,Critical,Critical,Critical
+3,10142,"6300 - Insurance Sales, Underwriting, And Premiums",No risk,not set,not set,Critical,Critical
+3,10144,6381 - Insurance Premiums,No risk,not set,not set,Critical,Critical
+3,10143,6399 - Insurance,No risk,not set,not set,Critical,Critical
+3,10127,6529 - Remote Stored Value Load,No risk,not set,not set,Critical,Critical
+3,10128,6530 - Remote Stored Value Load - Merchant,No risk,not set,not set,Critical,Critical
+3,10129,6531 - Payment Service Provider - Money Transfer,No risk,not set,not set,Critical,Critical
+3,10130,6532 - Payment Service Provider - Member FI,No risk,not set,not set,Critical,Critical
+3,10131,6533 - Payment Service Provider - Merchant,No risk,not set,not set,Critical,Critical
+3,10132,6534 - Money Transfer - Member Financial Institution,No risk,not set,not set,Critical,Critical
+3,10133,6535 - Value Purchase-Member Financial Institiution,No risk,not set,not set,Critical,Critical
+3,11031,6536 - MoneySend Intracountry,No risk,not set,not set,Critical,Critical
+3,11030,6537 - MoneySend Intercountry,No risk,not set,not set,Critical,Critical
+3,11029,6538 - MoneySend Funding,No risk,not set,not set,Critical,Critical
+3,11061,6539 - Funding Transaction (Excluding MoneySend),No risk,not set,not set,Critical,Critical
+3,11028,6540 - POI Funding Transactions,No risk,not set,not set,Critical,Critical
+3,10208,6611 - Savings Bonds - Securities-Brokers/Dealers,No risk,not set,not set,Critical,Critical
+3,10209,6760 - Savings Bonds - Cash,No risk,not set,not set,Critical,Critical
+3,10299,7011 - Lodging,No risk,not set,not set,Critical,Critical
+3,10084,7012 - Timeshares,No risk,not set,not set,Critical,Critical
+3,10272,7032 - Sporting And Recreational Camps,No risk,not set,not set,Low,Low
+3,10300,7033 - Trailer Parks And Camp Grounds,No risk,not set,not set,Critical,Critical
+3,10022,"7210 - Laundry, Cleaning, And Garment Services",No risk,not set,not set,High,High
+3,10023,7211 - Laundry - Family And Commercial,No risk,not set,not set,High,High
+3,10024,7216 - Dry Cleaners,No risk,not set,not set,High,High
+3,10025,7217 - Carpet And Upholstery Cleaning,No risk,not set,not set,High,High
+3,10238,7221 - Photographic Studios,No risk,not set,not set,Low,Low
+3,10217,7230 - Barber And Beauty Shops,No risk,not set,not set,Low,Low
+3,10027,7251 - Shop Repair Shops And Shoe Shine Parlors,No risk,not set,not set,Low,Low
+3,10245,7261 - Funeral Service And Crematories,No risk,not set,not set,Critical,Critical
+3,10242,7273 - Dating And Escort Services,High,Critical,Critical,Critical,Critical
+3,10138,7276 - Tax Preparation Service,No risk,not set,not set,Critical,Critical
+3,10246,"7277 - Counseling Service - Debt, Marriage, Personal",No risk,not set,not set,Critical,Critical
+3,10247,"7278 - Buying/Shopping Services, Clubs",No risk,not set,not set,High,High
+3,11038,7295 - Babysitting Services,No risk,not set,not set,High,High
+3,10082,"7296 - Clothing Rental - Costumes, Formal Wear, Uniforms",No risk,not set,not set,High,High
+3,10216,7298 - Health And Beauty Shops,No risk,not set,not set,Low,Low
+3,10248,7299 - Miscellaneous Personal Services,No risk,not set,not set,Critical,Critical
+3,10249,7311 - Advertising Services,No risk,not set,not set,High,High
+3,10139,7321 - Consumer Credit Reporting Agencies,No risk,not set,not set,Critical,Critical
+3,10122,7322 - Debt Collection Agencies,No risk,not set,not set,Critical,Critical
+3,10241,7332 - Blueprinting And Photocopying Services,No risk,not set,not set,High,High
+3,10239,"7333 - Commercial Photography, Art And Graphics",No risk,not set,not set,High,High
+3,10250,"7338 - Quick Copy, Reproduction And Blueprinting Services",No risk,not set,not set,High,High
+3,10228,7339 - Stenographic And Secretarial Support Services,No risk,not set,not set,High,High
+3,10028,7341 - Window Cleaning Services,No risk,not set,not set,High,High
+3,10251,7342 - Disinfecting Services,No risk,not set,not set,High,High
+3,10026,"7349 - Cleaning And Maintenance, Janitorial Services",No risk,not set,not set,High,High
+3,10229,"7361 - Employment Agencies, Temporary Help Services",No risk,not set,not set,High,High
+3,10221,7372 - Computer Programming,No risk,not set,not set,High,High
+3,10252,7375 - Information Retrieval Services,No risk,not set,not set,High,High
+3,10222,7379 - Computer Maintenance And Repair Services,No risk,not set,not set,High,High
+3,10253,"7392 - Management, Consulting, And Public Relations Services",No risk,not set,not set,High,High
+3,10254,7393 - Protective And Security Services,No risk,not set,not set,High,High
+3,10068,7394 - Equipment Rental And Leasing Services,No risk,not set,not set,High,High
+3,10240,"7395 - Photofinishing Laboratories, Photo Developing",No risk,not set,not set,High,High
+3,10255,7399 - Business Services,No risk,not set,not set,High,High
+3,10624,7511 - Truck Stop,No risk,not set,not set,High,High
+3,10626,7513 - Truck/Utility Trailer Rentals,No risk,not set,not set,Critical,Critical
+3,10627,7519 - Recreational Vehicle Rentals,No risk,not set,not set,Critical,Critical
+3,10628,"7523 - Parking Lots, Garages",No risk,not set,not set,Critical,Critical
+3,10134,7524 - Express Payment Service Merchants - Parking Lot,No risk,not set,not set,Critical,Critical
+3,10608,7531 - Auto Body Repair Shops,No risk,not set,not set,High,High
+3,10622,7534 - Tire Retreading And Repair,No risk,not set,not set,High,High
+3,10631,7535 - Auto Paint Shops,No risk,not set,not set,High,High
+3,10632,7538 - Auto Service Shops,No risk,not set,not set,High,High
+3,10633,7542 - Car Washes,No risk,not set,not set,High,High
+3,10634,7549 - Towing Services,No risk,not set,not set,High,High
+3,10223,7622 - Radio Repair Shops,No risk,not set,not set,High,High
+3,10259,7623 - Air Conditioning And Refrigeration Repair Shops,No risk,not set,not set,High,High
+3,10109,7629 - Electrical And Small Appliance Repair Shops,No risk,not set,not set,High,High
+3,10083,"7631 - Watch, Clock, And Jewelry Repair",No risk,not set,not set,High,High
+3,10110,7641 - Furniture,No risk,not set,not set,High,High
+3,10069,7692 - Welding Repair,No risk,not set,not set,High,High
+3,10290,7699 - Repair Shops And Related Services -Miscellaneous,No risk,not set,not set,High,High
+3,10135,7778 - Citishare Cash Advance,No risk,not set,not set,Critical,Critical
+3,10179,7800 - Government-Owned Lotteries,High,Critical,Critical,Critical,Critical
+3,10180,7801 - Government - Licensed Casinos (Online Gambling),High,Critical,Critical,Critical,Critical
+3,10181,7802 - Government-Licensed Horse/Dog Racing,High,Critical,Critical,Critical,Critical
+3,10071,7829 - Motion Pictures And Video,No risk,not set,not set,High,High
+3,10072,7832 - Motion Picture Theaters,No risk,not set,not set,High,High
+3,10136,7833 - Express Payment Service Merchants - Motion Pict,No risk,not set,not set,High,High
+3,10263,"7911 - Dance Halls, Studios And Schools",No risk,not set,not set,High,High
+3,10074,7922 - Theatrical Producers,No risk,not set,not set,High,High
+3,10017,"7929 - Bands, Orchestras, And Miscellaneous Entertainers",No risk,not set,not set,High,High
+3,10273,7932 - Billiard And Pool Establishments,No risk,not set,not set,High,High
+3,10274,7933 - Bowling Alleys,No risk,not set,not set,High,High
+3,10275,7941 - Commercial Sports,No risk,not set,not set,High,High
+3,10301,7991 - Tourist Attractions And Exhibits,No risk,not set,not set,High,High
+3,10276,7992 - Golf Courses - Public,No risk,not set,not set,High,High
+3,10075,7993 - Video Amusement Game Supplies,No risk,not set,not set,High,High
+3,10076,7994 - Video Game Arcades/Establishments,No risk,not set,not set,High,High
+3,10145,7995 - Betting,High,Critical,Critical,Critical,Critical
+3,10077,"7996 - Amusement Parks, Carnivals, Circuses, Fortune Tellers",No risk,not set,not set,High,High
+3,10277,7997 - Membership Clubs,No risk,not set,not set,High,High
+3,11026,7998 - Aquariums,No risk,not set,not set,High,High
+3,10302,7999 - Miscellaneous Recreation Services,No risk,not set,not set,High,High
+3,10193,8011 - Doctors And Physicians,No risk,not set,not set,Critical,Critical
+3,10194,8021 - Dentists And Orthodontists,No risk,not set,not set,High,High
+3,10195,8031 - Osteopaths,No risk,not set,not set,Critical,Critical
+3,10196,8041 - Chiropractors,No risk,not set,not set,Critical,Critical
+3,10197,8042 - Optometrists And Ophthalmologists,No risk,not set,not set,Critical,Critical
+3,10198,"8043 - Opticians, Opticians Goods And Eyeglasses",No risk,not set,not set,Critical,Critical
+3,10205,"8044 - Opticians, Optical Goods, And Eyeglasses",No risk,not set,not set,Critical,Critical
+3,10199,8049 - Podiatrists And Chiropodists,No risk,not set,not set,Critical,Critical
+3,10200,8050 - Nursing And Personal Care Facilities,No risk,not set,not set,Critical,Critical
+3,10201,8062 - Hospitals,No risk,not set,not set,Critical,Critical
+3,10202,8071 - Medical And Dental Laboratories,No risk,not set,not set,Critical,Critical
+3,10203,8099 - Medical Services And Health Practitioners,No risk,not set,not set,Critical,Critical
+3,10256,8111 - Legal Services And Attorneys,No risk,not set,not set,Critical,Critical
+3,10264,8211 - Elementary And Secondary Schools,No risk,not set,not set,High,High
+3,10265,8220 - Colleges,No risk,not set,not set,High,High
+3,10266,8241 - Correspondence Schools,No risk,not set,not set,High,High
+3,10267,8244 - Business And Secretarial Schools,No risk,not set,not set,High,High
+3,10268,8249 - Vocational Schools And Trade Schools,No risk,not set,not set,High,High
+3,10269,8299 - Schools And Educational Services,No risk,not set,not set,High,High
+3,10230,8398 - Charitable And Social Service Organizations,No risk,not set,not set,Critical,Critical
+3,10231,"8641 - Civic, Fraternal, And Social Associations",No risk,not set,not set,High,High
+3,10232,8651 - Political Organizations,No risk,not set,not set,Critical,Critical
+3,10262,8661 - Religious Organizations,No risk,not set,not set,Critical,Critical
+3,10642,8675 - Automobile Associations,No risk,not set,not set,High,High
+3,10233,8699 - Membership Organizations,No risk,not set,not set,High,High
+3,10206,8731 - Services-Commercial Physical & Biological Research,No risk,not set,not set,Critical,Critical
+3,10204,8734 - Testing Laboratories ( Non-Medical),No risk,not set,not set,Critical,Critical
+3,10257,8911 - Architectural - Engineering And Surveying Services,No risk,not set,not set,Critical,Critical
+3,10140,"8931 - Accounting, Auditing, And Bookkeeping Services",No risk,not set,not set,Critical,Critical
+3,10258,8999 - Professional Services,No risk,not set,not set,High,High
+3,10020,"9211 - Court Costs, Including Alimony And Child Support",No risk,not set,not set,Critical,Critical
+3,10094,9222 - Fines,No risk,not set,not set,Critical,Critical
+3,10121,9223 - Bail And Bond Payments,No risk,not set,not set,Critical,Critical
+3,10095,9311 - Tax Payments,No risk,not set,not set,Critical,Critical
+3,10096,9399 - Government Services,No risk,not set,not set,Critical,Critical
+3,10098,9405 - Intra - Government Transactions,No risk,not set,not set,Critical,Critical
+3,11027,9406 - Government-owned Lottery,High,Critical,Critical,Critical,Critical
+3,10120,9411 - Government Loan Payments,No risk,not set,not set,Critical,Critical
+3,10260,9700 - Automated Referral Service,No risk,not set,not set,Critical,Critical
+3,10085,9701 - Visa Credential Service,No risk,not set,not set,Critical,Critical
+3,11039,9702 - Gcas Emergency Services (Visa Use Only),No risk,not set,not set,Critical,Critical
+3,10291,"9751 - U.K. Supermarkets, Electronic Hot File",No risk,not set,not set,Critical,Critical
+3,10915,"9752 - U.K. Petrol Stations, Electronic Hot File",No risk,not set,not set,Critical,Critical
+3,10137,9753 - Intra-Company Purchases,No risk,not set,not set,Critical,Critical
+3,10126,9950 - Intra - Company Purchases,No risk,not set,not set,Critical,Critical
+65,20077,99taxis,No risk,No risk,not set,not set,not set
+65,20005,AND CO,No risk,No risk,not set,not set,not set
+65,20008,AVP,No risk,No risk,not set,not set,not set
+1,133,Academic Fraud,High,High,High,Critical,Critical
+65,20166,Acapture B.V.,No risk,No risk,not set,not set,not set
+65,20173,AccentPay Limited,No risk,No risk,not set,not set,not set
+65,20002,ActivityHero,No risk,No risk,not set,not set,not set
+70,355,Address Mismatch,No risk,not set,not set,Medium,Medium
+1,30,Ads Trap,High,Medium,Medium,Critical,Critical
+1,2,Adult Content,High,Critical,Critical,Critical,Critical
+1,192,Adult Entertainment,Medium,High,High,Critical,Critical
+1,51,Adult Website Support,Medium,High,High,Critical,Critical
+65,20136,Adyen B.V.,No risk,No risk,not set,not set,not set
+65,20179,Adyen N.V.,No risk,No risk,not set,not set,not set
+1,28,Affiliate,No risk,Low,Low,Critical,Critical
+1,70,Affiliation Network,High,Medium,Medium,Critical,Critical
+65,20003,Agree.com,No risk,No risk,not set,not set,not set
+1,96,Airlines,Low,High,High,Critical,Critical
+1,6,Alcohol,High,High,High,Critical,Critical
+2,155,Alipay,No risk,No risk,No risk,not set,No risk
+65,20189,Allied Wallet Ltd,No risk,No risk,not set,not set,not set
+65,20078,AmazonServicesLLC,No risk,No risk,not set,not set,not set
+65,20004,AmeriCommerce Payments,No risk,No risk,not set,not set,not set
+65,20079,ApaleoGmbH,No risk,No risk,not set,not set,not set
+65,20006,Aplos Donations,No risk,No risk,not set,not set,not set
+30,74,Associated,Low,Medium,Medium,not set,Low
+30,75,Associator,Low,Medium,Medium,not set,Low
+1,287,Auto-trading tools,High,High,High,Critical,Critical
+65,20140,BD Multimedia SA,No risk,No risk,not set,not set,not set
+65,20013,BSA Payment Platform,No risk,No risk,not set,not set,not set
+1,97,Bail Bonds,Medium,High,High,Critical,Critical
+1,312,Bank Debt Repayment,High,not set,not set,Critical,Critical
+1,98,Bankruptcy Lawyers,Medium,High,High,Critical,Critical
+65,20009,BetterUnite,No risk,No risk,not set,not set,not set
+65,20010,BigCommerce,No risk,No risk,not set,not set,not set
+65,20150,BillPro Limited,No risk,No risk,not set,not set,not set
+1,180,Binary Options Trade,High,Critical,Critical,Critical,Critical
+2,56,Bitcoin Payment,Low,Low,Low,not set,Low
+65,20157,Boacompra Ltda,No risk,No risk,not set,not set,not set
+65,20011,Boatyard,No risk,No risk,not set,not set,not set
+1,162,Brands,High,Medium,Medium,not set,High
+65,20012,Breezeworks,No risk,No risk,not set,not set,not set
+65,20152,Buckaroo B.V.,No risk,No risk,not set,not set,not set
+65,20014,Buildertrend,No risk,No risk,not set,not set,not set
+65,20165,C.V. Smart2Pay Global Services U.A.,No risk,No risk,not set,not set,not set
+65,20112,CASHBILL SPOLKA AKCYJNA,No risk,No risk,not set,not set,not set
+65,20135,CASHDASH UK LIMITED,No risk,No risk,not set,not set,not set
+1,276,CBD Oil,Critical,Critical,Critical,not set,Critical
+1,233,CBD Products,No risk,No risk,No risk,not set,No risk
+65,20133,CURO Payments B.V.,No risk,No risk,not set,not set,not set
+65,20167,CYBERservices S.A.,No risk,No risk,not set,not set,not set
+1,275,Cannabis Seeds,Critical,Critical,Critical,not set,Critical
+31,193,Card Brands Notification Record,Critical,Medium,Medium,not set,Critical
+1,17,Cashing Checks,Medium,Critical,Critical,Critical,Critical
+65,20121,Centrobill Limited,No risk,No risk,not set,not set,not set
+65,20015,Clarity.fm,No risk,No risk,not set,not set,not set
+65,20016,Classy.org,No risk,No risk,not set,not set,not set
+1,79,Cold Weapons,High,Critical,Critical,Critical,Critical
+1,18,Collecting Debts,High,High,High,Critical,Critical
+65,20171,CommDoo GmbH,No risk,No risk,not set,not set,not set
+65,20017,Common Goal Systems,No risk,No risk,not set,not set,not set
+65,20146,Compay GmbH,No risk,No risk,not set,not set,not set
+31,37,Complaints,Medium,High,High,High,High
+1,100,Computer Technical Support,Medium,Medium,Medium,not set,High
+65,20018,Constant Contact,No risk,No risk,not set,not set,not set
+1,43,Copyright Infringement,Critical,Critical,Critical,Critical,Critical
+16,243,Coronavirus Indication,Medium,Medium,Medium,not set,Medium
+1,210,Cosmetics,Medium,Medium,Medium,High,High
+1,279,Counterfeit or Sold Documents,Critical,Critical,Critical,not set,not set
+1,14,Counterfeit/Stolen Goods,Critical,Critical,Critical,not set,Critical
+13,176,Crawling Block Attempt,Critical,Medium,Medium,High,High
+1,102,Credit Card and Identity Theft Protection,Medium,not set,not set,Critical,Critical
+1,19,Credit Restoration Services,High,Medium,Medium,Critical,Critical
+1,200,Crowdfunding,High,High,High,Critical,Critical
+1,217,Crypto Currency,High,High,High,Critical,Critical
+1,134,Cultural Artifacts,Low,Medium,Medium,Critical,Critical
+65,20019,CustomMade,No risk,No risk,not set,not set,not set
+1,44,Cyber Locker,Critical,High,High,not set,Critical
+65,20138,DPA Multimedia EURL,No risk,No risk,not set,not set,not set
+65,20109,DaoPay GmbH,No risk,No risk,not set,not set,not set
+1,40,Dating Service,High,High,High,Critical,Critical
+65,20153,DialCom24 Sp. z o.o.,No risk,No risk,not set,not set,not set
+65,20080,DidiChuxing,No risk,No risk,not set,not set,not set
+1,132,Digital Marketing,Low,No risk,No risk,High,High
+1,179,Digital Wallet,Medium,Low,Low,Critical,Critical
+2,38,Digital Wallet Payment,Medium,No risk,No risk,High,High
+65,20188,Digitalpayment GmbH,No risk,No risk,not set,not set,not set
+1,131,Diplomatic Entities,Low,High,High,Critical,Critical
+65,20020,DoJiggy,No risk,No risk,not set,not set,not set
+65,20139,Docdata Payments B.V.,No risk,No risk,not set,not set,not set
+2,147,Donations,Medium,Medium,Medium,High,High
+65,20124,Dotpay S.A.,No risk,No risk,not set,not set,not set
+70,378,Drop shipping indication,High,not set,not set,No risk,No risk
+1,89,Drug Paraphernalia,High,Critical,Critical,Critical,Critical
+1,35,ENDS Products,High,High,High,Critical,Critical
+65,20187,EPG Financial Services Ltd.,No risk,No risk,not set,not set,not set
+65,20081,EasyTaxiLatam,No risk,No risk,not set,not set,not set
+65,20021,Ecwid,No risk,No risk,not set,not set,not set
+1,273,Edible CBD,Critical,Critical,Critical,not set,Critical
+70,356,Email Mismatch,No risk,not set,not set,Medium,Medium
+65,20128,Emergent Payments Inc.,No risk,No risk,not set,not set,not set
+65,20022,Eventzilla,No risk,No risk,not set,not set,not set
+65,20082,ExpediaCommerceInc,No risk,No risk,not set,not set,not set
+1,138,Extended Warranty,Low,not set,not set,High,High
+1,173,Eye Drops and Contact Lenses,Critical,Medium,Medium,High,High
+65,20083,EzypayPtyLtd,No risk,No risk,not set,not set,not set
+65,20148,FABRYKA GRACZY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA,No risk,No risk,not set,not set,not set
+1,85,Fantasy Sports,High,Medium,Medium,Critical,Critical
+1,94,Financial Institution,Low,Critical,Critical,Critical,Critical
+1,32,Firearms,High,Critical,Critical,Critical,Critical
+1,90,Fireworks,Medium,High,High,Critical,Critical
+65,20084,Flypay,No risk,No risk,not set,not set,not set
+1,93,Forex,High,Critical,Critical,Critical,Critical
+65,20023,Formstack,No risk,No risk,not set,not set,not set
+65,20024,FreshBooks,No risk,No risk,not set,not set,not set
+65,20025,Fusebill,No risk,No risk,not set,not set,not set
+65,20144,GOPAY s.r.o.,No risk,No risk,not set,not set,not set
+1,3,Gambling,High,not set,not set,Critical,Critical
+65,20085,GantnerNv,No risk,No risk,not set,not set,not set
+55,204,Generic URL,Medium,Medium,Medium,Low,Low
+1,62,Get-Rich-Quick Schemes,High,High,High,Critical,Critical
+1,63,Gift Cards,Medium,High,High,High,High
+2,182,Gift Cards Payment,High,Low,Low,not set,High
+65,20027,Giggio,No risk,No risk,not set,not set,not set
+65,20130,Global Collect Services B.V.,No risk,No risk,not set,not set,not set
+65,20086,GoFundMe,No risk,No risk,not set,not set,not set
+70,383,Google Analytics Tag,Low,not set,not set,Low,Low
+1,57,Government Documents and Identifications,High,Medium,Medium,Critical,Critical
+65,20028,GreatAt,No risk,No risk,not set,not set,not set
+1,26,HD DVD and Blu-ray Disc Decryption Devices,Critical,Medium,Medium,not set,Critical
+65,20137,HIPAY SAS (fullservice),No risk,No risk,not set,not set,not set
+65,20125,HIPAY SAS (hi media),No risk,No risk,not set,not set,not set
+65,20030,HPE order,No risk,No risk,not set,not set,not set
+1,211,Hair Extensions,Medium,not set,not set,Critical,Critical
+1,84,Health Beauty Spas,Low,Medium,Medium,Critical,Critical
+70,325,High Risk Jurisdictions,High,Medium,Medium,Critical,Critical
+1,306,High-Risk Securities,High,not set,not set,Critical,Critical
+65,20029,"Horizon Dynamic Web Designs, LLC.",No risk,No risk,not set,not set,not set
+1,163,Hosting Provider,Medium,Low,Low,High,High
+65,20087,Hotmart,No risk,No risk,not set,not set,not set
+65,20190,HydroPay s.r.o.,No risk,No risk,not set,not set,not set
+65,20147,IDC Games S.L.,No risk,No risk,not set,not set,not set
+65,20088,IFoodCOM,No risk,No risk,not set,not set,not set
+1,203,IP Rights Infringement,Critical,Critical,Critical,High,High
+1,202,IP Rights Protected,Medium,Medium,Medium,High,High
+1,283,IPTV,Critical,High,High,not set,Critical
+1,302,IV treatments,High,Medium,Medium,Critical,Critical
+65,20113,Icepay B.V.,No risk,No risk,not set,not set,not set
+16,226,Illegal Food Additives Indication,Critical,Medium,Medium,not set,Critical
+16,221,Illegal Substances Indication,Critical,Medium,Medium,not set,Critical
+1,181,Illegal Wildlife Trade,Critical,High,High,not set,Critical
+65,20031,ImpactFlow,No risk,No risk,not set,not set,not set
+2,104,In-game Currency,Low,High,High,not set,Low
+2,52,Inactive Payment Environment,Low,Medium,Medium,not set,Low
+65,20032,Infusionsoft,No risk,No risk,not set,not set,not set
+13,50,Injected Links,High,High,High,not set,High
+1,230,Insurance,Low,not set,not set,Critical,Critical
+2,156,Internal Currency,Medium,Medium,Medium,Low,Low
+65,20169,International Payout Systems Inc,No risk,No risk,not set,not set,not set
+65,20033,Invoice Ninja,No risk,No risk,not set,not set,not set
+65,20175,Ipay See d.o.o.,No risk,No risk,not set,not set,not set
+65,20163,Iruvey Corporation S.A.,No risk,No risk,not set,not set,not set
+30,153,Is an Affiliate,Low,Low,Low,not set,Low
+1,53,Jammers/Signal Blockers,High,Medium,Medium,Critical,Critical
+65,20035,JobNimbus,No risk,No risk,not set,not set,not set
+65,20036,Joist,No risk,No risk,not set,not set,not set
+65,20037,JotForm,No risk,No risk,not set,not set,not set
+65,20162,Kalixa Accept Limited,No risk,No risk,not set,not set,not set
+65,20038,Kashoo Payments,No risk,No risk,not set,not set,not set
+16,208,Keywords Matching Critical,Critical,Medium,Medium,Medium,Medium
+16,212,Keywords Matching High,High,Medium,Medium,High,High
+16,214,Keywords Matching Low,Low,not set,not set,not set,Medium
+16,213,Keywords Matching Medium,Medium,not set,not set,not set,Low
+1,127,Lawn Garden/Nurseries,Low,Medium,Medium,not set,Low
+70,377,Lawsuit and Legal search,High,not set,not set,High,High
+65,20039,LeagueLobster,No risk,No risk,not set,not set,not set
+65,20040,Leaguer,No risk,No risk,not set,not set,not set
+1,78,Loans,High,Critical,Critical,Critical,Critical
+70,301,Lorem Ipsum,Medium,not set,not set,Low,Low
+65,20041,Ludus,No risk,No risk,not set,not set,not set
+36,160,MATCH,High,High,High,not set,High
+3,76,MCC Mismatch,Low,Medium,Medium,not set,Low
+13,55,Malicious Cyber Activity,High,Critical,Critical,not set,High
+16,222,Marijuana Indication,Critical,Medium,Medium,not set,Critical
+1,282,Marketplaces,High,not set,not set,High,High
+65,20185,Mastercard Payment Gateway Services Client Finance Limited,No risk,No risk,not set,not set,not set
+65,20089,MaxiMobility,No risk,No risk,not set,not set,not set
+65,20184,Maxx-XS BV,No risk,No risk,not set,not set,not set
+1,47,Medical Devices,Medium,Medium,Medium,High,High
+1,303,Medical spas,Medium,not set,not set,Critical,Critical
+16,223,Melatonin Indication,Critical,Medium,Medium,not set,Critical
+65,20158,Merchandise.game BVBA,No risk,No risk,not set,not set,not set
+65,20116,Micropayment AG,No risk,No risk,not set,not set,not set
+65,20120,Micropayment GmbH,No risk,No risk,not set,not set,not set
+68,348,Missing About Us Page,No risk,not set,not set,Medium,Medium
+55,183,Missing Address,Critical,Medium,Medium,Medium,Medium
+68,403,Missing Contact Us,No risk,not set,not set,Medium,Medium
+68,400,Missing MCC,No risk,not set,not set,Medium,Medium
+68,402,Missing Privacy Page,No risk,not set,not set,Medium,Medium
+70,380,Missing Search Option,High,not set,not set,High,Low
+68,347,Missing Shipping and Return,No risk,not set,not set,Medium,Medium
+68,401,Missing T&C,No risk,not set,not set,Medium,Medium
+70,384,Missing or Invalid Email,Critical,not set,not set,Medium,Low
+65,20043,MissionMinder,No risk,No risk,not set,not set,not set
+65,20160,Mistral Pay Ltd,No risk,No risk,not set,not set,not set
+13,48,Misuse/Invalid Seal,Medium,Low,Low,Low,Low
+50,154,Mobile Application,Low,Low,Low,not set,Low
+65,20090,ModMed,No risk,No risk,not set,not set,not set
+65,20149,ModusLink B.V.,No risk,No risk,not set,not set,not set
+65,20129,Mollie B.V.,No risk,No risk,not set,not set,not set
+65,20091,Monetizze,No risk,No risk,not set,not set,not set
+65,20159,MoneyMatrix Limited,No risk,No risk,not set,not set,not set
+1,105,Mortgage or Real Estate Consulting,Medium,Medium,Medium,Critical,Critical
+2,8,Moto,High,Medium,Medium,not set,High
+1,107,Mugshot Removal,Medium,High,High,not set,Medium
+1,201,Multi-level marketing,Medium,not set,not set,Critical,Critical
+65,20170,MultiSafepay B.V.,No risk,No risk,not set,not set,not set
+65,20044,MyNetWire,No risk,No risk,not set,not set,not set
+65,20045,MyStudio Academy,No risk,No risk,not set,not set,not set
+65,20092,Mystoreno,No risk,No risk,not set,not set,not set
+1,49,Negative Option Billing,High,Medium,Medium,Critical,Critical
+1,277,Non-Edible CBD,High,High,High,not set,High
+1,45,Nutraceuticals,Medium,High,High,Critical,Critical
+36,148,OFAC Address Violation,High,Critical,Critical,not set,High
+36,129,OFAC Individual Violation,High,Critical,Critical,not set,High
+65,20093,OLXBrasil,No risk,No risk,not set,not set,not set
+1,135,Official Identifications,No risk,High,High,not set,No risk
+28,60,Offline,Low,Medium,Medium,Critical,Critical
+2,125,Offline Payment,Medium,Medium,Medium,Low,Low
+1,166,Olympic Games Tickets,Medium,High,High,Critical,Critical
+65,20183,Omoney Technology Co. Limited,No risk,No risk,not set,not set,not set
+65,20046,OneParish,No risk,No risk,not set,not set,not set
+28,59,Online,Low,No risk,No risk,not set,Low
+1,199,Online Gaming,High,High,High,Critical,Critical
+1,77,Online Shop Index,Medium,Medium,Medium,not set,Medium
+70,382,Other service providers and payment options,Low,not set,not set,Low,Low
+65,20047,Our Lodge Page,No risk,No risk,not set,not set,not set
+65,20115,PPRO Financial Ltd,No risk,No risk,not set,not set,not set
+65,20054,PREto3,No risk,No risk,not set,not set,not set
+65,20172,PXP Financial Limited,No risk,No risk,not set,not set,not set
+65,20048,Passare,No risk,No risk,not set,not set,not set
+28,164,Password Protected,Low,Medium,Medium,Critical,Critical
+65,20049,PatientConnect365 Payments,No risk,No risk,not set,not set,not set
+65,20123,PayCific International AG,No risk,No risk,not set,not set,not set
+65,20155,PayGol SPA,No risk,No risk,not set,not set,not set
+2,33,PayPal,Low,No risk,No risk,not set,Low
+65,20050,PayRent.com,No risk,No risk,not set,not set,not set
+1,58,Payday Loans,High,Critical,Critical,Critical,Critical
+2,128,Payment Page,Low,No risk,No risk,not set,Low
+65,20127,Paymentwall Inc.,No risk,No risk,not set,not set,not set
+2,65,Payoneer,Low,No risk,No risk,not set,Low
+65,20126,Paysafe Financial Services Ltd. (NetellerGo),No risk,No risk,not set,not set,not set
+65,20122,Payssion Limited,No risk,No risk,not set,not set,not set
+65,20181,Payvision B.V.,No risk,No risk,not set,not set,not set
+1,172,Pharma OTC,Medium,Critical,Critical,Critical,Critical
+16,215,Pharma/ Illegal Substances Indication,Critical,Medium,Medium,not set,Critical
+70,357,Phone Mismatch,No risk,not set,not set,Medium,Medium
+65,20051,Planning Pod,No risk,No risk,not set,not set,not set
+65,20143,Playerize Inc,No risk,No risk,not set,not set,not set
+65,20052,Plooto Inc,No risk,No risk,not set,not set,not set
+65,20053,Pointman,No risk,No risk,not set,not set,not set
+65,20094,Posthaus,No risk,No risk,not set,not set,not set
+30,73,Potential Undisclosed Merchant,Medium,Medium,Medium,Low,Low
+1,209,Precious Metals,Medium,High,High,Critical,Critical
+1,5,Premier League Tickets,High,not set,not set,Critical,Critical
+1,150,Prepaid,Low,Critical,Critical,not set,Low
+1,137,Prepaid Cards,High,High,High,Critical,Critical
+16,224,Prescription Drug Indication,Critical,Medium,Medium,not set,Critical
+1,4,Prescription Drugs,High,not set,not set,Critical,Critical
+2,194,Pricing Patterns,High,High,High,not set,High
+65,20168,PrimeiroPay S.a.r.l.,No risk,No risk,not set,not set,not set
+65,20134,Processing Partners Inc.,No risk,No risk,not set,not set,not set
+1,83,Psychic Services,Low,High,High,High,High
+1,21,Pyramid Schemes,High,High,High,Critical,Critical
+1,46,Questionable Substances,High,Critical,Critical,Critical,Critical
+65,20141,RPDP Robert Paszkowski,No risk,No risk,not set,not set,not set
+1,144,Racism,Critical,High,High,not set,Critical
+16,249,Racism indication,High,not set,not set,Critical,Critical
+65,20055,Rank One Sport Camp Software,No risk,No risk,not set,not set,not set
+65,20095,RappiCOM,No risk,No risk,not set,not set,not set
+70,298,Recurring Billing,Low,not set,not set,High,High
+28,61,Redirect,Low,Medium,Medium,High,High
+1,711,Registered Charities,Critical,Critical,Critical,not set,not set
+65,20151,Rentabiliweb Europe SAS,No risk,No risk,not set,not set,not set
+65,20096,RentleOY,No risk,No risk,not set,not set,not set
+65,20194,Rootpay Spolka z ograniczona odpowiedzialnoscia,No risk,No risk,not set,not set,not set
+65,20164,"SIA ""Royal Pay Europe""",No risk,No risk,not set,not set,not set
+65,20193,SIA AirPay,No risk,No risk,not set,not set,not set
+65,20060,SWRemote,No risk,No risk,not set,not set,not set
+65,20132,Safecharge Limited,No risk,No risk,not set,not set,not set
+31,600,Scamadviser,No risk,not set,not set,Low,Low
+68,406,Scamadviser Irregular Distribution of votes,No risk,not set,not set,High,High
+66,605,Scamadviser Pageviews,No risk,not set,not set,Low,Low
+65,20097,Schibsted,No risk,No risk,not set,not set,not set
+65,20142,Secure Trading Financial Services Limited,No risk,No risk,not set,not set,not set
+1,109,Securities Brokers & Investment Consultants,Medium,Critical,Critical,Critical,Critical
+13,13,Security,High,Medium,Medium,not set,High
+1,161,Selling Bitcoin,High,Critical,Critical,not set,High
+1,54,Sex Toys,Medium,High,High,Critical,Critical
+16,225,Sexual Enhancement Products Indication,Critical,Medium,Medium,not set,Critical
+65,20056,Shirtmasters,No risk,No risk,not set,not set,not set
+65,20057,SignUpGenius,No risk,No risk,not set,not set,not set
+31,602,Sitejabber,No risk,not set,not set,Low,Low
+68,409,Sitejabber Irregular Distribution of votes,No risk,not set,not set,High,High
+65,20154,Skrill Inc. (Quick Checkout),No risk,No risk,not set,not set,not set
+65,20111,Skrill Ltd,No risk,No risk,not set,not set,not set
+65,20118,Skrill Ltd (PayON),No risk,No risk,not set,not set,not set
+65,20110,Skrill Ltd (Quick Checkout),No risk,No risk,not set,not set,not set
+65,20180,Smart Payment Solutions Private Limited,No risk,No risk,not set,not set,not set
+1,274,Smokable CBD,Critical,Critical,Critical,not set,Critical
+70,375,Social Media,Low,not set,not set,Low,Low
+1,114,Social Media Activity-Not in Use,Medium,Low,Low,not set,Medium
+1,285,Social Media Marketing,Critical,Medium,Medium,not set,Critical
+1,86,Sports Forecasting or Odds Making,Medium,High,High,Critical,Critical
+65,20058,SportsPlus Sports Platform,No risk,No risk,not set,not set,not set
+65,20098,Sportsengine,No risk,No risk,not set,not set,not set
+1,281,Stored Value,High,not set,not set,Critical,Critical
+23,169,Stripe,No risk,No risk,No risk,not set,No risk
+70,20195,Support Email Missing,High,not set,not set,High,Medium
+70,20197,Support Email Sent,High,not set,not set,Low,Low
+70,386,Support Email with reply,Low,not set,not set,Low,Low
+70,385,Support Email without reply,High,not set,not set,Medium,Medium
+65,20108,Suraway Ltd.,No risk,No risk,not set,not set,not set
+68,407,Suspicious Review Activity,No risk,not set,not set,High,High
+65,20059,SwimTopia,No risk,No risk,not set,not set,not set
+65,20099,Sympla,No risk,No risk,not set,not set,not set
+65,20178,Syspay Limited,No risk,No risk,not set,not set,not set
+1,278,THC Variants,High,High,High,not set,High
+65,20117,TargetMedia B.V.,No risk,No risk,not set,not set,not set
+65,20061,TeamSnap Payments,No risk,No risk,not set,not set,not set
+1,175,Teeth Whitening,Critical,Low,Low,not set,Critical
+1,314,Telemarketing,High,Medium,Medium,not set,not set
+52,187,Test Transaction Executed,Medium,Low,Low,Low,Low
+52,188,Test Transaction Not Completed,Medium,not set,not set,Low,Low
+52,189,Test Transaction Not Verified,Medium,not set,not set,Low,Low
+52,165,Test Transaction Verified,Critical,No risk,No risk,High,High
+52,197,Test Transaction Verified not Matched,Medium,not set,not set,Low,Low
+1,286,Third Party Payment Service Provider,High,not set,not set,Critical,Critical
+1,130,Third Party Payment Service Providers-Not in Use,High,not set,Medium,not set,not set
+23,130,Third Party Payment Service Providers-Not in Use,High,Medium,not set,not set,Low
+65,20062,Ticketbud,No risk,No risk,not set,not set,not set
+1,219,Ticketing,Low,High,High,Critical,Critical
+65,20100,TicketingGroup,No risk,No risk,not set,not set,not set
+65,20063,Time To Pet,No risk,No risk,not set,not set,not set
+1,111,Timeshares,Medium,Medium,Medium,Critical,Critical
+65,20114,TinTel B.V.,No risk,No risk,not set,not set,not set
+1,34,Tobacco,High,not set,not set,Critical,Critical
+65,20064,TournamentTiger,No risk,No risk,not set,not set,not set
+31,235,Transaction Laundering Denylist,Critical,not set,not set,High,High
+1,284,Traveler Visa Services,High,not set,not set,Critical,Critical
+16,227,Tretinoin Indication,Critical,Medium,Medium,not set,Critical
+31,601,Trustpilot,No risk,not set,not set,Low,Low
+68,408,Trustpilot Irregular Distribution of votes,No risk,not set,not set,High,Low
+65,20192,Tumilo GmbH,No risk,No risk,not set,not set,not set
+65,20174,"UAB ""ZEN Global""",No risk,No risk,not set,not set,not set
+65,20182,UAB Alternative Payments,No risk,No risk,not set,not set,not set
+65,20191,UAB Glocash Payment,No risk,No risk,not set,not set,not set
+53,174,URL Detected by EverC,Low,Medium,Medium,High,High
+31,248,US-Warning Letters,Critical,not set,not set,High,High
+65,20067,UTR Powered By Oracle,No risk,No risk,not set,not set,not set
+65,20101,Uber,No risk,No risk,not set,not set,not set
+65,20102,UberDirect,No risk,No risk,not set,not set,not set
+65,20065,Ularas Payments,No risk,No risk,not set,not set,not set
+65,20066,UltraCart Payments,No risk,No risk,not set,not set,not set
+23,81,Unauthorized 3rd Party Service Provider,High,High,High,not set,High
+1,171,Unsupervised Money Transfer,High,Critical,Critical,Critical,Critical
+30,170,Unsupported Redirect,No risk,No risk,No risk,not set,No risk
+70,379,Unusual Pricing,High,not set,not set,High,Low
+23,115,Using Third Party Payment Service Provider,Low,No risk,No risk,not set,Low
+2,117,VISA,No risk,No risk,No risk,not set,No risk
+1,288,VPN,High,Medium,Medium,Critical,Critical
+65,20103,VTEXCommerce,No risk,No risk,not set,not set,not set
+65,20104,Ventrata,No risk,No risk,not set,not set,not set
+70,324,Verified Bad Addresses,High,Medium,Medium,Medium,Medium
+30,186,Verified Transaction Launderer,Critical,not set,not set,High,High
+30,185,Verified Undisclosed URL,Critical,High,High,High,High
+16,228,Veterinary Products Indication,Critical,Medium,Medium,not set,Critical
+1,307,Video Entertainment Rental Stores,High,not set,not set,Critical,Critical
+31,118,Violations History,Low,Medium,Medium,Critical,Critical
+1,311,Virtual Assets,High,High,High,Critical,Critical
+2,116,Virtual Currency,Low,High,High,High,High
+65,20145,Virtual Goods S.R.L,No risk,No risk,not set,not set,not set
+65,20068,Visibook,No risk,No risk,not set,not set,not set
+65,20071,WeDidIt,No risk,No risk,not set,not set,not set
+1,198,Web Services,Medium,Low,Low,not set,High
+31,603,Web of Trust,No risk,not set,not set,Low,Low
+65,20070,WebStarts Store,No risk,No risk,not set,not set,not set
+1,12,Webcams,High,Critical,Critical,Critical,Critical
+65,20069,Webconnex Payments,No risk,No risk,not set,not set,not set
+70,376,Website Hosting Country,Low,not set,not set,Critical,Critical
+13,64,Website Not Secure,High,Low,Low,Low,Low
+13,268,Website Security Unknown,High,Medium,Medium,Low,Low
+70,381,Website Traffic Data,Low,not set,not set,No risk,No risk
+1,313,Wholesale Pharmaceuticals,High,not set,not set,Critical,Critical
+65,20186,Wirecard Bank AG,No risk,No risk,not set,not set,not set
+65,20105,Wix,No risk,No risk,not set,not set,not set
+65,20072,Wizevents,No risk,No risk,not set,not set,not set
+65,20073,Workiz,No risk,No risk,not set,not set,not set
+65,20161,WorldPay AP Ltd,No risk,No risk,not set,not set,not set
+65,20177,Worldpay Sweden AB,No risk,No risk,not set,not set,not set
+65,20107,Xsolla (USA) Inc.,No risk,No risk,not set,not set,not set
+65,20075,YBB Technology,No risk,No risk,not set,not set,not set
+65,20074,Yapsody App,No risk,No risk,not set,not set,not set
+65,20076,Zoho,No risk,No risk,not set,not set,not set
+65,20106,ZoopTecnologia,No risk,No risk,not set,not set,not set
+65,20007,athletechs Registrations,No risk,No risk,not set,not set,not set
+30,72,e-Commerce in ecosystem,High,Medium,Medium,Low,Low
+2,196,e-Vouchers,High,Medium,Medium,not set,High
+65,20119,eMerchantPay Limited,No risk,No risk,not set,not set,not set
+65,20156,ePlatnosci sp. z o.o. sp. k.,No risk,No risk,not set,not set,not set
+65,20131,euPago - Instituicao de Pagamento LDA,No risk,No risk,not set,not set,not set
+65,20026,fuseSPORT,No risk,No risk,not set,not set,not set
+65,20034,invoiceASAP,No risk,No risk,not set,not set,not set
+65,20042,mHelpDesk Payments,No risk,No risk,not set,not set,not set
