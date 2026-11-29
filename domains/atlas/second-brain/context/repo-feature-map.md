@@ -12,6 +12,29 @@ BASE_OLD="$CODE_REPOS_ROOT/merchant-view-legacy-ec"
 BASE_NEW="$CODE_REPOS_ROOT/unified-platform-new"
 ```
 
+GitHub org: `https://github.com/evercompliant`. Repositories per the
+`ai-toolkits` reverse-engineering `feature-locations.md` (commit `9941939`):
+
+```
+evercompliant/
+├── mvserver                    # Legacy Grails monolith
+├── merv-global-services        # First-gen Spring Boot services (multi-module Gradle)
+├── gateway                     # Kafka aggregator/splitter (Spring Boot)
+├── mvnextgen                   # Event-driven processors (Maven Spring Boot)
+├── merchantviewui              # Legacy Angular UI
+├── mlrc-merchant               # New merchant service (multi-module Gradle)
+├── mlrc-finding                # New finding service
+├── mlrc-analysis               # New analysis service
+├── mlrc-risk                   # New risk service
+├── mlrc-status                 # New status service
+├── mlrc-account                # New account service
+├── mlrc-notification           # New notification service
+├── mlrc-bff-2.0                # Backend-for-frontend
+├── mlrc-monitoring             # Monitoring/observability
+├── everc-global-services       # Cross-cutting global services
+└── marketview-portal           # New React UI
+```
+
 **Coverage gap:** everything below is ex-EverC only (legacy Grails/Spring →
 `mlrc-*`). It does not cover `single-platform-legacy-g2`
 (`code-repos-git/single-platform-legacy-g2/g2-singlePlatform`) — the G2RS
