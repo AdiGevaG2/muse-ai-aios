@@ -237,6 +237,12 @@ why, e.g. `separate-website-policies-from-findings`, not
 `findings-policy-separation` or a UI-component name. Confirm the name with the
 PM before creating the folder.
 
+**Every deck is saved in the repo.** When you create or change a deck, save its
+files under the relevant output folder, `outputs/<feature-or-client>/slides/<deck-name>/`,
+pulled from the live artifact so the PM's page edits are kept. A deck that
+exists only as an artifact or in the scratchpad is not saved. If no output
+folder fits, ask which one.
+
 **Stay inside the feature the PM named.** When the PM names a feature, read
 and edit only that feature's documents: its `outputs/<feature-name>/` folder
 and its own brain pages. Never open, edit, or propagate into another feature's
