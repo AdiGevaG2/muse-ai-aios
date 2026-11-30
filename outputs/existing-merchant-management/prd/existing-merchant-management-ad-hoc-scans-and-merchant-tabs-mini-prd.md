@@ -63,6 +63,10 @@ Download the prototype, then open it in Chrome: [merchant-decisions-sandbox.html
 
 A user can trigger an ad-hoc scan for a merchant in any status except Awaiting Results, with monitoring on or off in the current portfolio. There is no quota.
 1. On the merchant page, the user selects **New Scan**. The button is unavailable while the merchant is Awaiting Results in the current portfolio. For users other than a risk analyst, risk manager, or org admin, the button is unavailable.
+
+   <img src="../prototype/screenshots/adhoc-10-approved.png" alt="1.1 Approved: New Scan available" width="700">
+
+   <img src="../prototype/screenshots/adhoc-14-unavailable-awaiting.png" alt="1.1 New Scan unavailable while Awaiting Results" width="700">
 2. Atlas shows the heading "Ad-hoc scan for [merchant name]" and a list of services. The list shows every service enabled in the current portfolio, in Onboarding or in Monitoring, each listed once. No service is selected when the list opens.
 
    <img src="../prototype/screenshots/04-rescan-services.png" alt="1.1 Service selection for a scan" width="560">
@@ -70,29 +74,71 @@ A user can trigger an ad-hoc scan for a merchant in any status except Awaiting R
    Screenshot for service layout. The labels are specified above and below.
 
 3. The user selects one or more services. The **Scan** button is unavailable until at least one service is selected. The buttons are **Scan** and **Go Back**.
-4. The user selects **Scan**. The scan starts at once. For a service the merchant lacks the required data for, the scan does not run and shows as failed.
+4. The user selects **Scan**. The scan starts at once. For a service the merchant lacks the required data for, the scan does not run, and the service shows "Scan didn't finish on this URL" in the **Ad-hoc Scans** tab.
+
+   <img src="../prototype/screenshots/adhoc-03-scan-running.png" alt="1.1 Scan running, merchant status unchanged" width="700">
+
+   <img src="../prototype/screenshots/adhoc-07-failed-service.png" alt="1.1 A service that did not run" width="700">
 5. When the scan is complete, the results show in the **Ad-hoc Scans** tab.
+
+   <img src="../prototype/screenshots/adhoc-05-tab-results.png" alt="1.1 Ad-hoc Scans tab with the finished scan" width="700">
 6. The status stays as it is while the scan runs. When the results arrive, the status follows the rules for a later scan in the Merchant Status per Portfolio mini PRD. Monitoring does not change.
+
+   <img src="../prototype/screenshots/adhoc-13-status-after-scan.png" alt="1.1 Approved merchant moved to To Review after a scan with a new risk finding" width="700">
 7. While a scan is running for a service, the service list marks it "Scan in progress".
+
+   <img src="../prototype/screenshots/adhoc-06-in-progress.png" alt="1.1 Services marked Scan in progress" width="560">
 8. If the user selects Go Back, or closes the list with X or Escape, no scan starts.
 9. If no service is enabled in the current portfolio, Atlas shows the heading "Ad-hoc scan for [merchant name]" and, in place of the list, the message "No services are enabled in [portfolio name]. To enable services, go to Settings." The only button is Close.
+
+   <img src="../prototype/screenshots/adhoc-16-no-services.png" alt="1.1 No services enabled" width="560">
 
 #### Part 2: Merchant page tabs
 
 **2.1 Merchant page tabs**
 1. The merchant page has three tabs: **Onboarding**, **Monitoring**, and **Ad-hoc Scans**.
 2. The **Onboarding** tab shows the merchant's Onboarding scans in the current portfolio and their results.
+
+   <img src="../prototype/screenshots/adhoc-17-tab-onboarding.png" alt="2.1 Onboarding tab" width="700">
 3. The **Monitoring** tab shows the merchant's Monitoring scans in the current portfolio and their results.
+
+   <img src="../prototype/screenshots/adhoc-18-tab-monitoring.png" alt="2.1 Monitoring tab" width="700">
 4. The **Ad-hoc Scans** tab shows every ad-hoc scan for the merchant in the current portfolio and its results.
+
+   <img src="../prototype/screenshots/adhoc-32-adhoc-empty.png" alt="2.1 Ad-hoc Scans tab before any ad-hoc scan" width="700">
+
+   <img src="../prototype/screenshots/adhoc-33-adhoc-awaiting.png" alt="2.1 Ad-hoc Scans tab of an Awaiting Results merchant" width="700">
 5. In the **Ad-hoc Scans** tab, the latest scan shows first. Older ad-hoc scans show below it with their dates.
+
+   <img src="../prototype/screenshots/adhoc-21-history.png" alt="2.1 Latest ad-hoc scan first, older scans below with their dates" width="700">
 6. A finding in the **Ad-hoc Scans** tab has the same actions as a finding in the **Onboarding** and **Monitoring** tabs: the Decision dropdown, comments, snooze, and dispute. This applies to findings from older ad-hoc scans as well. Each finding shows under the scan that found it, with the evidence from that scan. In a portfolio where the merchant is Rejected or Terminated, these actions are unavailable in every tab. See the Merchant Status per Portfolio mini PRD, 1.9.
+
+   <img src="../prototype/screenshots/adhoc-22-finding-actions.png" alt="2.1 Finding actions in the Ad-hoc Scans tab" width="700">
+
+   <img src="../prototype/screenshots/adhoc-23-decision-menu.png" alt="2.1 Decision dropdown" width="700">
+
+   <img src="../prototype/screenshots/adhoc-24-row-menu.png" alt="2.1 Finding menu" width="700">
+
+   <img src="../prototype/screenshots/adhoc-25-url-menu.png" alt="2.1 URL menu in the Ad-hoc Scans tab" width="700">
+
+   <img src="../prototype/screenshots/adhoc-26-monitoring-row-menu.png" alt="2.1 The same finding menu in the Monitoring tab" width="700">
+
+   <img src="../prototype/screenshots/adhoc-27-terminated-onboarding.png" alt="2.1 Terminated merchant, Onboarding tab" width="700">
+
+   <img src="../prototype/screenshots/adhoc-28-terminated-monitoring.png" alt="2.1 Terminated merchant, Monitoring tab" width="700">
 7. Two findings with the same finding ID are the same finding. It has one decision, shown in every tab where it appears, and a change in one tab shows in the others. A decision, a snooze, and a dispute belong to the portfolio, so a decision, snooze, or dispute in one portfolio does not show in another. Comments belong to the portfolio, store, and category: findings in the same store and category in a portfolio share one comment thread, shown in every tab where they appear. A redirect finding has its own thread. A comment in one portfolio does not show in another portfolio.
 8. A new scan never overwrites the existing state of a finding. A finding that a new scan finds again keeps its decision, snooze, and dispute. The comment thread stays as it was. Under the new scan, the finding shows the evidence from the new scan. Under the older scan, it shows the evidence from the older scan.
 9. Until the first Monitoring scan completes, the **Monitoring** tab shows an empty state waiting for Monitoring scans.
+
+   <img src="../prototype/screenshots/adhoc-30-monitoring-empty.png" alt="2.1 Monitoring tab empty state" width="700">
 10. Onboarding findings stay in the **Onboarding** tab, including findings no user acted on. A Monitoring scan does not move, close, or remove them.
 11. When a Monitoring scan finds the same finding as an Onboarding scan, the Onboarding decision carries over to the finding in the **Monitoring** tab once that scan completes.
 12. Findings from Onboarding scans and from Monitoring scans both count toward the merchant's risk.
 13. The merchant page opens on the **Onboarding** tab when the merchant has no Monitoring scan, and on the **Monitoring** tab when it has Monitoring scans.
+
+   <img src="../prototype/screenshots/adhoc-19-default-onboarding.png" alt="2.1 Opens on Onboarding when there is no Monitoring scan" width="700">
+
+   <img src="../prototype/screenshots/adhoc-20-default-monitoring.png" alt="2.1 Opens on Monitoring when there is a Monitoring scan" width="700">
 
 <br>
 
@@ -118,7 +164,7 @@ A user can trigger an ad-hoc scan for a merchant in any status except Awaiting R
 **Scenario: Service without the required data**
 - Given a merchant in portfolio A without the data a service requires, such as a URL for WebID
 - When a user selects that service and selects **Scan**
-- Then the scan does not run for that service, and the scan shows as failed in the **Ad-hoc Scans** tab
+- Then the scan does not run for that service, and the service shows "Scan didn't finish on this URL" in the **Ad-hoc Scans** tab
 
 **Scenario Outline: Leave the service list without scanning**
 - Given a merchant that is Approved in portfolio A, with no scan running
