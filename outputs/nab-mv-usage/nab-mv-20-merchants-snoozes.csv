@@ -1,0 +1,213 @@
+snooze.snooze_id,snooze.url,snooze.snooze_type,snooze.snooze_period,snooze.snooze_finding_status,snooze.text,snooze.action,snooze.finding_sub_type,snooze.is_snoozed
+,http://mimotopes.com/,domain,,,,start,,No
+,http://saltwatermarine.com.au/,domain,,,,start,,No
+240,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+240,http://saltwatermarine.com.au/,domain,,,,sent,221,Yes
+240,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,268,No
+240,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+240,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes
+240,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,142,No
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,59,No
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,143,No
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,352,No
+240,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+240,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,10613,No
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,224,No
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,225,No
+240,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,221,No
+240,http://saltwatermarine.com.au/,domain,,,,sent,75,Yes
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,1102,No
+240,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+240,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,75,No
+243,http://saltwatermarine.com.au/,domain,2,IN_PROGRESS,Set snooze,submit,,No
+245,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,75,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+245,http://saltwatermarine.com.au/,domain,,,,sent,221,Yes
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,352,No
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,75,No
+246,http://mimotopes.com/,domain,,,,sent,352,Yes
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,300,No
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,158,No
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,1102,No
+246,http://mimotopes.com/,domain,,,,sent,75,Yes
+246,http://mimotopes.com/,domain,,,,sent,158,Yes
+246,http://mimotopes.com/,domain,,,,sent,300,Yes
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,142,No
+246,http://mimotopes.com/,domain,,,,sent,142,Yes
+246,http://mimotopes.com/,domain,,,,sent,59,Yes
+246,http://mimotopes.com/,domain,,,,sent,128,Yes
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,59,No
+246,http://mimotopes.com/,domain,,,,sent,1102,Yes
+246,http://mimotopes.com/,domain,,,,sent,10065,Yes
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,10065,No
+246,http://mimotopes.com/,domain,29,IN_PROGRESS,Set snooze,submit,128,No
+247,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,75,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+247,http://saltwatermarine.com.au/,domain,,,,sent,221,Yes
+248,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,352,No
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,225,No
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,75,No
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,224,No
+248,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,221,No
+248,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+248,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+248,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+248,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+248,http://saltwatermarine.com.au/,domain,,,,sent,221,Yes
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,142,No
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,10613,No
+248,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,59,No
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,1102,No
+248,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+248,http://saltwatermarine.com.au/,domain,,,,sent,75,Yes
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,268,No
+248,http://saltwatermarine.com.au/,domain,4,IN_PROGRESS,Set snooze,submit,143,No
+248,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+252,http://saltwatermarine.com.au/,domain,2,IN_PROGRESS,Set snooze,submit,,No
+255,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+255,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,352,No
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,10613,No
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,143,No
+255,http://saltwatermarine.com.au/,domain,,,,sent,75,Yes
+255,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes
+255,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,224,No
+255,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,75,No
+255,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,1102,No
+255,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+255,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,142,No
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,225,No
+255,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,59,No
+255,http://saltwatermarine.com.au/,domain,14,IN_PROGRESS,Set snooze,submit,268,No
+259,http://mimotopes.com/,domain,,,,sent,1102,Yes
+259,http://mimotopes.com/,domain,,,,sent,10065,Yes
+259,http://mimotopes.com/,domain,,,,sent,352,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,352,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,158,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,128,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,128,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,59,No
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,1102,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,10065,No
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,59,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,1102,No
+259,http://mimotopes.com/,domain,,,,sent,158,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,142,No
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,10065,Yes
+259,http://mimotopes.com/,domain,,,,sent,300,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,300,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,352,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,158,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,142,Yes
+259,http://mimotopes.com/,domain,,,,sent,128,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,1102,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,142,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,352,No
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,300,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,128,No
+259,http://mimotopes.com/,domain,,,,sent,142,Yes
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,59,Yes
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,300,No
+259,http://mimotopes.com/,domain,34,IN_PROGRESS,Set snooze,submit,158,No
+259,http://mimotopes.com/,domain,,IN_PROGRESS,,start,10065,Yes
+259,http://mimotopes.com/,domain,,,,sent,59,Yes
+269,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+269,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+269,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+269,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,142,No
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,268,No
+269,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+269,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,225,No
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,1102,No
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,224,No
+269,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,10613,No
+269,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,143,No
+269,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,352,No
+269,http://saltwatermarine.com.au/,domain,11,IN_PROGRESS,Set snooze,submit,59,No
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,352,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,10065,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,75,No
+277,http://mimotopes.com/,domain,,,,sent,10065,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,59,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,10065,No
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,75,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,10065,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,128,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,1102,No
+277,http://mimotopes.com/,domain,,,,sent,128,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,158,Yes
+277,http://mimotopes.com/,domain,,,,sent,59,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,300,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,1102,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,352,No
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,75,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,300,No
+277,http://mimotopes.com/,domain,,,,sent,142,Yes
+277,http://mimotopes.com/,domain,,,,sent,300,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,142,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,142,No
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,300,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,158,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,59,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,158,No
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,59,No
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,352,Yes
+277,http://mimotopes.com/,domain,,,,sent,352,Yes
+277,http://mimotopes.com/,domain,,,,sent,75,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,,start,128,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,142,Yes
+277,http://mimotopes.com/,domain,,IN_PROGRESS,Turn off snooze,turn_off,1102,Yes
+277,http://mimotopes.com/,domain,,,,sent,158,Yes
+277,http://mimotopes.com/,domain,,,,sent,1102,Yes
+277,http://mimotopes.com/,domain,30,IN_PROGRESS,Set snooze,submit,128,No
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,225,No
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,142,No
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,224,No
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,143,No
+278,http://saltwatermarine.com.au/,domain,,,,sent,352,Yes
+278,http://saltwatermarine.com.au/,domain,,,,sent,224,Yes
+278,http://saltwatermarine.com.au/,domain,,,,sent,268,Yes
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,1102,No
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,10613,No
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,352,No
+278,http://saltwatermarine.com.au/,domain,,,,sent,225,Yes
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,268,No
+278,http://saltwatermarine.com.au/,domain,,,,sent,142,Yes
+278,http://saltwatermarine.com.au/,domain,,,,sent,1102,Yes
+278,http://saltwatermarine.com.au/,domain,,,,sent,59,Yes
+278,http://saltwatermarine.com.au/,domain,3,IN_PROGRESS,Set snooze,submit,59,No
+278,http://saltwatermarine.com.au/,domain,,,,sent,143,Yes
+278,http://saltwatermarine.com.au/,domain,,,,sent,10613,Yes

@@ -17,6 +17,9 @@ body { background: var(--bg); color: var(--fg); font-family: var(--font); }
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 h1 { font-size: 24px; font-weight: 700; margin: 0 0 6px; text-wrap: balance; }
 .sub { color: var(--muted); margin: 0 0 18px; max-width: 70ch; line-height: 1.5; }
+.notation { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0 0 16px; font-size: 13px; }
+.notation b { font-weight: 700; }
+.notation span { color: var(--muted); }
 .scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; }
 svg { display: block; min-width: 900px; width: 100%; height: auto; }
 svg text { font-family: var(--font); fill: var(--fg); }
@@ -29,7 +32,6 @@ svg text { font-family: var(--font); fill: var(--fg); }
 .n-new { fill: var(--new); } .n-today { fill: var(--today); }
 .t-new { fill: var(--new-ink) !important; font-weight: 700; font-size: 14px; }
 .t-today { fill: var(--today-ink) !important; font-weight: 700; font-size: 14px; }
-.t-small-new { fill: var(--new-ink) !important; font-size: 11px; }
 .t-small-today { fill: var(--today-ink) !important; font-size: 11px; }
 .badge { fill: var(--badge); stroke: var(--bg); stroke-width: 2; }
 .badge-t { fill: var(--badge-ink) !important; font-size: 12px; font-weight: 700; }
@@ -43,14 +45,13 @@ svg text { font-family: var(--font); fill: var(--fg); }
 .ln.d { border-top-style: dashed; }
 .bd { width: 18px; height: 18px; border-radius: 50%; background: var(--badge); color: var(--badge-ink); font-size: 11px; font-weight: 700; display: inline-grid; place-items: center; }
 h2 { font-size: 15px; margin: 0 0 10px; }
-.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px 40px; }
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 22px 40px; }
 .rules > div { min-width: 0; }
 ul { margin: 0; padding-left: 18px; line-height: 1.55; font-size: 13.5px; }
 li + li { margin-top: 4px; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px; margin-top: 20px; }
 .pair > div { min-width: 0; }
 .pair h2 { margin: 0 0 4px; }
-.pair p { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
 svg.sm { min-width: 480px; }
 .src { margin-top: 26px; font-size: 12px; color: var(--muted); line-height: 1.5; }
 </style>
@@ -58,6 +59,7 @@ svg.sm { min-width: 480px; }
 <div class="wrap">
   <h1>Merchant status in one portfolio</h1>
   <p class="sub">Target behavior from the Decide on and Monitor a Merchant mini PRD. Each status applies to one portfolio. A change in one portfolio does not change the merchant's status or merchant monitoring in its other portfolios.</p>
+  <p class="sub">The bold line on each arrow says what moves the merchant. "Only if" says when the move is allowed. "Then" says what Atlas does after the move.</p>
 
   <div class="scroll">
   <svg viewBox="0 0 1180 770" role="img" aria-label="Merchant status state machine">
@@ -76,83 +78,75 @@ svg.sm { min-width: 480px; }
 
     <!-- start -->
     <circle cx="50" cy="180" r="10" fill="var(--line)"/>
-    <text class="cap" x="50" y="214" text-anchor="middle">Merchant added</text>
-    <text class="cap" x="50" y="229" text-anchor="middle">to portfolio</text>
-    <text class="cap" x="8" y="256">Sent to Onboarding:</text>
-    <text class="cap" x="8" y="271">monitoring off</text>
-    <text class="cap" x="8" y="292">Sent to Monitoring:</text>
-    <text class="cap" x="8" y="307">monitoring on</text>
     <path class="edge" d="M62 180 L140 180" marker-end="url(#ah)"/>
-    <text class="lbl halo" x="100" y="160" text-anchor="middle">Onboarding</text>
-    <text class="lbl halo" x="100" y="146" text-anchor="middle">Monitoring or</text>
+    <text class="lbl-b halo" x="100" y="146" text-anchor="middle">User adds</text>
+    <text class="lbl-b halo" x="100" y="162" text-anchor="middle">merchant</text>
+    <text class="cap halo" x="6" y="214">Then:</text>
+    <text class="cap halo" x="6" y="230">Onboarding: monitoring off</text>
+    <text class="cap halo" x="6" y="245">Monitoring: monitoring on</text>
 
     <!-- Awaiting Results self loop -->
     <path class="edge sys" d="M180 126 C165 72, 235 72, 220 126" marker-end="url(#ah)"/>
-    <text class="lbl halo" x="200" y="58" text-anchor="middle">Running scan: no change</text>
-    <text class="cap halo" x="200" y="42" text-anchor="middle">Status list disabled for users</text>
+    <text class="lbl-b halo" x="200" y="42" text-anchor="middle">Scan running</text>
+    <text class="cap halo" x="200" y="58" text-anchor="middle">Then: no status change</text>
+    <text class="cap halo" x="200" y="316" text-anchor="middle">Users cannot change</text>
+    <text class="cap halo" x="200" y="331" text-anchor="middle">the status here</text>
 
     <!-- AR -> To Review -->
     <path class="edge sys" d="M258 180 L423 180" marker-end="url(#ah)"/>
-    <text class="lbl halo" x="320" y="162" text-anchor="middle">First scan</text>
-    <text class="lbl halo" x="320" y="200" text-anchor="middle">results arrive</text>
+    <text class="lbl-b halo" x="320" y="162" text-anchor="middle">First scan</text>
+    <text class="lbl-b halo" x="320" y="200" text-anchor="middle">results arrive</text>
 
     <!-- To Review <-> Under Review -->
     <path class="edge" d="M455 237 L455 363" marker-start="url(#ah)" marker-end="url(#ah)"/>
-    <text class="lbl halo" x="445" y="296" text-anchor="end">User</text>
-    <text class="lbl halo" x="445" y="312" text-anchor="end">selects</text>
+    <text class="lbl-b halo" x="445" y="296" text-anchor="end">User</text>
+    <text class="lbl-b halo" x="445" y="312" text-anchor="end">selects</text>
     <path class="edge sys" d="M505 365 L505 238" marker-end="url(#ah)"/>
-    <text class="lbl halo" x="515" y="296">New risk</text>
-    <text class="lbl halo" x="515" y="312">finding</text>
+    <text class="lbl-b halo" x="515" y="296">Scan finds a</text>
+    <text class="lbl-b halo" x="515" y="312">new risk finding</text>
 
     <!-- cluster -> Approved -->
     <path class="edge" d="M600 162 L820 162" marker-end="url(#ah)"/>
-    <text class="lbl-b halo" x="710" y="114" text-anchor="middle">User approves</text>
-    <text class="cap halo" x="710" y="131" text-anchor="middle">Atlas asks: add to monitoring?</text>
-    <text class="cap halo" x="710" y="147" text-anchor="middle">Yes: monitoring turns on</text>
+    <text class="lbl-b halo" x="710" y="130" text-anchor="middle">User approves</text>
+    <text class="cap halo" x="710" y="147" text-anchor="middle">Then: asks to add to monitoring</text>
     <!-- Approved -> cluster -->
     <path class="edge" d="M822 202 L602 202" marker-end="url(#ah)"/>
-    <text class="lbl halo" x="710" y="224" text-anchor="middle">User selects To Review</text>
-    <text class="lbl halo" x="710" y="240" text-anchor="middle">or Under Review</text>
+    <text class="lbl-b halo" x="710" y="224" text-anchor="middle">User selects To Review</text>
+    <text class="lbl-b halo" x="710" y="240" text-anchor="middle">or Under Review</text>
 
     <!-- Approved -> To Review on new risk finding -->
     <path class="edge sys" d="M866 124 C820 26, 560 26, 494 124" marker-end="url(#ah)"/>
-    <text class="lbl-b halo" x="680" y="22" text-anchor="middle">Scan finds a new risk finding</text>
-    <text class="cap halo" x="680" y="38" text-anchor="middle">Scheduled scan or rescan</text>
+    <text class="lbl-b halo" x="680" y="30" text-anchor="middle">Scheduled scan or rescan finds a new risk finding</text>
 
     <!-- cluster -> Rejected -->
     <path class="edge" d="M480 510 L480 593" marker-end="url(#ah)"/>
     <text class="lbl-b halo" x="470" y="526" text-anchor="end">User rejects</text>
-    <text class="cap halo" x="470" y="542" text-anchor="end">Only if never Approved here</text>
-    <text class="cap halo" x="470" y="557" text-anchor="end">Monitoring turns off</text>
+    <text class="cap halo" x="470" y="542" text-anchor="end">Only if: never Approved here</text>
+    <text class="cap halo" x="470" y="557" text-anchor="end">Then: monitoring turns off</text>
 
     <!-- cluster -> Terminated -->
     <path class="edge" d="M600 462 L836 616" marker-end="url(#ah)"/>
     <text class="lbl-b halo" x="735" y="482" text-anchor="middle">User terminates</text>
-    <text class="cap halo" x="735" y="498" text-anchor="middle">Only if Approved here before</text>
-    <text class="cap halo" x="735" y="513" text-anchor="middle">Monitoring turns off</text>
+    <text class="cap halo" x="735" y="498" text-anchor="middle">Only if: Approved here before</text>
+    <text class="cap halo" x="735" y="513" text-anchor="middle">Then: monitoring turns off</text>
 
     <!-- Approved -> Terminated -->
     <path class="edge" d="M880 238 L880 590" marker-end="url(#ah)"/>
     <text class="lbl-b halo" x="892" y="400">User terminates</text>
-    <text class="cap halo" x="892" y="416">Monitoring turns off</text>
+    <text class="cap halo" x="892" y="416">Then: monitoring turns off</text>
 
     <!-- returns from monitoring-off group -->
     <path class="edge" d="M395 700 C300 700, 290 520, 358 470" marker-end="url(#ah)"/>
-    <text class="lbl-b halo" x="300" y="606" text-anchor="end">Change status</text>
-    <text class="cap halo" x="300" y="622" text-anchor="end">With confirmation</text>
-    <text class="cap halo" x="300" y="637" text-anchor="end">Monitoring stays off</text>
+    <text class="lbl-b halo" x="300" y="606" text-anchor="end">User changes status</text>
+    <text class="cap halo" x="300" y="622" text-anchor="end">Only if: user confirms</text>
+    <text class="cap halo" x="300" y="637" text-anchor="end">Then: monitoring stays off</text>
     <path class="edge" d="M965 700 C1070 700, 1070 190, 940 182" marker-end="url(#ah)"/>
-    <text class="lbl-b halo" x="1062" y="430">Change status</text>
-    <text class="cap halo" x="1062" y="446">With confirmation</text>
-    <text class="cap halo" x="1062" y="461">Monitoring stays off</text>
-
-    <!-- actions available in any status -->
-    <rect class="group" x="8" y="660" width="300" height="94" rx="12"/>
-    <text class="lbl-b" x="22" y="682">On the merchant page, any status</text>
-    <text class="cap" x="22" y="700">Scan, then Rescan: scans the selected services.</text>
-    <text class="cap" x="22" y="715">Status changes only if a new risk finding is found.</text>
-    <text class="cap" x="22" y="733">Turn On Monitoring: monitoring turns on.</text>
-    <text class="cap" x="22" y="748">Status does not change. Hidden if Rejected or Terminated.</text>
+    <text class="lbl-b halo" x="1056" y="420">User changes</text>
+    <text class="lbl-b halo" x="1056" y="436">status</text>
+    <text class="cap halo" x="1056" y="452">Only if: user</text>
+    <text class="cap halo" x="1056" y="467">confirms</text>
+    <text class="cap halo" x="1056" y="483">Then: monitoring</text>
+    <text class="cap halo" x="1056" y="498">stays off</text>
 
     <!-- nodes -->
     <circle class="n-new" cx="200" cy="180" r="58"/>
@@ -184,8 +178,8 @@ svg.sm { min-width: 480px; }
   <div class="legend">
     <span><i class="dot" style="background:var(--today)"></i>Status in Atlas today</span>
     <span><i class="dot" style="background:var(--new)"></i>New status</span>
-    <span><i class="ln"></i>User action</span>
-    <span><i class="ln d"></i>Atlas sets it after a scan</span>
+    <span><i class="ln"></i>Done by the user</span>
+    <span><i class="ln d"></i>Done by Atlas</span>
     <span><i class="bd">1</i>Merchant list order</span>
   </div>
 
@@ -216,5 +210,5 @@ svg.sm { min-width: 480px; }
     </div>
   </div>
 
-  <p class="src">Sources: Existing Merchant Management, Decide on and Monitor a Merchant mini PRD. Atlas today: merchant ownership and status reverse engineering (status per portfolio; Terminated left only through Reactivate to To Review; no stored status means To Review), and Confluence "HLD: Reopen Merchant Review on New Risk-Increasing Finding", RT-1657.</p>
+  <p class="src">Sources: Existing Merchant Management, Decide on and Monitor a Merchant mini PRD. Atlas today: merchant ownership and status reverse engineering, and Confluence "HLD: Reopen Merchant Review on New Risk-Increasing Finding", RT-1657.</p>
 </div>

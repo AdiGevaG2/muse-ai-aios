@@ -1,0 +1,20 @@
+MV Merchant ID,Website URL,Merchant risk seen in events (event count),Merchant status seen in events (event count),Total events 90 days,Finding status changes,Comments,Snoozes,Other merchant details
+3404795,http://biglit.store/,Critical 29; Low 9; High 4,Monitoring 71,71,"Content: Rejected (2); MCC: Rejected (1)",Not in Mixpanel (note text is not logged; note added events exist),Not in Mixpanel,Not in Mixpanel
+3353621,"http://coolriver.com.au/ (20); http://ww38.coolriver.com.au/ (2); http://facebook.com/61562175299654/ (16)",High 38,Monitoring 43; Deleted 20,63,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3376603,http://dermaviduals.com.au/ (31); http://dermaviduals.co.nz/ (2),Critical 30; Low 3,Monitoring 33,33,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3366321,http://sunriseimports.com.au/,Critical 19,Monitoring 25,25,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3362662,http://parkclinicsydney.com/,High 17,Monitoring 23,23,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3384884,http://markoconnoroptometrist.com.au/,Critical 20,Monitoring 21,21,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3369630,http://zettagrid.com/,Critical 9,Monitoring 20,20,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3355063,http://fundownunder.com.au/,Critical 13; Low 3; Medium 2,Monitoring 19,19,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3387788,http://twofatblokes.com.au/,High 19,Monitoring 19,19,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3371833,http://oztraining.com.au/,Critical 17,Monitoring 18,18,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3355835,http://forbiddenfruit.com.au/,Critical 13; High 3,Monitoring 17,17,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3361426,http://nakedseeds.com.au/,High 10,Monitoring 9; Deleted 8,17,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3392223,http://petquarters.com.au/,High 15,Monitoring 17,17,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3396313,http://joyability.com.au/,Critical 16,Monitoring 20,20,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3371041,http://saltwatermarine.com.au/,Critical 15,Monitoring 15,15,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3360882,http://mimotopes.com/,Critical 15,Monitoring 15,15,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3384804,http://travertinetilessydney.com.au/,Low 12,Monitoring 15,15,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3382079,http://zierschcustomrifles.com.au/,Critical 10; Low 2,Monitoring 14,14,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
+3376323,http://entcare.com.au/,Critical 11,Monitoring 15,15,Not pulled,Not in Mixpanel,Not in Mixpanel,Not in Mixpanel
