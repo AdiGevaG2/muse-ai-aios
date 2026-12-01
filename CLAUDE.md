@@ -115,6 +115,11 @@ conflicts). Ground every product document in the brains first per
 the glossary, surface contradictions and gaps. Create an artifact only when its
 stage occurs. Keep `REQ`/`AC`/`DEC`/`SC`/`IU` IDs stable.
 
+**Every deck is saved in the repo.** When you create or change a deck, save its
+files under `outputs/<feature-or-client>/slides/<deck-name>/`, pulled from the
+live artifact so the PM's page edits are kept. A deck that exists only as an
+artifact or in the scratchpad is not saved. If no output folder fits, ask.
+
 ## Definition of Done
 
 Claims grounded, sources inspected, conflicts surfaced, terms consistent,
