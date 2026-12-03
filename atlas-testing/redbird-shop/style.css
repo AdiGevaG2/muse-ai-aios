@@ -1,0 +1,5 @@
+body{font-family:Arial,sans-serif;margin:0;color:#222}header{background:#c62828;color:#fff;padding:16px 32px}
+header h1{margin:0;font-size:28px}nav{background:#eee;padding:10px 32px}nav a{margin-right:18px;color:#c62828;text-decoration:none;font-weight:bold}
+main{padding:24px 32px;max-width:1000px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid #ddd;padding:12px;border-radius:6px}.card b{display:block}.price{color:#c62828;font-weight:bold}
+footer{background:#222;color:#bbb;padding:16px 32px;font-size:13px;margin-top:40px}

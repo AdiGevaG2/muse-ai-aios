@@ -79,6 +79,11 @@ log it as an open decision and continue.
 - No developer terms in business docs ("cron expression"); use plain language
   and exact values.
 - Define terms in a flowing sentence, never "term (definition)".
+- Every sentence must make sense and be true: one claim, traced to a source
+  (file and step, or the PM's words); a summary keeps every condition of its
+  source (who, when, which status). Never state what users cannot do today, or
+  how clients work around it, without current-state evidence; text carried over
+  from an earlier version is not evidence.
 - Cut every word whose deletion loses no fact: decorative adjectives
   ("robust", "seamless") and filler ("already", "simply", "just").
 
