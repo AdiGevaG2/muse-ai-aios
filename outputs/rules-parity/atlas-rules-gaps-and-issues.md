@@ -212,6 +212,12 @@ These are recommendations, not decisions.
 5. Add MCC, country and site filter conditions.
 6. Move existing MerchantView rules for Adyen, Paddle, Pay.com, Natixis and Moneris, and add templates.
 
+## MCC: to handle with rules
+
+- **MCC mismatch risk (open, must not be dropped).** A mismatch between the reported MCC and the predicted MCC needs its own risk level, separate from the predicted code's risk level. MerchantView has it: the MCC Mismatch finding carries a severity the client sets. Atlas does not: only the predicted code's risk level counts, the same for match and mismatch. Atlas older code had a separate MCC Mismatch finding with its own level, since retired. Decide whether the level is one fixed value set by the client or depends on how different the two codes are. Source: `outputs/mcc-service-atlas/current-state/mcc-end-to-end-reverse-engineering.md`.
+- **MCC condition in MerchantView rules covers the reported MCC only.** The condition "MCC reported is X" compares the URL's reported MCC (`MccTrigger.java`, `isMatch`). Predicted MCC and mismatch cannot be rule conditions: MCC categories are removed from the category condition list (`condition-block.component.ts:54`). "Is not" never matches.
+- **Atlas rules have no MCC condition.**
+
 ## Open questions
 
 - Check how MerchantView rules treat findings marked as false positives.
