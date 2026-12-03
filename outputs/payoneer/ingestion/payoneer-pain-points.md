@@ -17,8 +17,14 @@ Payoneer's instance has had repeated outages and scan delays, Checkout has data-
 ## Findings volume
 After the Jan 2024 Ecosystem growth (200K to 800K URLs), Payoneer complained about the growth in critical and high unreported findings. [verbal] IR ref 9
 
+## Core classification problems (Slack notes, Dec 2026)
+- Payoneer's side: social profiles submitted as URLs; API client that does not see evidence and dislikes false positives; illegal activity through unreported sites goes uncaught. [verbal] SN
+- EverC's side: Payoneer sends up to about 15% of signups and asks for sub-second response before EverC joins onboarding; nobody at Payoneer owns the classification. [verbal] SN
+- Tension with the 2024 complaint above (too many unreported findings vs missed unreported sites): conflict 16 in [[payoneer-open-gaps-and-conflicts]].
+- Detail: [[payoneer-core-business-and-classification]]
+
 ## Upsell gap
-CS was unsure Payoneer was convinced by the MV add-ons: Ecosystem, WebID, MCC, Instant Onboarding, Front Site Detection. [verbal] IR ref 18. These echo the 2018 asks in [[payoneer-services-in-use]] (MCC mismatch, reverse WebID). [hunch]
+CS was unsure Payoneer was convinced by the MV add-ons: Ecosystem, WebID, MCC, Instant Onboarding, Front Site Detection. [verbal] IR ref 18. These echo the 2018 asks in [[payoneer-services-in-use]] (MCC mismatch, reverse WebID). [hunch] Dec 2026: a colleague is not sure Payoneer uses WebID or FSD, and thinks Payoneer may misread Graph outcomes. [verbal] SN ([[payoneer-core-business-and-classification]])
 
 ## By account
 Ecosystem-driven findings volume is a core issue; Shopify redirect and MCC false positives are Checkout issues. [verbal] VC refs 13, 14, 15. The MCC false-positive example is a Precious Metals category case (Feb 2026). [verbal] VC ref 15. The Oct 2025 QI SLA breach likely belongs to Checkout; see [[payoneer-open-gaps-and-conflicts]] item 6. See [[payoneer-core-vs-checkout]].

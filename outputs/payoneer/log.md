@@ -1,5 +1,7 @@
 # Payoneer wiki log (newest first)
 
+- 2026-12-02 - Ingested an internal colleague's Slack notes on core Payoneer. Created [[payoneer-core-business-and-classification]]; updated core vs Checkout, pain points, services, gaps, overview, index. Links drawn: "API client that does not see evidence" to six-month usage (core 122 evidence events vs Checkout 1,651; G2 analysts do 3,646 of 4,723 audits); sub-second demand to the Mar 2025 real-time onboarding proposal; WebID/FSD doubt to the upsell gap; social URLs to Neer Social [hunch]. Added conflicts 15 (what core is) and 16 (unreported findings: too many vs missed) and three unknowns.
+
 - 2026-11-26 - Ingested G2 vs EverC capability summary. Created [[payoneer-g2-vs-everc-capabilities]]; updated overview, services, pain points, gaps, index. Links drawn: QI 60-minute target to the Oct 2025 SLA breaches; Checkout's missing merchant-history signals to the RFI and At Risk status; two-vendor onboarding to the client's decision-orchestration ask. Monitoring comparison tagged hunch (no source comparison exists).
 
 - 2026-11-26 - Ingested product-definitions summary. Its first half repeats the core-vs-Checkout summary already stored, so only the new half was saved. Created [[payoneer-products-glossary]]; updated overview, contracts, At Risk page, services, gaps, index. Links drawn: PMM and GO definitions to the contract lines; HUMINT to Proactive (marked as the summary's inference). PMM expanded to Persistent Merchant Monitoring.

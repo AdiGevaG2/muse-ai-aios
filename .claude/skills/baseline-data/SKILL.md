@@ -72,6 +72,7 @@ never create or modify Looker content.
   which product it covers. Q4 plan items are split the same way.
 - **Split client staff from G2RS staff by email domain.** In Atlas, `is_customer`
   is `false` on client accounts too, so it cannot tell the two apart.
+- **MerchantView client usage: follow `references/mcp-queries.md` § MerchantView client usage.** It fixes the event behind each capability, what a count means (events vs unique actions), and which figures come from Looker (Deboard, WebID). Never report dispute "opened" counts; report submitted as an upper bound; label bulk add/remove as UI actions only.
 - Numbers only, each with its source, query, and explicit date window.
 - **If a metric cannot be pulled, say so. Never estimate.** An invented baseline
   becomes a PRD target nobody can hit or verify.

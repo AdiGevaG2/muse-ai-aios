@@ -18,6 +18,9 @@ Known unknowns and source disagreements. Nothing here is resolved. Back to [[pay
 - Whether Payoneer has a migration plan or timeline to Atlas. Not in either source.
 - Whether core and Checkout are on separate contracts or billing. VC (Salesforce or the CSM would confirm)
 - Status of the Checkout RIS automation and the Proactive-by-email test.
+- Share of core signups sent to EverC: "up to 15%", colleague not certain. [verbal] SN. Base number of signups: Unknown.
+- Whether Payoneer now has an owner for EverC's classification and API integration. [verbal] SN says none for a long time.
+- Whether core uses WebID or FSD; the Looker flag list ([payoneer-mv-usage](../payoneer-mv-usage.md)) shows no WebID or FSD flag. Payoneer's Line of Business codes and how EverC categories would map to them.
 
 ## Conflicts and weak spots
 | # | Item | Source A | Source B | Call |
@@ -40,6 +43,8 @@ Also uncited: "core runs monthly monitoring cycles" and the card-scheme and Shop
 | 12 | G2RS ARR | Deck total "$206,256K" [documented] QD | Lines: $100K + $2,400 + $4,560 = $106,960; $7,104 x 12 = $85,248 [documented] QD | Does not reconcile. The $932K group ACV only works with $206,256, so the lines are probably incomplete or mixed units. Confirm. |
 | 13 | Group value | Group ACV $932K [documented] QD slide 3 | Total Group Contract Value $1.1M [documented] QD slide 5 | Different measures on the same deck. Which one to quote externally: Unknown. |
 | 14 | Dates of the QBR | CSM email: internal prep "next week", QBR in December [documented] CC | Deck: 2 Dec 2026 session titled "Internal Preparation" [documented] QD | Unclear whether 2 Dec is the prep or the client QBR. Confirm. |
+| 15 | What core is | Core = cross-border payouts [documented] VC; case study: 220K merchants [documented] CS | Core = balance with pay-ins and pay-outs; MV screens account holders (businesses, not merchants) for card pay-in eligibility [verbal] SN | Refinement, not a contradiction. "Merchant" counts for core are account holders. Prefer SN framing for core. ([[payoneer-core-business-and-classification]]) |
+| 16 | Unreported sites | 2024: Payoneer complained about growth in critical and high unreported findings [verbal] IR ref 9 | Dec 2026: many account holders process illegal activity through unreported sites and EverC misses it [verbal] SN | Both can hold: too many irrelevant hits and misses on real ones. Which one Payoneer feels most today: Unknown. Confirm before using in the QBR. |
 
 ## Source quality
 - Case study is vendor marketing with a client quote; read it as positioning.
