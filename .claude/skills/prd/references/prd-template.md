@@ -65,11 +65,16 @@ enables.
 Describe the main workflow in 5-8 steps.
 
 1. [Start]
+
+   ![1. Screen and state](../prototype/screenshots/01-[screen].png)
+
 2. [Action]
 3. [System response]
 4. [Decision or validation]
 5. [Outcome]
 6. [Data / audit / reporting captured, if relevant]
+
+Place each prototype screenshot under the step that shows that screen, left-aligned. Not every step needs one. See `.claude/skills/_shared/prototype-screenshots.md`.
 
 Embed an editable, transparent draw.io SVG inline here, named
 `{feature-name}-primary-journey`. Follow `../../_shared/diagram-drawio.md`.
@@ -127,7 +132,7 @@ Then [the system handles it safely and shows a clear recovery path]
 
 ![1. Screen and state](../prototype/screenshots/01-[screen].png)
 
-[One captioned screenshot per screen, in flow order, left-aligned under its numbered caption. `N/A - no prototype` if the feature has none. See `.claude/skills/_shared/prototype-screenshots.md`.]
+[Link only. Screenshots go in User Journeys. `N/A - no prototype` if the feature has none.]
 
 ## UX and Product Behavior
 
@@ -136,6 +141,21 @@ Then [the system handles it safely and shows a clear recovery path]
 - [Condition that must hold before the flow starts. Write "None" if nothing gates the flow.]
 
 ### Requirements
+
+- Part 1, [Flow name]: [one line on what this part covers.]
+- Part 2, [Flow name]: [one line, one bullet per part.]
+
+#### Part 1: [Flow name]
+
+1. [Mandatory summary of the flow: numbered happy-path steps, one short line per action, ending in the outcome. Never cut it as duplication.]
+
+**1.1 [Item title]**
+1. [Requirement. Every line under an item title is numbered.]
+2. [Requirement that introduces a list, e.g. "Atlas shows:"]
+   - [Bullets only for sub-lines under a numbered line.]
+
+**1.2 [Item title]**
+1. [Requirement.]
 
 | Area | Requirement |
 | --- | --- |

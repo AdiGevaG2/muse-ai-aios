@@ -1,5 +1,6 @@
 ---
 name: mini-prd
+model: claude-opus-5-5
 description: Write a short (1-2 page) requirement doc for a dev handoff, skipping discovery/PRD ceremony. Use when the user says "mini prd", "quick requirement doc", "short spec for dev", or the ask is small/well-understood enough that full discovery is overkill. Not /prd, which carries personas, scope, and metrics for larger features.
 ---
 
@@ -23,14 +24,22 @@ straight to a developer.
 ## Write
 
 - Preserve the template's sections and order: TL;DR, Definitions, Problem and
-  Goal, Prototype, Feature Behavior, Acceptance Criteria, Data, Open Questions /
-  Assumptions.
+  Goal, Key Requirements, Prototype, Feature Behavior, Acceptance Criteria,
+  Data, Open Questions / Assumptions.
+- Key Requirements: a short numbered list of what the feature must do, one
+  line each, so the reader gets the "what" at a glance before the journey.
+  State outcomes, not steps; the step-by-step detail stays in Feature
+  Behavior. Every item must be covered by Feature Behavior and Acceptance
+  Criteria.
 - Prototype: required when `outputs/<feature-name>/prototype/` holds a
-  prototype. An `Open prototype` link plus 4-5 captioned screenshots, captured
-  from the prototype per `../_shared/prototype-screenshots.md`: the entry
-  screen, the main action, one error, the confirmation, and the empty state if
-  the flow has one. Never one per state. Omit the section only when no
-  prototype exists.
+  prototype. The section holds only the `Open prototype` link. Omit the
+  section only when no prototype exists.
+- Screenshots: 4-5, captured from the prototype per
+  `../_shared/prototype-screenshots.md`: the entry screen, the main action,
+  one error, the confirmation, and the empty state if the flow has one. Never
+  one per state. No caption text above a screenshot. Each sits in Feature
+  Behavior under the Requirements step (or error/empty-state item) that shows
+  that screen, not in the Prototype section.
   Drop "Open Questions / Assumptions" entirely if there is nothing to put in
   it — don't leave it empty with a placeholder. Separate top-level sections
   with a `<br>` line, matching the template.
@@ -53,6 +62,23 @@ straight to a developer.
   it. Feature Behavior always has two sub-headers: `### Prerequisites` (what
   must hold before the flow starts, or "None") and `### Requirements` (the
   steps and sub-blocks above).
+- Requirements structure: group the items into parts, one per user flow, each
+  under a `#### Part 1: <flow name>` header (colon, not period). Directly
+  under `### Requirements`, before the first part header, put a bullet list
+  with one bullet per part: `- Part 1, <flow name>: <one line on what it
+  covers>`. Do not put a numbered summary list under a part header: Key
+  Requirements already carries it. The bullet list of parts stays. Every line under an item title is numbered (1., 2.);
+  bullets appear only as sub-lines under a numbered line that introduces
+  them, such as "Atlas shows:". Under each part header, one bold item per
+  action labeled `**1.1 <title>**`, `**1.2 <title>**`, then `**2.1 <title>**`
+  in Part 2. Order items as the user moves through the flow. Unrelated flows
+  go in separate parts. A doc with one flow still has `#### Part 1:`. Never
+  label items "Step N.". Cross-references use the number: "See 1.4."
+- Heading hierarchy, so sizes step down in the preview: `#` title, `##`
+  section, `###` sub-section, `#### Part N: <flow name>`, then each item as a
+  bold line `**1.1 <title>**` with its list on the very next line, no blank
+  line between. Never make an item a heading. Size and spacing come from
+  `.vscode/markdown-headings.css`; never add styling inside the doc.
 - Feature Behavior opens with the Figma link, if one exists for this feature
   (check discovery/PRD/README before asking; omit the line entirely if none).
 - Domain terms that name a product capability or mode (e.g. Monitoring,
@@ -65,12 +91,23 @@ straight to a developer.
 - One idea per sentence. Split any bullet that needs "and" more than once
   into sub-bullets or a short list. Lead with the actor or condition ("User
   enters X" / "If Y occurs, Z happens"), not a wall of clause after clause.
-- TL;DR: one line. Problem and Goal: state the gap in 1-2 sentences, then the
-  goal as its own sentence starting "Goal:" — not one dense comma-chained
+- TL;DR: one line. Problem and Goal: state the gap in 1-2 sentences starting
+  with the bold label **Problem:**, then the goal as its own sentence starting
+  with the bold label **Goal:** — not one dense comma-chained
   sentence, and not an informal aside. Follow the goal with three one-line
   labeled items: **Why we need it**, **Value for the client**, and **Why now**.
+  Put a `<br>` line between Problem, Goal, and each labeled item, so they do
+  not read as one dense block.
   Source each from the README, brains, or tickets; if "why now" is unknown,
   omit that line and add it to Open Questions.
+- Keep Problem and Goal short (approved 2026-11-22): the problem in at most 3
+  short sentences, one per pain; the goal in one sentence; Why we need it and
+  Value for the client in 1-2 sentences each. No examples, lists of client
+  types, or restated requirements in this section.
+- Never frame Problem, Goal, or Why we need it around MerchantView ("Atlas
+  replaces MerchantView", "match MerchantView"). Atlas is not a MerchantView
+  parity build. State the client need directly. MerchantView behavior may
+  appear only as current-behavior evidence.
 - Length: 1-2 pages of text plus screenshots. Short does not mean cutting
   required sections or folding acceptance criteria into one-liners.
 - Errors: numbered list, each item one sentence — condition, then result
@@ -86,8 +123,10 @@ straight to a developer.
   - When <action>
   - Then <observable, testable result>
   ```
-  Each distinct case found by the exploration gets its own scenario; do not
-  fold separate cases into another scenario's Given/And.
+  Each distinct case found by the exploration gets its own scenario or its own
+  Examples row; do not fold separate cases into another scenario's Given/And.
+  Consolidate with Rule, Background, and Scenario Outline as set out in
+  `../_shared/scenario-exploration.md`, "Writing the scenarios".
   Then is the check, not a re-narration of the mechanism already described in
   Feature Behavior. Ban vague terms ("works correctly", "handles errors
   gracefully").
@@ -109,6 +148,42 @@ straight to a developer.
 - No persona section, no scope-in/scope-out table, no full analytics plan —
   those stay in `/discovery` + `/prd` for features big enough to need them.
 
+## Gap check before handoff
+
+Required. Never skip it. If time runs out, stop and ask the PM first. About
+five minutes. Run each check only when it applies:
+
+1. **Status by event**, when the feature has statuses. In working notes, not
+   the PRD, list every status against every event: added new, added again or
+   to another portfolio, uploaded again, scan arrives, scan fails or never
+   returns, user changes status, monitoring on/off, API call. Every empty
+   cell goes into the PRD or to the PM as a question.
+2. **Compare with today**, when the PRD adds or changes a status or behavior.
+   Compare it with its closest current equivalent in Atlas code (e.g. a new
+   Rejected against today's Terminated: snoozes, disputes, comments, actions).
+   State what carries over.
+3. **Definitions and API.** Test each defined term against one edge case
+   (already seen, severity changed, excluded source). Add one line on what
+   existing API clients will see.
+
+4. **Every sentence makes sense and is true.** Applies to every sentence in
+   every section of the PRD, and to every sentence in the handoff reply. Before
+   showing any sentence:
+   - One claim per sentence. Never join two outcomes with "and" when they
+     apply to different statuses, roles, or conditions.
+   - Trace each claim to a numbered PRD step or to something the PM said. Cut
+     a claim with no source. When showing a draft to the PM, show the sources
+     next to it.
+   - A summary keeps every condition of its source (who, when, which status)
+     and is never broader than it.
+   - Check it against every case it covers (status, role, condition). Rewrite
+     a sentence that is false for any of them.
+   - Reread it literally, as a reader who does not know the intent.
+   - State what users cannot do today only with current-state evidence or the
+     PM's word.
+
+Report the gaps found, and the PM questions they raise, in the handoff reply.
+
 ## Output
 
 `outputs/<feature-name>/prd/<feature-name>-mini-prd.md`.
@@ -119,3 +194,16 @@ in parallel. Apply fixes, then
 recapture only the screenshots the fixes changed.
 
 After writing, report the artifact and any open items, then stop.
+
+## Confluence page layout
+
+When a mini PRD is saved to Confluence, render the requirements this way
+(approved on the Merchant Status and Monitoring per Portfolio page, 2026-11-20):
+
+- Each subsection header (`1.1 Title`) is a bold paragraph indented one level
+  (`<p style="margin-left: 30px"><strong>1.1 Title</strong></p>`).
+- The numbered steps and any intro text under that header sit at the same
+  indent as the header (`margin-left: 30px`), with typed numbers ("1. ...").
+  Confluence cannot indent a real list, so these are paragraphs, not `<ol>`.
+- Bullets inside a step go one level deeper (`margin-left: 60px`, "• ...").
+- Every update sends the full page body, and the page keeps its parent page.

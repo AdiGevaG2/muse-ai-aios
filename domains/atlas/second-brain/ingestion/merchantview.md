@@ -159,7 +159,8 @@ Insight Services team from outside the platform.
 - **Evidence** = an automatic screenshot of the page where the violation was
   found
 - **Snooze** — defer a finding for a set period rather than ignore it
-- **Disputes** — a structured challenge form with SLA-backed responses
+- **Disputes** — a structured challenge form with SLA-backed responses; see
+  [[finding-disputes]]
 - **Sub-accounts** — umbrella structures for acquirers serving processors/payfacs,
   each configurable independently
 - **Onboarding fields** — only **two mandatory**. EverC uses a customer-generated

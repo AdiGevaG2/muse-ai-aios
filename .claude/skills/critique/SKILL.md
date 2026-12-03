@@ -1,5 +1,6 @@
 ---
 name: critique
+model: sonnet
 description: Critique a product document for contradictions, duplication, unclear or unnecessary statements, untestable requirements, and missing scope boundaries. Use for "critique this", "review my doc", "is this clear", "tighten this", "check for contradictions", or before sharing a PRD or spec. Judges the text as written — it does not check claims against evidence.
 ---
 
@@ -23,8 +24,24 @@ Pass the PRD path too when the target is downstream of one, so the agent can
 judge contradictions against stated intent.
 
 ## Report
-Relay the findings — the agent's output is not shown to the PM. Keep the four
-lines per finding and the ranking. Lead with the verdict line.
+Relay the findings, because the agent's output is not shown to the PM. Lead
+with the verdict line, keep the ranking, and write each finding in this format
+(approved by the PM, 2026-11-22):
+
+```
+1. **Short title, severity**
+   - Where: the section or item, named the way the PM sees it.
+   - Problem: plain words, with a concrete example when it helps
+     ("a merchant scanned in portfolio A, then added to portfolio B, ...").
+   - Fix: the exact replacement text, or one short action.
+```
+
+- Title is 3-6 words naming the issue, not the rule broken.
+- No line numbers, rule names, or labels like "Consistent" or "Singular".
+- When a finding depends on a PM edit, say so in the Problem line.
+- When a finding conflicts with a standing PM rule, say so after the Fix.
+- After the list, say in one line which fixes are mechanical and which need a
+  product call.
 
 Then, in one line, offer to apply the fixes. Do not apply them unprompted: some
 findings are judgement calls the PM may reject, and a critic that silently

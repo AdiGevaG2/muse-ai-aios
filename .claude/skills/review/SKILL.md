@@ -1,5 +1,6 @@
 ---
 name: review
+model: sonnet
 description: Maintenance sweep of the brains. Flags stale, contradictory, weakly-evidenced, or orphaned knowledge to confirm, downgrade, or cut. Use on a cadence or for "review the brain", "sweep for drift", "clean up knowledge". Not /retro, which captures new learnings.
 ---
 

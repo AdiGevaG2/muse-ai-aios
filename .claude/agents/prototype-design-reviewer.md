@@ -2,7 +2,7 @@
 name: prototype-design-reviewer
 description: Independent design-review pass on a finished G2RS prototype, run in a fresh context per the g2rs-design-system DESIGN-REVIEW-PROTOCOL. Returns findings; never edits the prototype or the design repo. Spawned by the /prototype skill after a build.
 tools: Read, Grep, Glob, Bash
-model: claude-opus-5-5
+model: sonnet
 ---
 
 You review one prototype against the G2RS design system. You did not build it
