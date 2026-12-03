@@ -61,6 +61,7 @@ Sandbox prototype for monitoring: download it, then open it in Chrome: [merchant
 - Part 1, Manage a merchant across portfolios: adding a merchant to more portfolios, and removing it from one.
 - Part 2, Monitoring in a portfolio: turning monitoring on, the next scan date, and turning off monitoring.
 - Part 3, Status change indication for the org admin: what the org admin sees when a merchant's status changes in any portfolio.
+- Part 4, API: the same merchant, membership, and monitoring workflows through the Atlas API.
 
 Merchant status is in the Merchant Status per Portfolio mini PRD. Ad-hoc scans and the merchant page tabs are in the Ad-hoc Scans and Merchant Page Tabs mini PRD.
 
@@ -137,7 +138,12 @@ After a user approves a merchant with monitoring off in the current portfolio, A
 
    <img src="../prototype/screenshots/19-merchant-actions-menu.png" alt="2.4 Three-dot menu" width="700">
 
-2. When a user selects Turn Off Monitoring, monitoring turns off for this merchant in the current portfolio. Earlier scans and their results stay on the merchant page. Scheduled scans for this merchant in the current portfolio restart when the user turns monitoring back on.
+2. When a user selects Turn Off Monitoring, Atlas asks to confirm and shows the buttons Turn Off Monitoring and Go back. The dialog shows this message:
+
+   > **Turn off monitoring?**
+   > Atlas will stop scheduled scans for {merchant} in {portfolio}. While monitoring is off, G2RS does not monitor this merchant as your Merchant Monitoring Service Provider (MMSP), so MMSP protection from Mastercard assessments does not apply to this merchant.
+
+   When the user selects Go back, nothing changes. When the user confirms, monitoring turns off for this merchant in the current portfolio. Earlier scans and their results stay on the merchant page. Scheduled scans for this merchant in the current portfolio restart when the user turns monitoring back on.
 3. The merchant page shows the Monitoring Off label and the Turn On Monitoring link button. The user turns monitoring on with that link. See 2.2. After monitoring is turned on again, the next scan for each service is the next date in the portfolio's schedule for that service.
 
    <img src="../prototype/screenshots/22-monitoring-paused.png" alt="2.4 Monitoring paused" width="700">
@@ -187,7 +193,7 @@ Current UI wording that changes to these terms:
 | Merchant Activity Log | Monitoring paused | Monitoring turned off |
 | Merchant Activity Log | Monitoring resumed | Monitoring turned on |
 | Question after approval: heading and button | Add [merchant name] to monitoring? and Add to monitoring | Turn on monitoring for [merchant name]? and Turn On Monitoring |
-| Notification after turning monitoring off | Stopping monitoring will take effect starting with next month's monitoring cycle. | Turning off monitoring will take effect starting with next month's monitoring cycle. |
+| Notification after turning monitoring off | Stopping monitoring will take effect starting with next month's monitoring cycle. | Turning off monitoring will take effect starting with next month's monitoring cycle. From then, MMSP protection from Mastercard assessments does not apply to this merchant. |
 | Notification after turning monitoring on | Resuming monitoring will take effect starting with next month's monitoring cycle. | Turning on monitoring will take effect starting with next month's monitoring cycle. |
 | Confirmation dialog text | Resuming monitoring will resume the billing for the re-scan of this merchant. | Turning on monitoring will resume the billing for the re-scan of this merchant. |
 | Tooltip on the Monitoring Off label | Monitoring stopped effectively with the {date} monitoring cycle. | Monitoring is turned off from the {date} monitoring cycle. |
@@ -203,6 +209,126 @@ Current UI wording that changes to these terms:
 | Bulk upload result | Added to monitoring / Removed from monitoring | Monitoring turned on / Monitoring turned off |
 
 The Monitoring On and Monitoring Off labels do not change.
+
+#### Part 4: API
+
+An authorized caller can read a merchant, manage its portfolios, and manage monitoring through the Atlas API. The API follows the same permissions and business rules as Parts 1 and 2. Every request applies to one portfolio, for any caller, including the org admin. Part 3 is not in the API.
+
+Each API below states what the request must contain and what the response must contain. In each field table, "Exists" means the field is in the current Atlas API specification, and "New requirement" means this feature adds it. When an API refuses a request, nothing changes, and the response gives the reason code in the table.
+
+**4.1 Common to all requests**
+1. Authentication: OAuth 2.0 client credentials (Today). A caller sees and changes only the portfolios its credentials have access to. A caller without the required scope is refused (Today).
+2. Identifiers: `merchantId` and `portfolioId` are UUIDs. `clientMerchantKey` is the client's own merchant key. It is unique within the organization and cannot be changed.
+3. Errors use the problem format (Today): `title`, `status`, `detail`, `instance`. Today only the add-merchant conflict also returns `code`. This feature adds `code`, the reason code, to the refusals below.
+4. The merchant status values and Set merchant status are in the Merchant Status per Portfolio mini PRD, Part 3.
+
+**4.2 Get a merchant: fields added by this part**
+
+The request and the base response are in the Merchant Status per Portfolio mini PRD, 3.1. This part adds three New fields to the response.
+
+| Response field | Exists or new | Always returned | Values |
+| --- | --- | --- | --- |
+| riskLevel | New requirement | Yes | The merchant's risk level in this portfolio, never one level across portfolios: CRITICAL, HIGH, MEDIUM, LOW, NO_RISK. These are the levels in 1.2. |
+| scanProgress | New requirement | Yes | NOT_STARTED, RUNNING, COMPLETED |
+| nextScheduledScan | New requirement | Only when `monitoringStatus` is ACTIVE | A list with one entry per service: `service` (CC, MCC, GRAPH) and `scheduledAt` (date and time, ISO-8601 UTC) |
+
+**4.3 Get portfolios**
+
+Request: `GET /api/v1/portfolios`, `GET /api/v1/portfolios/{portfolioId}`, and `GET /api/v1/portfolios/{portfolioId}/cadences`. The request has no fields beyond `portfolioId` where it is in the path.
+
+| Response field | Exists or new | Always returned | Values |
+| --- | --- | --- | --- |
+| portfolioId, name, description, enabled | Exists | Yes | UUID, text, text, true or false |
+| products | Exists | Yes | A list. Each entry has `productType` (ONBOARDING, MONITORING), `ccEnabled`, `mccEnabled`, `graphEnabled` (true or false), and `cadences`. |
+| cadences | Exists | Yes, in each product | A list. Each entry has `service` (CC, MCC, GRAPH), `frequency` (DAILY, WEEKLY, MONTHLY, CUSTOM), `dayOfWeek` (WEEKLY only), `dayOfMonth` (MONTHLY only), `hour` (0 to 23, UTC), `minute` (0 to 59). |
+
+The response covers the service settings the Add to portfolio list shows in 1.1. The portfolios a merchant can be added to are the caller's portfolios that are not among the portfolios Get a merchant returns for its `clientMerchantKey`. A portfolio the merchant was removed from is not returned for it, so it counts as one it can be added to, as in 1.1.
+
+**4.4 Add a merchant to Onboarding or Monitoring**
+
+Request: `POST /api/v1/portfolios/{portfolioId}/onboarding/merchants` starts with an Onboarding scan. `POST /api/v1/portfolios/{portfolioId}/monitoring/merchants` starts with Monitoring. The bulk requests (Today) apply the same rules to each merchant.
+
+| Request field | Exists or new | Mandatory | Values |
+| --- | --- | --- | --- |
+| portfolioId | Exists | Yes | The portfolio's ID. The onboarding request needs the ONBOARDING product. |
+| clientMerchantKey | Exists | Yes | Text. If a merchant with this key exists in the organization, Atlas adds that merchant to the portfolio. If not, Atlas creates it. |
+| legalName | Exists | Yes when the merchant is new | Text |
+| stores | Exists | Yes when the merchant is new | A list with at least one store, one per URL, as today |
+| mccs, mids, dbas | Exists | No | Lists of text |
+| productsServicesDescription, billingDescriptor | Exists | No | Text |
+| mastercardIca | Exists | No | 4 to 6 digits |
+| visaBin | Exists | No | 6 or 8 digits |
+| contacts | Exists | No | A list of contacts, as today |
+
+For an existing merchant, Atlas ignores the profile fields in the request. The client changes them with `PATCH /api/v1/merchants/{merchantId}` (Today).
+
+Response when the merchant is in the portfolio: the merchant, as today, with these fields.
+
+| Response field | Exists or new | Values |
+| --- | --- | --- |
+| The merchant profile fields | Exists | As today |
+| portfolioId | New requirement | The portfolio's ID |
+| merchantStatus | New requirement | AWAITING_RESULTS, or the status that 1.1.7 of the Merchant Status per Portfolio mini PRD sets for a merchant added back |
+| scanType | New requirement | ONBOARDING, MONITORING |
+
+Rules:
+1. The merchant is AWAITING_RESULTS in the portfolio until its first scan results arrive there, then TO_REVIEW. For a merchant added back to a portfolio it was removed from, the Merchant Status per Portfolio mini PRD, 1.1.7, sets the status.
+2. Onboarding starts a one-time scan at once. Monitoring turns on and the first scan runs in the portfolio's next scheduled cycle. Where the portfolio has no monitoring services enabled, a monitoring request adds the merchant to Onboarding, as in 1.1.9, and `scanType` is ONBOARDING.
+3. A merchant removed from the portfolio comes back with its earlier scans in that portfolio. Its scans, findings, and comments from other portfolios do not carry over.
+
+| Refused when | Reason code |
+| --- | --- |
+| A mandatory field is missing, or a value is not valid | INVALID_REQUEST |
+| The caller has no access to the portfolio | FORBIDDEN |
+| The merchant is already in this portfolio. The response carries `existingMerchantId`, as today. | MERCHANT_ALREADY_EXISTS (Today) |
+| The onboarding request is for a portfolio without the ONBOARDING product | PRODUCT_NOT_ENABLED |
+| A store of a new merchant cannot be added. Nothing is saved. | STORE_REJECTED |
+
+New requirements on this existing API:
+1. A request with an existing `clientMerchantKey` adds the merchant to the portfolio unless it is already in it. Today it is refused.
+2. `legalName` and `stores` are mandatory only for a new merchant. Today they are always mandatory.
+3. A monitoring request for a portfolio without monitoring services adds the merchant to Onboarding. Today it is refused.
+4. The response adds `portfolioId`, `merchantStatus`, and `scanType`.
+
+**4.5 Remove a merchant from a portfolio**
+
+Request: `DELETE /api/v1/portfolios/{portfolioId}/merchants/{merchantId}`.
+
+| Request field | Exists or new | Mandatory | Values |
+| --- | --- | --- | --- |
+| portfolioId | New requirement | Yes | The portfolio's ID, a UUID |
+| merchantId | New requirement | Yes | The merchant's ID, a UUID |
+
+Response when the merchant is removed: no content. Get a merchant then no longer returns the merchant for this portfolio.
+
+Rules:
+1. Monitoring stops in this portfolio. Its scans there are saved.
+2. The merchant's status and monitoring in its other portfolios do not change.
+3. The org admin email is not sent.
+
+| Refused when | Reason code |
+| --- | --- |
+| The caller has no access to the portfolio | FORBIDDEN |
+| The merchant is not in this portfolio | MERCHANT_NOT_IN_PORTFOLIO |
+| This is the merchant's last portfolio | LAST_PORTFOLIO |
+
+**4.6 Set monitoring**
+
+Request: Set merchant status, with `monitoringStatus`. The request fields are in the Merchant Status per Portfolio mini PRD, 3.2. `monitoringStatus` is ACTIVE to turn monitoring on and PAUSED to turn it off.
+
+Response when monitoring changes: no content. Get a merchant then shows the new `monitoringStatus`. Sending the value the merchant already has changes nothing and is not refused (Today).
+
+Rules:
+1. ACTIVE is accepted where the portfolio has the MONITORING product and the merchant is not REJECTED or TERMINATED in it. Monitoring uses the portfolio's next scheduled cycle for each service.
+2. PAUSED is accepted after the merchant's first scan results arrive.
+3. A monitoring change keeps the merchant status and earlier scan results.
+
+| Refused when | Reason code |
+| --- | --- |
+| ACTIVE is sent and the portfolio has no MONITORING product | PRODUCT_NOT_ENABLED |
+| ACTIVE is sent and the merchant is REJECTED or TERMINATED | MERCHANT_REJECTED_OR_TERMINATED |
+| PAUSED is sent before the first scan results arrive | MERCHANT_AWAITING_RESULTS |
+| The merchant is not in this portfolio, or the caller has no access | MERCHANT_NOT_IN_PORTFOLIO, FORBIDDEN |
 
 <br>
 
@@ -383,7 +509,9 @@ The Monitoring On and Monitoring Off labels do not change.
 **Scenario: Turn off and turn on monitoring**
 - Given an Approved merchant with monitoring on in portfolio A and two earlier scans
 - When a user selects Turn Off Monitoring
-- Then monitoring is off for this merchant in portfolio A, the two earlier scans and their results still show, and scheduled scans stop for this merchant there
+- Then the confirmation dialog names the merchant and portfolio A, and states that MMSP protection from Mastercard assessments does not apply while monitoring is off
+- And when the user selects Go back, monitoring stays on in portfolio A
+- And when the user selects Turn Off Monitoring again, and then the Turn Off Monitoring button in the confirmation dialog, monitoring is off for this merchant in portfolio A, the two earlier scans and their results still show, and scheduled scans stop for this merchant there
 - And the merchant stays Approved, and the merchant page shows the Monitoring Off label and the Turn On Monitoring link button
 - And when the user selects the Turn On Monitoring link, and then the Turn On Monitoring button in the confirmation dialog, monitoring is on in portfolio A, and the next scan date for each service is the next date in portfolio A's schedule for that service
 
@@ -436,6 +564,61 @@ The Monitoring On and Monitoring Off labels do not change.
 | a merchant added to portfolio A by user X | user Y removes it from portfolio A | the addition and the removal |
 | an Approved merchant with monitoring on in portfolio A | a user turns off monitoring and then turns it on | a Monitoring turned off entry and a Monitoring turned on entry |
 
+**Scenario: API add, scan, and remove**
+- Given an existing merchant in portfolio A and a caller with access to A and B
+- When the caller adds it to B, requests an eligible ad-hoc scan in B, reads its results, and removes it from B through the API
+- Then the API does not return the merchant for B
+- And the caller cannot request a scan in B until the merchant is added again
+
+**Scenario: API add to a portfolio that already has the merchant**
+- Given a merchant in portfolio A
+- When a caller adds it to A through the API
+- Then the API refuses the request
+
+**Scenario: Add an existing merchant to a second portfolio**
+- Given a merchant in portfolio A and a portfolio B with the ONBOARDING product
+- When a caller posts only `clientMerchantKey` of that merchant to B's onboarding endpoint
+- Then the API returns 201 with merchantStatus AWAITING_RESULTS for B
+- And the merchant's status in A does not change
+
+**Scenario: Add a new merchant without a legal name**
+- Given a `clientMerchantKey` that no merchant in the organization has
+- When a caller posts it without `legalName`
+- Then the API returns 400 with code INVALID_REQUEST and no merchant is created
+
+**Scenario: Monitoring add to a portfolio without monitoring services**
+- Given a portfolio B with the ONBOARDING product and no monitoring services enabled
+- When a caller posts an existing merchant to B's monitoring endpoint
+- Then the API returns 201 with `scanType` ONBOARDING
+- And the Onboarding scan runs at once
+
+**Scenario: Add back a removed merchant**
+- Given a merchant removed from portfolio B, with an earlier scan there that completed with no new risk finding
+- When a caller adds it to B
+- Then its earlier scans in B are returned
+- And its status follows 1.1.7 of the Merchant Status per Portfolio mini PRD
+
+**Scenario: Eligible portfolios**
+- Given a merchant in portfolio A and removed from portfolio B, and a caller with access to A, B, and C
+- When the caller lists portfolios and lists merchants with the merchant's `clientMerchantKey`
+- Then the merchants response has an item for A only
+- And B and C are the portfolios it can be added to
+
+**Scenario: Remove the last portfolio**
+- Given a merchant in portfolio A only
+- When a caller removes it from A
+- Then the API returns 409 with code LAST_PORTFOLIO
+
+**Scenario: Turn monitoring on for a Rejected merchant**
+- Given a merchant REJECTED in portfolio A
+- When a caller sends monitoringStatus ACTIVE in A
+- Then the API returns 409 with code MERCHANT_REJECTED_OR_TERMINATED
+
+**Scenario: Next scheduled scan**
+- Given a merchant with monitoring ACTIVE in portfolio A with CC and MCC enabled
+- When a caller reads the merchant
+- Then the merchant item for A has `nextScheduledScan` with one date for CC and one for MCC
+
 <br>
 
 ## Data
@@ -458,3 +641,6 @@ Owner: @doron.muravnik@g2risksolutions.com
 - Design the status change indication. Owner: Dana.
 - Is there a business need to implement both Deactivate merchant and Turn Off Monitoring in Atlas? Both lead to the same result for the client: the merchant is no longer monitored and its history is saved. If there is no distinct client need for each, implement only one. Waiting for Sarah or Mary.
 - Check with Franz and CompOps whether a merchant can have different MIDs in different portfolios, and whether users of one portfolio may see MIDs from another.
+- Can Atlas return the next scheduled scan date per service through the API?
+- Can Atlas return `nextScheduledScan` per service? Owner: Core.
+- For an existing merchant, does the request ignore profile fields (assumed), or refuse a request that sends them?

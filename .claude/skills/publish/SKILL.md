@@ -81,6 +81,30 @@ and skip the rest cleanly — the PM may want Confluence without touching Jira.
 - Inherit the authenticated user's permissions; don't broaden scope.
 - Record what was pushed vs. left diverged.
 
+## Notify Data Analysts (BI)
+Whenever a Confluence publish or update of a PRD, mini PRD, or spec changes
+anything that affects Data Analysts (BI) - data fields, statuses, events,
+metrics, definitions, API outputs, reports - prepare a Slack message to
+doron.muravnik@g2risksolutions.com after the publish succeeds.
+- Never send it without approval, every time. Write the full planned message in
+  the reply, then put in the "Need from you" line: "Is this the message to send
+  to Doron?" Send only after the PM says yes. A yes covers that one message;
+  the next publish asks again. If the PM edits the text, show the new text and
+  ask again.
+- Do not draft it before the publish succeeds.
+- One message for the whole publish. Summarize only the changes the PM
+  requested in this session, in 2 to 4 short bullets. Never restate the PRD,
+  list what the page contains, or list earlier edits that were already
+  published.
+- Name the change as the PM asked for it. Where a log or record is involved,
+  state exactly which events it records and which it does not.
+- Each bullet names the thing that changed and how: a status renamed or added,
+  a field added or removed, an event now recorded, a definition changed.
+- End with one link per updated page.
+- Skip it when the change cannot affect BI data (wording, layout, typos).
+- Not sure whether a change affects BI: ask the PM in the "Need from you" line.
+- Record the notification in `publish-log.md`.
+
 ## Output
 - `outputs/<feature-name>/publish/publish-log.md` — what went to
   Confluence/Jira, with links/IDs, and anything left diverged.
