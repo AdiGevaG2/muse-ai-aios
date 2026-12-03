@@ -3,49 +3,39 @@
 **Team:** Rocket
 
 **TL;DR:**
-Users add a merchant to more portfolios or remove it from one, without changing it in its other portfolios. Users turn monitoring on for a merchant in a portfolio, see the next scan date for each service, and pause monitoring. The org admin changes a merchant's status in one or every portfolio, removes it from several portfolios at once, and deactivates it in the whole organization.
+Clients keep one record per merchant and handle it in as many portfolios as they need. Users add a merchant to more portfolios, or remove it from one when it is in more than one, without changing it in its other portfolios. In each portfolio, users choose whether the merchant is monitored and see the next scan date for each service. The prompt at approval and the Turn On Monitoring button next to the Monitoring Off label promote monitoring, as part of our product-led growth (PLG) approach. When a merchant is approved, rejected, or terminated in any portfolio, the org admin sees an indication on it.
 
 <br>
 
 ## Definitions
 
-- **Merchant**: a business in the client's organization, identified by its client merchant key. A merchant can be in several portfolios, and has its own status and monitoring in each. Its legal name and URL are the same in every portfolio.
-- **Portfolio user**: a user with access to one or more of the organization's portfolios. A portfolio user sees and acts only in those portfolios.
-- **Org admin**: a user with access to every portfolio in the organization.
-- **Onboarding**: a one-time scan that runs when a merchant is added to a portfolio and sent to Onboarding.
-- **Monitoring**: a merchant has monitoring on or off in each portfolio. When monitoring is on, the merchant is scanned in that portfolio on the portfolio's schedule.
-- **New risk finding**: a finding at Low, Medium, High, or Critical risk level that a scan finds.
-- **Removed**: a merchant a user removed from a portfolio. It stays listed there, read-only, with its history.
-- **Inactive**: a merchant the org admin deactivated. It stays listed, grayed out and read-only, in every portfolio it is in.
-
-<br>
+- **Merchant**: a business in the client's organization, identified by its client merchant key. A merchant can be in several portfolios, and has its own status and monitoring in each. Its legal name and URL are the same in every portfolio.<br>
 
 ## Problem and Goal
 
-Users cannot choose which portfolios a merchant is in. A merchant is monitored as soon as it is added, users cannot choose whether it is monitored in a portfolio, and they cannot see the next scan date. The org admin cannot act on a merchant in several portfolios at once, and cannot stop the whole organization from working with a merchant.
+**Problem:** Users choose a portfolio when they add a merchant, and the merchant stays in that portfolio. They cannot add it to another portfolio or remove it from one. A merchant is monitored as soon as it is added, and users cannot see when its next scan runs.
 
-Goal: Users choose the portfolios a merchant is in, whether it is monitored in each, and see its next scan date. The org admin acts on it across the organization.
+<br>
 
-**Why we need it:** Clients keep a merchant in several portfolios, decide which merchants are monitored in each portfolio, and a decision in one portfolio can apply to the whole organization.
+**Goal:** A merchant can be in several portfolios, with its own monitoring in each, and users see when its next scan runs. The org admin knows when the merchant is approved, rejected, or terminated in any portfolio.
 
-**Value for the client:** Users control a merchant's portfolios and monitoring. The org admin can terminate a bad actor in every portfolio at once, or deactivate it so no one in the organization works with it again, while its history stays visible.
+<br>
+
+**Why we need it:** Clients split their merchant base by risk appetite, jurisdiction, vertical, or product line, and the same merchant can fit several portfolios. They need one record per merchant, so they do not create duplicates or repeat the work in each portfolio. Each portfolio monitors and judges the merchant by its own rules, so the merchant needs its own status and monitoring in each. Once a merchant is in several portfolios, the org admin needs to know when another portfolio approves, rejects, or terminates it. Monitoring is a paid service, and the prompt at approval and the Turn On Monitoring button let clients turn it on from inside the product, without a salesperson. This is product-led growth (PLG), and it is how we want Atlas to grow.
+
+<br>
+
+**Value for the client:** Clients work with one record per merchant across portfolios and control its monitoring in each. The org admin sees approvals, rejections, and terminations in any portfolio.
 
 <br>
 
 ## Key Requirements
 
-1. Users can add a merchant to more portfolios, and send it to Onboarding or Monitoring there (dependeny on Adding Merchant Wizard - option to pick onbaoridng vs monitoring).
-2. Users can remove a merchant from a portfolio when it is in more than one. It stays visible there with its history, read-only.
-3. Adding or removing a merchant does not change its status or monitoring in its other portfolios.
-4. If monitoring is off for a merchant in a portfolio and the portfolio has monitoring services enabled, approval prompts users to turn it on. Users can also turn it on later from the merchant page.
-5. The merchant page shows the next scan date for each service when monitoring is on.
-6. Users can pause monitoring for a merchant in a portfolio once its Onboarding scan or Monitoring scan results arrive. While the status is Awaiting Results, users cannot turn monitoring off.
-7. Turning monitoring on or off never changes a merchant's status. A user's selection or a scan's results change it.
-8. The org admin can change a merchant's status in one portfolio or in every portfolio it is in.
-9. The org admin can remove a merchant from several portfolios at once.
-10. The org admin can deactivate a merchant. It becomes read-only in every portfolio, and is not deleted.
-11. The org admin sees an indication on the merchant when its status changes to Approved, Rejected, or Terminated in any portfolio.
-12. The Merchant Activity Log records each addition, removal, pause, resume, and deactivation.
+1. Users add a merchant to more portfolios and send it to Onboarding or Monitoring in each.
+2. Users remove a merchant from a portfolio when it is in more than one, and its other portfolios do not change.
+3. Users turn monitoring on or off for a merchant separately in each portfolio.
+4. The merchant page shows the next scan date for each service while monitoring is on.
+5. The org admin sees an indication when a merchant is approved, rejected, or terminated in any portfolio.
 
 <br>
 
@@ -62,80 +52,69 @@ Sandbox prototype for monitoring: download it, then open it in Chrome: [merchant
 ### Prerequisites
 
 - The merchant is in one or more of the client's portfolios.
-- Parts 1 and 2: the user is a portfolio user with access to the portfolio, or the org admin. Users see only the portfolios they have access to.
+- Parts 1 and 2: the user, a portfolio user or the org admin, has permission for the portfolio. Users see only the portfolios they have access to. Each action applies to one portfolio.
 - Part 3: the user is the org admin.
+- Adding a merchant to a portfolio depends on the Adding Merchant Wizard offering Onboarding or Monitoring.
 
 ### Requirements
 
 - Part 1, Manage a merchant across portfolios: adding a merchant to more portfolios, and removing it from one.
-- Part 2, Monitoring in a portfolio: turning monitoring on, the next scan date, and pausing monitoring.
-- Part 3, Act across the organization as org admin: what the org admin sees and does for a merchant across every portfolio it is in.
+- Part 2, Monitoring in a portfolio: turning monitoring on, the next scan date, and turning off monitoring.
+- Part 3, Status change indication for the org admin: what the org admin sees when a merchant's status changes in any portfolio.
 
 Merchant status is in the Merchant Status per Portfolio mini PRD. Ad-hoc scans and the merchant page tabs are in the Ad-hoc Scans and Merchant Page Tabs mini PRD.
 
 #### Part 1: Manage a merchant across portfolios
 
-1. The user selects Add to portfolio on the merchant page.
-2. The user selects portfolios and sends the merchant to Onboarding or Monitoring there. The merchant is To Review there until a user changes it.
-3. When a portfolio no longer needs the merchant, the user removes it from that portfolio.
-4. The removed merchant stays visible in that portfolio with its history. To work with it there again, the user adds it with Add to portfolio.
-
 **1.1 Add to portfolio**
 1. On the merchant page, the user opens the three-dot menu and selects Add to portfolio.
-2. Atlas lists the portfolios the user has access to that the merchant is not in, including portfolios it was removed from. Each portfolio shows its services and each service's scan frequency. The user can select more than one. No portfolio is selected when the list opens.
-3. The user chooses Onboarding or Monitoring for the selected portfolios. The buttons are Add to portfolio and Go back. Add to portfolio is unavailable until at least one portfolio is selected.
+2. Atlas lists the portfolios the user has access to that the merchant is not in, including portfolios it was removed from. Each portfolio shows its services and each service's scan frequency. The user selects one portfolio. No portfolio is selected when the list opens.
+3. The user chooses Onboarding or Monitoring for the selected portfolio. The buttons are Add to portfolio and Go back. Add to portfolio is unavailable until a portfolio is selected.
 4. The user selects Add to portfolio.
-5. In each selected portfolio, the merchant is To Review until a user changes it. It does not wait in Awaiting Results. See the Merchant Status per Portfolio mini PRD, 1.1.
-6. With Onboarding, the Onboarding scan runs at once with that portfolio's Onboarding services.
-7. With Monitoring, monitoring turns on there and the first scan runs in that portfolio's next scan cycle.
-8. Its status and monitoring in its other portfolios do not change.
-9. If the user selects Go back, or closes the list with X or Escape, nothing changes.
-10. When a selected portfolio has no monitoring services enabled, Monitoring is unavailable for it, and the merchant goes to Onboarding there.
-11. Add to portfolio does not show when the merchant is in every portfolio the user has access to.
-12. A merchant can also be added to a portfolio from the monitoring question after approval. It is then sent to Monitoring there. See 2.1.
+5. With Onboarding, the Onboarding scan runs at once with that portfolio's Onboarding services. The merchant is Awaiting Results in the selected portfolio until the scan results arrive, then To Review. See the Merchant Status per Portfolio mini PRD, 1.1.
+6. With Monitoring, monitoring turns on there and the first scan runs in that portfolio's next scan cycle. The merchant is Awaiting Results in the selected portfolio until the Monitoring scan results arrive, then To Review. See the Merchant Status per Portfolio mini PRD, 1.1.
+7. Its status and monitoring in its other portfolios do not change.
+8. If the user selects Go back, or closes the list with X or Escape, nothing changes.
+9. When the selected portfolio has no monitoring services enabled, Monitoring is unavailable for it, and the merchant goes to Onboarding there.
+10. Add to portfolio does not show when the merchant is in every portfolio the user has access to.
+11. A merchant can also be added to a portfolio from the monitoring question after approval. It is then sent to Monitoring there. See 2.1.
+12. A merchant already in the portfolio cannot be uploaded to it again. Atlas blocks the upload and the portfolio is unchanged. A merchant in another portfolio of the organization can be uploaded to this one, and the upload adds it. A merchant removed from the portfolio can be uploaded to it, and the upload adds it back. The upload flow decides whether it goes to Onboarding or Monitoring there.
+13. Scans, findings, decisions, snoozes, ignores, disputes, and comments belong to one portfolio. None of them carry over to the selected portfolio. The merchant starts there with its own scans.
 
 **1.2 Remove from portfolio**
-1. Remove from portfolio shows on the merchant page and row when the merchant is in more than one portfolio. It shows in every status. It does not show for a merchant removed from the current portfolio.
+1. Remove from portfolio shows on the merchant page and row when the merchant is in more than one portfolio. A portfolio the merchant was removed from does not count. It shows in every status, including Awaiting Results.
 2. A user selects Remove from portfolio.
-3. Atlas asks to confirm and shows the buttons Remove from portfolio and Go back. For a portfolio user, the confirmation names the current portfolio, and the user removes the merchant from it only. The org admin can remove it from several portfolios at once. See 3.3.
+3. Atlas asks to confirm and shows the buttons Remove from portfolio and Go back. The confirmation names the current portfolio. The user, including the org admin, removes the merchant from that portfolio only.
 4. The user selects Remove from portfolio.
-5. The merchant is removed from the current portfolio, or from each portfolio the org admin selected. See 1.3.
+5. The merchant is removed from the current portfolio. See 1.3.
 6. Its status and monitoring in every other portfolio do not change.
 7. If the user selects Go back, nothing changes.
 
-**1.3 A removed merchant**
-1. In the portfolio it was removed from, the merchant stays listed and shows as Removed.
+**1.3 After removal**
+1. The merchant no longer shows in the portfolio it was removed from: not on any tab and not in any total.
 2. If monitoring was on there, it turns off. No scheduled scan runs for it there.
-3. It stays on the tab it was on, and counts in that tab's total.
-4. Its last status, its findings, and its Merchant Activity Log stay visible there.
-5. No user can act on it there. The status list, the Turn On Monitoring link, Pause monitoring, and Scan are unavailable.
-6. To work with it there again, a user adds it with Add to portfolio. It is then To Review there, as in 1.1.
+3. Other portfolios do not show that the merchant was removed from this portfolio.
+4. The merchant's scans in the portfolio are saved. When the merchant is added back to that portfolio, its earlier scans show again. A scan that completes after the merchant was removed is saved with its scans in that portfolio, and shows when the merchant is added back.
+5. To work with it there again, a user adds it with Add to portfolio. Its status there is set as in 1.1.
 
 #### Part 2: Monitoring in a portfolio
 
-1. If monitoring is off for this merchant in the current portfolio and the portfolio has monitoring services enabled, approval prompts the user to turn it on.
-2. The user can turn on monitoring later with the Turn On Monitoring link button on the merchant page.
-3. The merchant page shows the date of the next scheduled scan for each service.
-4. A user can pause monitoring from the three-dot menu on the merchant page when monitoring is on for this merchant in the current portfolio and the merchant is in any status other than Awaiting Results.
-5. Rejecting or terminating a merchant turns monitoring off for this merchant in the current portfolio. See the Merchant Status per Portfolio mini PRD.
-6. Turning monitoring on or off does not change the status.
+**2.1 Turn on monitoring after approval**
 
-**2.1 Add to monitoring after approval**
-
-After a user approves a merchant with monitoring off in the current portfolio, Atlas prompts the user to turn on monitoring for this merchant if the portfolio has monitoring services enabled. The merchant stays Approved in the current portfolio regardless of the user's choice.
+After a user approves a merchant with monitoring off in the current portfolio, Atlas prompts the user to turn on monitoring for this merchant if the portfolio has monitoring services enabled. The merchant stays Approved in the current portfolio regardless of the user's choice. When the merchant changes from Rejected or Terminated to Approved, this prompt does not show. The prompt in the Merchant Status per Portfolio mini PRD, 1.6, shows instead.
 1. If the current portfolio has monitoring services enabled, Atlas shows:
-   - Heading: "Add [merchant name] to monitoring?"
+   - Heading: "Turn on monitoring for [merchant name]?"
    - Message: "[Merchant name] is Approved. Monitoring scans this merchant on a schedule. When a scan finds a new risk finding, the merchant's status changes to To Review."
-   - The buttons Add to monitoring and Not now.
+   - The buttons Turn On Monitoring and Not now.
 
-   <img src="../prototype/screenshots/02-add-to-monitoring-after-approval.png" alt="2.1 Add to monitoring after approval" width="480">
+   <img src="../prototype/screenshots/02-add-to-monitoring-after-approval.png" alt="2.1 Turn on monitoring after approval" width="480">
 
-2. If the user selects Add to monitoring, monitoring turns on for this merchant in the current portfolio, and scheduled scans begin on the portfolio's schedule. The merchant page shows a Monitoring on label, and its row shows "Monitored". The merchant stays Approved.
+2. If the user selects Turn On Monitoring, monitoring turns on for this merchant in the current portfolio, and scheduled scans begin on the portfolio's schedule. The merchant page shows the Monitoring On label, and its row shows "Monitored". The merchant stays Approved.
 3. If the user selects Not now, or closes the question with X or Escape, the merchant stays Approved in the current portfolio. Monitoring stays off for this merchant there, and the merchant page shows the Turn On Monitoring link button.
-4. If the current portfolio has no monitoring services enabled, Atlas completes the approval without prompting to add the merchant to monitoring. Monitoring stays off for this merchant in the current portfolio.
+4. If the current portfolio has no monitoring services enabled, Atlas completes the approval without prompting to turn on monitoring. Monitoring stays off for this merchant in the current portfolio.
 
 **2.2 Turn On Monitoring link button**
-1. The merchant page shows a Turn On Monitoring link button next to the Monitoring off label when monitoring is off for this merchant in the current portfolio and the status is Awaiting Results, To Review, Under Review, or Approved.
+1. The merchant page shows a Turn On Monitoring link button next to the Monitoring Off label when monitoring is off for this merchant in the current portfolio and the status is Awaiting Results, To Review, Under Review, or Approved.
 
    <img src="../prototype/screenshots/01-to-review-merchant-page.png" alt="2.2 Merchant page with Turn On Monitoring link button" width="700">
 
@@ -153,74 +132,77 @@ After a user approves a merchant with monitoring off in the current portfolio, A
 
 2. When monitoring is off for this merchant in the current portfolio, the merchant page shows no next scan date.
 
-**2.4 Pause monitoring**
-1. The three-dot menu on the merchant page has Pause monitoring. It moves there from Manage merchant, and Manage merchant no longer shows it.
+**2.4 Turn Off Monitoring**
+1. The three-dot menu on the merchant page has Turn Off Monitoring. It moves there from Manage merchant, and Manage merchant no longer shows it.
 
    <img src="../prototype/screenshots/19-merchant-actions-menu.png" alt="2.4 Three-dot menu" width="700">
 
-2. When a user selects Pause monitoring, monitoring turns off for this merchant in the current portfolio. Earlier scans and their results stay on the merchant page. Scheduled scans for this merchant in the current portfolio resume when the user turns monitoring back on.
-3. The merchant page shows the Monitoring off label and the Turn On Monitoring link button. The user resumes monitoring with that link. See 2.2. After resume, the next scan for each service is the next date in the portfolio's schedule for that service.
+2. When a user selects Turn Off Monitoring, monitoring turns off for this merchant in the current portfolio. Earlier scans and their results stay on the merchant page. Scheduled scans for this merchant in the current portfolio restart when the user turns monitoring back on.
+3. The merchant page shows the Monitoring Off label and the Turn On Monitoring link button. The user turns monitoring on with that link. See 2.2. After monitoring is turned on again, the next scan for each service is the next date in the portfolio's schedule for that service.
 
    <img src="../prototype/screenshots/22-monitoring-paused.png" alt="2.4 Monitoring paused" width="700">
 
-4. Pause monitoring does not show when monitoring is off for the merchant in the current portfolio.
-5. While the merchant is Awaiting Results, Pause monitoring is hidden and Atlas blocks requests to turn monitoring off for this merchant in the current portfolio. Once the Onboarding scan or Monitoring scan results arrive and the status changes to To Review, the user can pause monitoring if it is on for this merchant in the current portfolio. The same option is available in every other status when monitoring is on.
+4. Turn Off Monitoring does not show when monitoring is off for the merchant in the current portfolio.
+5. While the merchant is Awaiting Results, Turn Off Monitoring is hidden and Atlas blocks requests to turn monitoring off for this merchant in the current portfolio. Once the Onboarding scan or Monitoring scan results arrive and the status changes to To Review, the user can turn off monitoring if it is on for this merchant in the current portfolio. The same option is available in every other status when monitoring is on.
 
-#### Part 3: Act across the organization as org admin
+#### Part 3: Status change indication for the org admin
 
-1. A merchant's status changes to Approved, Rejected, or Terminated in a portfolio. The org admin sees an indication on the merchant.
-2. The org admin changes the merchant's status in one selected portfolio or in every portfolio it is in.
-3. The org admin removes the merchant from several portfolios at once.
-4. The org admin deactivates the merchant. It becomes Inactive in every portfolio.
-5. The Merchant Activity Log records each action. See 3.5.
+This indication is in this mini PRD and not in the Merchant Status per Portfolio mini PRD because it shows when a merchant is handled in more than one portfolio, which that mini PRD does not introduce.
 
 **3.1 Status change indication**
 1. When a merchant's status changes to Approved, Rejected, or Terminated in any portfolio, the org admin sees an indication on the merchant.
 2. The indication shows the new status and the portfolio where it changed.
 3. Only the org admin sees the indication.
-4. The indication stays on the merchant. It does not clear.
-5. For Rejected and Terminated, the org admin also gets an email. See the Org Admin Email on Rejected or Terminated mini PRD.
+4. The indication shows on the merchant for 7 days after the status change, then disappears. Opening the merchant does not clear it.
+5. When the status changes again within the 7 days, the indication shows each change, with its new status and portfolio. The 7 days restart from the newest change.
+6. For Rejected and Terminated, the org admin also gets an email. See the Org Admin Email on Rejected or Terminated mini PRD.
 
-**3.2 Org admin status change**
-1. The org admin has an option on the merchant page to change its status, separate from the status list.
-2. The org admin chooses the new status and where it applies: one selected portfolio, or every portfolio the merchant is in.
-3. The rules for each status are the same as for a change in one portfolio. See the Merchant Status per Portfolio mini PRD, 1.2 to 1.7.
-4. Atlas shows a warning with the buttons Change status and Go back. The warning names the new status and each portfolio it applies to. It says that the merchant's status in its other portfolios does not change.
-5. For Rejected and Terminated, the warning also says that monitoring turns off in those portfolios, that no more scheduled scans run there, and that a user can change the status there later, after a confirmation. It shows the optional text box "Merchant rejection notes" or "Merchant termination notes".
-6. The org admin selects Change status. The status changes in each portfolio it applies to. For Rejected and Terminated, monitoring turns off there.
-7. The Merchant Activity Log records one entry for each portfolio, as in the Merchant Status per Portfolio mini PRD, 1.8.
-8. If the org admin selects Go back, nothing changes.
+**3.2 Merchant Activity Log**
 
-**3.3 Remove from several portfolios**
-1. Remove from portfolio works as in 1.2, with one difference in the confirmation.
-2. The confirmation lists every portfolio the merchant is in, with the current one selected. The org admin can select several, and must leave at least one unselected.
-3. To stop the whole organization from working with the merchant, the org admin uses Deactivate merchant. See 3.4.
+This section applies to Parts 1 and 2.
+1. Each addition to a portfolio, removal from a portfolio, turning monitoring off, and turning monitoring on is its own entry: the portfolio, the action, the user, and the date and time.
+2. Entries are listed newest first, and no user can edit or delete an entry. See the Merchant Status per Portfolio mini PRD, 1.8.
+3. Users see entries only for portfolios they have access to.
 
-**3.4 Deactivate merchant**
-1. Deactivate merchant shows to the org admin only, on the merchant page and row. It shows in every status, including when the merchant is in one portfolio.
-2. The org admin selects Deactivate merchant.
-3. Atlas shows a warning with the buttons Deactivate merchant and Go back. The warning says:
-   - The merchant will be deactivated in every portfolio it is in. The warning names each one.
-   - Monitoring turns off in every portfolio, and no more scans run.
-   - The merchant becomes read-only. No user can change its status, add it to a portfolio, remove it from one, or scan it.
-   - Its details and history stay visible.
-4. The org admin selects Deactivate merchant.
-5. The merchant is Inactive in every portfolio it is in:
-   - It stays on the tab it was on, grayed out, and shows as Inactive.
-   - Its merchant page is read-only. The status list, the org admin status change option, the Turn On Monitoring link, Pause monitoring, Scan, Add to portfolio, Remove from portfolio, and Deactivate merchant are unavailable.
-   - Monitoring is off in every portfolio, and no scans run for it.
-   - It shows when the merchant list is filtered for inactive merchants.
-6. If the org admin selects Go back, nothing changes.
-7. No merchant is deleted.
+<br>
 
-**3.5 Merchant Activity Log**
+## Terms Alignment Across the UI
 
-This section applies to Parts 1, 2, and 3.
-1. Each addition to a portfolio, removal from a portfolio, pause of monitoring, and resume of monitoring is its own entry: the portfolio, the action, the user, and the date and time.
-2. A deactivation is one entry with the portfolios, the user, and the date and time.
-3. Entries are listed newest first, and no user can edit or delete an entry. See the Merchant Status per Portfolio mini PRD, 1.8.
-4. After a merchant is removed from a portfolio, its Merchant Activity Log stays visible to users with access to that portfolio.
-5. Users see entries only for portfolios they have access to.
+Atlas uses the same words for monitoring everywhere: monitoring is turned on or turned off. Every label, menu item, dialog, notification, and Merchant Activity Log entry across the Atlas UI uses the terms below, including screens that belong to other features.
+
+| Action | Term in Atlas |
+|---|---|
+| Stop scheduled scans for a merchant in a portfolio | Turn Off Monitoring |
+| Start scheduled scans, or start them again after they were turned off | Turn On Monitoring |
+| State label on the merchant page | Monitoring On / Monitoring Off |
+| Merchant Activity Log entries | Monitoring turned off / Monitoring turned on |
+
+Current UI wording that changes to these terms:
+
+| Where | Today | Becomes |
+|---|---|---|
+| Merchant page three-dot menu | Stop Monitoring | Turn Off Monitoring |
+| Merchant page three-dot menu | Resume Monitoring | Turn On Monitoring |
+| Confirmation dialog button when monitoring is turned on again | Resume Monitoring | Turn On Monitoring |
+| Merchant Activity Log | Monitoring paused | Monitoring turned off |
+| Merchant Activity Log | Monitoring resumed | Monitoring turned on |
+| Question after approval: heading and button | Add [merchant name] to monitoring? and Add to monitoring | Turn on monitoring for [merchant name]? and Turn On Monitoring |
+| Notification after turning monitoring off | Stopping monitoring will take effect starting with next month's monitoring cycle. | Turning off monitoring will take effect starting with next month's monitoring cycle. |
+| Notification after turning monitoring on | Resuming monitoring will take effect starting with next month's monitoring cycle. | Turning on monitoring will take effect starting with next month's monitoring cycle. |
+| Confirmation dialog text | Resuming monitoring will resume the billing for the re-scan of this merchant. | Turning on monitoring will resume the billing for the re-scan of this merchant. |
+| Tooltip on the Monitoring Off label | Monitoring stopped effectively with the {date} monitoring cycle. | Monitoring is turned off from the {date} monitoring cycle. |
+| Merchant Activity Log | Added to Monitoring / Removed from Monitoring / Monitoring suspended | Monitoring turned on / Monitoring turned off / Monitoring turned off |
+| Website Identification card, button | Add to Monitoring | Turn On Monitoring |
+| Website Identification card, status text | Not in monitoring. This website isn't risk-scanned. | Monitoring is off. This website isn't risk-scanned. |
+| Website Identification card, status text | Added to monitoring {date}, scanned on the portfolio's cadence. | Monitoring turned on {date}, scanned on the portfolio's cadence. |
+| Website Identification card, status text without a date | Added to monitoring, scanned on the portfolio's cadence. | Monitoring turned on, scanned on the portfolio's cadence. |
+| Website approval question: heading | Add Website to Monitoring? | Turn on monitoring for this website? |
+| Website approval question: message | is approved. Add it to monitoring so it is scanned on the portfolio's cadence? | is approved. Turn on monitoring so it is scanned on the portfolio's cadence? |
+| Website approved without monitoring | Not added to monitoring yet. Add it from the Website Identification card. | Monitoring is off. Turn it on from the Website Identification card. |
+| Website confirmation | {url} added to monitoring | Monitoring turned on for {url} |
+| Bulk upload result | Added to monitoring / Removed from monitoring | Monitoring turned on / Monitoring turned off |
+
+The Monitoring On and Monitoring Off labels do not change.
 
 <br>
 
@@ -228,74 +210,139 @@ This section applies to Parts 1, 2, and 3.
 
 **Part 1: Manage a merchant across portfolios**
 
-**Scenario: Add a merchant to another portfolio with Monitoring**
+**Rule: 1.1 Add to portfolio**
+
+**Scenario Outline: Add a merchant to another portfolio**
 - Given a merchant Approved and monitored in portfolio A
-- When a user selects Add to portfolio on the merchant page, selects portfolio B, chooses Monitoring, and selects Add to portfolio
-- Then it is To Review in portfolio B, monitoring is on there
+- When a user selects Add to portfolio on the merchant page, selects portfolio B, chooses \<scan type\>, and selects Add to portfolio
+- Then it is Awaiting Results in portfolio B until its \<scan type\> scan results arrive, then To Review
+- And \<start\> in portfolio B
 - And its status and monitoring in portfolio A do not change
 
-**Scenario: Add a merchant to another portfolio with Onboarding**
-- Given a merchant in portfolio A
-- When a user adds it to portfolio B and chooses Onboarding
-- Then its Onboarding scan runs at once in portfolio B, it is To Review there
-- And its status in portfolio A does not change
+| scan type | start |
+| --- | --- |
+| Monitoring | monitoring is on |
+| Onboarding | the Onboarding scan starts at once |
 
 **Scenario: Portfolio without monitoring services enabled**
 - Given portfolio B has no monitoring services enabled
 - When a user adds a merchant to portfolio B with Add to portfolio
 - Then Monitoring is unavailable for portfolio B
-- And the merchant is To Review in portfolio B and its Onboarding scan runs at once
+- And the merchant is Awaiting Results in portfolio B and its Onboarding scan runs at once
+
+**Scenario: Add to portfolio list**
+- Given a merchant in portfolio A and removed from portfolio C, and a user with access to portfolios A, B, and C
+- When the user selects Add to portfolio from the three-dot menu on the merchant page
+- Then Atlas lists portfolios B and C, each with its services and each service's scan frequency, and no portfolio is selected
+- And the Add to portfolio button is unavailable until the user selects a portfolio
 
 **Scenario: Merchant in every accessible portfolio**
 - Given a merchant in portfolios A and B, and a user with access to portfolios A and B only
 - When the user opens the three-dot menu on the merchant page
 - Then Add to portfolio does not show
 
-**Scenario: Portfolio user removes a merchant from one portfolio**
-- Given a merchant monitored in portfolios A and B, and a portfolio user in portfolio A
-- When the user selects Remove from portfolio and then Remove from portfolio in the confirmation
-- Then the merchant shows in portfolio A as Removed, monitoring is off there, and no scheduled scan runs for it there
+**Scenario: Nothing carries over from another portfolio**
+- Given a merchant in portfolio A with a scan, a decision on a finding, a snooze, an ignore, a dispute, and a comment
+- When a user adds it to portfolio B
+- Then portfolio B shows no scans, findings, decisions, snoozes, ignores, disputes, or comments from portfolio A
+- And the merchant's scans, findings, and actions in portfolio A do not change
+
+**Scenario Outline: Upload a merchant to a portfolio**
+- Given a merchant \<membership\>
+- When a user uploads it to portfolio A
+- Then \<result\>
+
+| membership | result |
+| --- | --- |
+| in portfolio A | Atlas blocks the upload, and the merchant's status and monitoring in portfolio A do not change |
+| removed from portfolio A | the upload adds the merchant back to portfolio A, and the upload flow decides whether it goes to Onboarding or Monitoring there |
+| in portfolio B and not in portfolio A | the upload adds the merchant to portfolio A, and its status and monitoring in portfolio B do not change |
+
+**Rule: 1.2 Remove from portfolio**
+
+**Scenario Outline: Remove a merchant from one portfolio**
+- Given a merchant \<status\> in portfolios A and B, with monitoring on in both, and \<user\> with permission for portfolio A
+- When the user selects Remove from portfolio in portfolio A
+- Then the confirmation names portfolio A only
+- And after the user confirms, the merchant no longer shows in portfolio A, monitoring is off there, and no scheduled scan runs for it there
 - And its status and monitoring in portfolio B do not change
 
-**Scenario: A removed merchant is read-only**
-- Given a merchant removed from portfolio A
-- When a user opens its merchant page in portfolio A
-- Then its last status, findings, and Merchant Activity Log show
-- And the status list, the Turn On Monitoring link, Pause monitoring, and Scan are unavailable
+| status | user |
+| --- | --- |
+| Approved | a portfolio user |
+| Awaiting Results | a portfolio user |
+| Approved | the org admin |
+
+**Scenario Outline: Remove from portfolio does not show**
+- Given a merchant \<membership\>
+- When a portfolio user opens the merchant page in portfolio A
+- Then Remove from portfolio does not show
+
+| membership |
+| --- |
+| in portfolio A only |
+| in portfolio A and removed from portfolio B |
+
+**Rule: 1.3 After removal**
+
+**Scenario: A removed merchant does not show**
+- Given a merchant removed from portfolio A and still in portfolio B
+- When a user opens portfolio A, or opens the merchant page in portfolio B
+- Then portfolio A does not list the merchant on any tab or in any total
+- And portfolio B does not show that the merchant was removed from portfolio A
 
 **Scenario: Add a removed merchant back**
 - Given a merchant removed from portfolio A
-- When a user adds it to portfolio A with Add to portfolio
-- Then it is To Review in portfolio A
-
-**Scenario: Merchant in one portfolio only**
-- Given a merchant in portfolio A only
-- When a portfolio user opens the merchant page
-- Then Remove from portfolio does not show
-
-**Scenario: History after removal**
-- Given a merchant added to portfolio A by user X
-- When user Y removes it from portfolio A
-- Then a user with access to portfolio A sees both entries in its Merchant Activity Log, each with the portfolio, the user, and the date and time
+- When a user adds it to portfolio A with Add to portfolio and chooses Monitoring
+- Then it is Awaiting Results in portfolio A until its Monitoring scan results arrive, then To Review
+- And its scans from before the removal show in portfolio A
 
 **Part 2: Monitoring in a portfolio**
 
-**Scenario: Approve with monitoring on**
-- Given a merchant with monitoring on that is Under Review in portfolio A
-- When a user in portfolio A selects Approved
-- Then it is Approved in portfolio A, monitoring stays on for this merchant in portfolio A, and Atlas does not ask about monitoring
+**Rule: 2.1 Turn on monitoring after approval**
 
-**Scenario: Add to monitoring after approval**
+**Scenario Outline: Answer the monitoring question after approval**
 - Given a merchant with monitoring off in portfolios A and B, where portfolio A has monitoring services enabled
-- When a user in portfolio A approves it and selects Add to monitoring
-- Then the status is Approved in portfolio A before Atlas asks about monitoring
-- And after the user selects Add to monitoring, monitoring is on in portfolio A, and it stays Approved
+- When a user in portfolio A selects Approved, and then selects \<answer\> when Atlas asks "Turn on monitoring for [merchant name]?"
+- Then it is Approved in portfolio A, and monitoring is \<monitoring\> there
+- And the merchant page shows \<page\>
 - And monitoring stays off in portfolio B
 
-**Scenario: Approve in a portfolio without monitoring services enabled**
-- Given a merchant with monitoring off in portfolio A, where no monitoring services are enabled
-- When the user approves the merchant in portfolio A
-- Then it is Approved, monitoring stays off for this merchant in portfolio A, and Atlas skips the monitoring prompt
+| answer | monitoring | page |
+| --- | --- | --- |
+| Turn On Monitoring | on | the Monitoring On label |
+| Not now | off | the Turn On Monitoring link button next to the Monitoring Off label |
+
+**Scenario Outline: No monitoring question after approval**
+- Given a merchant Under Review in portfolio A with \<setup\>
+- When a user in portfolio A selects Approved
+- Then it is Approved in portfolio A, monitoring stays \<monitoring\> there, and Atlas does not ask about monitoring
+
+| setup | monitoring |
+| --- | --- |
+| monitoring on | on |
+| monitoring off, where portfolio A has no monitoring services enabled | off |
+
+**Rule: 2.2 Turn On Monitoring link button**
+
+**Scenario Outline: Turn On Monitoring link button on the merchant page**
+- Given a merchant \<status\> in portfolio A with monitoring \<monitoring\>
+- When a user opens the merchant page in portfolio A
+- Then the Turn On Monitoring link button \<link\>
+
+| status | monitoring | link |
+| --- | --- | --- |
+| Awaiting Results | off | shows, and the status list is disabled |
+| Under Review | off | shows next to the Monitoring Off label |
+| Under Review | on | does not show |
+| Rejected | off | does not show |
+| Terminated | off | does not show |
+
+**Scenario: Turn on monitoring from the link**
+- Given a To Review merchant with monitoring off in portfolio A, where portfolio A has monitoring services enabled
+- When the user selects the Turn On Monitoring link, and then the Turn On Monitoring button in the confirmation dialog
+- Then monitoring is on in portfolio A
+- And the merchant stays To Review
 
 **Scenario: Turn On Monitoring link button without monitoring services enabled**
 - Given a To Review merchant with monitoring off in portfolio A, where no monitoring services are enabled
@@ -303,116 +350,91 @@ This section applies to Parts 1, 2, and 3.
 - Then Atlas shows that portfolio A has no monitoring services enabled, with a Close button
 - And monitoring stays off for this merchant in portfolio A
 
-**Scenario: Not now after approval**
-- Given a merchant with monitoring off in portfolio A, where monitoring services are enabled
-- When a user in portfolio A approves it and selects Not now
-- Then the merchant is Approved, and monitoring stays off for this merchant in portfolio A
-- And the merchant page shows the Turn On Monitoring link button next to the Monitoring off label
+**Rule: 2.3 Next scheduled scan**
 
-**Scenario: Turn on monitoring from the link**
-- Given a To Review merchant with monitoring off in portfolio A, where portfolio A has monitoring services enabled
-- When the user selects Turn On Monitoring and then Add to monitoring
-- Then monitoring is on in portfolio A
-- And the merchant stays To Review
-
-**Scenario: Turn On Monitoring link button while Awaiting Results**
-- Given a merchant that is Awaiting Results with monitoring off in portfolio A
+**Scenario Outline: Next scan date**
+- Given a merchant with monitoring \<monitoring\> in portfolio A
 - When a user opens the merchant page in portfolio A
-- Then the status list is disabled, and the Turn On Monitoring link button shows
+- Then it shows \<dates\>
 
-**Scenario: No Turn On Monitoring link button for Rejected or Terminated**
-- Given a merchant Rejected in portfolio A and Terminated in portfolio B
-- When a user opens the merchant page in portfolio A, then in portfolio B
-- Then the Turn On Monitoring link button does not show in either portfolio
+| monitoring | dates |
+| --- | --- |
+| on | the next scheduled scan date for each service in portfolio A |
+| off | no next scheduled scan date |
 
-**Scenario: Next scheduled scan after monitoring turns on**
-- Given monitoring turned on for a merchant in portfolio A
-- When a user opens the merchant in portfolio A
-- Then it shows the next scheduled scan date for each service in portfolio A
+**Rule: 2.4 Turn Off Monitoring**
 
-**Scenario: No scan date when monitoring is off**
-- Given a merchant with monitoring off in portfolio A
-- When a user opens the merchant in portfolio A
-- Then it shows no next scheduled scan date
+**Scenario Outline: Turn Off Monitoring in the three-dot menu**
+- Given a merchant \<status\> in portfolio A with monitoring \<monitoring\>
+- When a user opens the three-dot menu on the merchant page in portfolio A
+- Then the menu \<menu\>
 
-**Scenario: Pause monitoring from the three-dot menu**
-- Given monitoring is on for a merchant in portfolio A and the merchant is in any status other than Awaiting Results
-- When a user opens the three-dot menu on the merchant page
-- Then the menu shows Pause monitoring
-- And Manage merchant does not show Pause monitoring
+| status | monitoring | menu |
+| --- | --- | --- |
+| Approved | on | shows Turn Off Monitoring, and Manage merchant does not show it |
+| Awaiting Results | on | does not show Turn Off Monitoring, and monitoring stays on |
+| Approved | off | does not show Turn Off Monitoring |
 
-**Scenario: Pause and resume monitoring**
+**Scenario: Turn Off Monitoring after the first scan results**
+- Given a merchant Awaiting Results in portfolio A with monitoring on
+- When its Onboarding scan or Monitoring scan results arrive
+- Then it is To Review, and the three-dot menu shows Turn Off Monitoring
+
+**Scenario: Turn off and turn on monitoring**
 - Given an Approved merchant with monitoring on in portfolio A and two earlier scans
-- When a user selects Pause monitoring
+- When a user selects Turn Off Monitoring
 - Then monitoring is off for this merchant in portfolio A, the two earlier scans and their results still show, and scheduled scans stop for this merchant there
-- And the merchant stays Approved, and the merchant page shows the Monitoring off label and the Turn On Monitoring link button
-- And when the user selects Turn On Monitoring and then Add to monitoring, monitoring is on in portfolio A, and the next scan date for each service is the next date in portfolio A's schedule for that service
-- And the Merchant Activity Log shows a pause entry and a resume entry, each with the user and the date and time
+- And the merchant stays Approved, and the merchant page shows the Monitoring Off label and the Turn On Monitoring link button
+- And when the user selects the Turn On Monitoring link, and then the Turn On Monitoring button in the confirmation dialog, monitoring is on in portfolio A, and the next scan date for each service is the next date in portfolio A's schedule for that service
 
-**Scenario: Pause monitoring is unavailable while Awaiting Results**
-- Given monitoring is on for a merchant in portfolio A and its status is Awaiting Results
-- When a user opens the three-dot menu on the merchant page in portfolio A
-- Then Pause monitoring does not show, any request to turn monitoring off is blocked, and monitoring stays on for this merchant in portfolio A
-- And when the Onboarding scan or Monitoring scan results arrive, the merchant moves to To Review and Pause monitoring becomes available
+**Part 3: Status change indication for the org admin**
 
-**Scenario: No Pause monitoring when monitoring is off**
-- Given a merchant with monitoring off in portfolio A
-- When a user opens the three-dot menu on the merchant page in portfolio A
-- Then the menu does not show Pause monitoring
+**Rule: 3.1 Status change indication**
 
-**Part 3: Act across the organization as org admin**
-
-**Scenario: Org admin sees a status change**
+**Scenario Outline: Org admin sees a status change**
 - Given a merchant in portfolios A and B
-- When a user in portfolio A changes its status to Rejected
-- Then the org admin sees an indication on the merchant that it was Rejected in portfolio A
+- When a user in portfolio A changes its status to \<status\>
+- Then the org admin sees an indication on the merchant that it was \<status\> in portfolio A
 - And a portfolio user sees no indication
 
-**Scenario: Indication stays after the org admin opens the merchant**
-- Given the org admin sees an indication that a merchant was Rejected in portfolio A
-- When the org admin opens the merchant page and then returns to the merchant list
-- Then the indication still shows on the merchant
+| status |
+| --- |
+| Approved |
+| Rejected |
+| Terminated |
 
 **Scenario: No indication for other statuses**
 - Given a merchant To Review in portfolio A
 - When a user in portfolio A selects Under Review
 - Then the org admin sees no indication on the merchant
 
-**Scenario: Org admin terminates across the organization**
-- Given a merchant Approved and monitored in portfolios A, B, and C
-- When the org admin chooses Terminated for every portfolio the merchant is in, enters notes, and selects Change status
-- Then it is Terminated with monitoring off in portfolios A, B, and C
-- And the Merchant Activity Log shows one entry for each of portfolios A, B, and C, each with the notes
+**Scenario: Indication stays after the org admin opens the merchant**
+- Given the org admin sees an indication that a merchant was Rejected in portfolio A
+- When the org admin opens the merchant page and then returns to the merchant list
+- Then the indication still shows on the merchant
 
-**Scenario: Org admin changes the status in one portfolio**
-- Given a merchant Under Review in portfolios A and B
-- When the org admin chooses Approved for portfolio A only and selects Change status
-- Then it is Approved in portfolio A and Under Review in portfolio B
+**Scenario: Indication disappears after 7 days**
+- Given a merchant whose status changed to Rejected in portfolio A
+- When 7 days pass after the status change
+- Then the org admin no longer sees the indication on the merchant
 
-**Scenario: Org admin removes from several portfolios**
-- Given a merchant in portfolios A, B, and C, and the org admin in portfolio A
-- When the org admin selects Remove from portfolio
-- Then the confirmation lists portfolios A, B, and C, with A selected
-- And the org admin cannot select all three
-- And after the org admin selects A and B and confirms, the merchant shows as Removed in portfolios A and B, and its status and monitoring in portfolio C do not change
+**Scenario: Second status change within 7 days**
+- Given a merchant whose status changed to Rejected in portfolio A
+- When its status changes to Approved in portfolio B 2 days later
+- Then the indication shows both changes: Rejected in portfolio A and Approved in portfolio B
+- And the indication disappears 7 days after the change in portfolio B
 
-**Scenario: Deactivate a merchant**
-- Given a monitored merchant in portfolios A, B, and C
-- When the org admin selects Deactivate merchant
-- Then the warning names portfolios A, B, and C, says the merchant becomes read-only, and shows Deactivate merchant and Go back
-- And after the org admin selects Deactivate merchant, the merchant shows as Inactive and grayed out in portfolios A, B, and C, monitoring is off, and no scans run for it
-- And the Merchant Activity Log records the deactivation with the portfolios, the user, and the date and time
+**Rule: 3.2 Merchant Activity Log**
 
-**Scenario: Inactive merchant is read-only**
-- Given an Inactive merchant
-- When any user, including the org admin, opens its merchant page
-- Then its details and history show
-- And the status list, the org admin status change option, the Turn On Monitoring link, Pause monitoring, Scan, Add to portfolio, and Remove from portfolio are unavailable
+**Scenario Outline: Merchant Activity Log entries**
+- Given \<setup\>
+- When \<action\>
+- Then the Merchant Activity Log records \<entries\>, each with the portfolio, the user, and the date and time
 
-**Scenario: Portfolio user cannot deactivate or use the org admin status change**
-- Given a portfolio user
-- When the user opens a merchant page
-- Then Deactivate merchant and the org admin status change option do not show
+| setup | action | entries |
+| --- | --- | --- |
+| a merchant added to portfolio A by user X | user Y removes it from portfolio A | the addition and the removal |
+| an Approved merchant with monitoring on in portfolio A | a user turns off monitoring and then turns it on | a Monitoring turned off entry and a Monitoring turned on entry |
 
 <br>
 
@@ -423,20 +445,16 @@ Owner: @doron.muravnik@g2risksolutions.com
 **Recorded data**
 - The user who added each merchant to Monitoring.
 - For each addition to a portfolio and removal from a portfolio: the portfolio, the user, and the date and time.
-- For each pause and resume of monitoring: the portfolio, the user, and the date and time.
-- For each org admin status change: the new status, the portfolios, the notes, the user, and the date and time.
-- For each deactivation: the portfolios, the user, and the date and time.
+- For each time monitoring is turned off or on: the portfolio, the user, and the date and time.
 
 <br>
 
 ## Open Questions / Assumptions
 
+- When does turning monitoring on or off take effect? Step 2.1 says scheduled scans begin on the portfolio's schedule. The Terms Alignment notifications say the change takes effect with next month's monitoring cycle. Owner: @adi.geva@g2risksolutions.com
 - Decide the success measure and its baseline for this mini PRD. Owner: @doron.muravnik@g2risksolutions.com
 - Check with Core whether the platform can show the next scheduled scan date for each service of each merchant.
-- Design how a removed merchant shows in the portfolio and on its merchant page, and the Add to portfolio list. Owner: Dana.
-- Design the org admin status change option, the status change indication, and the merchant list filter for inactive merchants. Owner: Dana.
-- Decide what the org admin status change does in a portfolio where the chosen status is not allowed: Terminated where the merchant was never Approved, Rejected where it was Approved, or a portfolio where it is Awaiting Results.
-- Decide what the status change indication shows after a second status change, such as Rejected in portfolio A on one day and Approved in portfolio B on a later day: the newest change only, every change, or the first change.
-- Decide whether Atlas asks about monitoring when the org admin approves a merchant in several portfolios at once.
-- Decide whether an Inactive merchant can be made active again, and what happens when a user adds a merchant with the same client merchant key by single add or bulk upload.
+- Design the Add to portfolio list. Owner: Dana.
+- Design the status change indication. Owner: Dana.
+- Is there a business need to implement both Deactivate merchant and Turn Off Monitoring in Atlas? Both lead to the same result for the client: the merchant is no longer monitored and its history is saved. If there is no distinct client need for each, implement only one. Waiting for Sarah or Mary.
 - Check with Franz and CompOps whether a merchant can have different MIDs in different portfolios, and whether users of one portfolio may see MIDs from another.

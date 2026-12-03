@@ -61,6 +61,52 @@ scenario remains uncovered.
 - A scenario whose expected behavior is not decided is a product decision: it
   goes to Open Questions (or is asked, per `CLAUDE.md`), never written as an
   invented Then.
-- Each distinct case the exploration finds gets its own scenario, in every
-  document type, including a mini PRD.
+- Each distinct case the exploration finds gets its own scenario or its own
+  Examples row, in every document type, including a mini PRD.
 - The Ten-Minute Stop still applies.
+
+## Writing the scenarios
+
+Write acceptance criteria in standard Gherkin, consolidated so each rule is
+tested once and coverage is visible. Applies to every PRD, mini PRD, and spec
+(Adi, 2026-11-28).
+
+- **Rule per requirement.** Group scenarios under a bold line
+  `**Rule: <step number> <step name>**` naming the Feature Behavior section
+  they test, in the same order as the body. Every Feature Behavior section
+  gets a Rule; a Rule with no scenario is a coverage gap.
+- **Background for shared setup.** When every scenario under a Part or Rule
+  starts from the same state, write that state once as `**Background:**` with
+  Given lines. Scenarios under it state only what differs.
+- **Scenario Outline for cases that differ only in values.** When two or more
+  scenarios have the same steps and differ only in a status, scan type, role,
+  setting, or answer, write one `**Scenario Outline: <name>**` with
+  `\<placeholder\>` values and an Examples table, one row per case. Each row is
+  one distinct case.
+- Keep a separate Scenario when the steps differ, not only the values.
+- One behavior per scenario: one When. A second action is a second scenario
+  or a row, never an "And when" chain, except when the second action is the
+  direct follow-up the behavior is about, such as answering a prompt.
+- Then states the observable result. It never re-narrates the mechanism the
+  body describes.
+- No scenario for behavior the body does not state. A scenario that needs an
+  undecided result goes to Open Questions.
+
+Format:
+
+```
+**Rule: 1.4 Reject**
+
+**Background:**
+- Given a merchant in portfolios A and B, and a user with access to portfolio A
+
+**Scenario Outline: Status list by scan type**
+- Given the merchant has the \<scan type\> scan type in portfolio A
+- When the user opens the status list
+- Then the list shows \<shown\> and not \<hidden\>
+
+| scan type | shown | hidden |
+| --- | --- | --- |
+| Onboarding | Rejected | Terminated |
+| Monitoring | Terminated | Rejected |
+```
