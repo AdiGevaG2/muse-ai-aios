@@ -113,17 +113,17 @@ name before creating the folder.
 pages. If another feature looks affected, ask first, naming the file. Overrides
 any propagation step.
 
-**Every deck is saved in the repo.** When you create or change a deck, save its
-files under `outputs/<feature-or-client>/slides/<deck-name>/`, pulled from the
-live artifact so the PM's page edits are kept. If no output folder fits, ask
-which one.
-
 Ingestion logs are history; load them only in `/review` and `/retro`.
 Brains: `org-brain/` (company) and `second-brain/` (domain; org wins
 conflicts). Ground every product document in the brains first per
 `.claude/skills/_shared/brain-grounding.md`: targeted reads, cite them, match
 the glossary, surface contradictions and gaps. Create an artifact only when its
 stage occurs. Keep `REQ`/`AC`/`DEC`/`SC`/`IU` IDs stable.
+
+**Every deck is saved in the repo.** When you create or change a deck, save its
+files under `outputs/<feature-or-client>/slides/<deck-name>/`, pulled from the
+live artifact so the PM's page edits are kept. A deck that exists only as an
+artifact or in the scratchpad is not saved. If no output folder fits, ask.
 
 ## Definition of Done
 
