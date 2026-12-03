@@ -37,6 +37,29 @@ re-derived, which defeats the point of a baseline.
   surfaces only. Legacy or UP-native surfaces without events return nothing —
   that is a coverage gap, not a zero.
 
+### MerchantView client usage: events and counting rules
+
+Confirmed by the analytics owner (Dec 2026, JPMC and FFB review). These are MerchantView events in Mixpanel project 2040581, not the Atlas project (3482888). Use these names; do not invent others.
+
+| Capability | Source and event | Rule |
+|---|---|---|
+| Search for a merchant | Mixpanel `findings_merchant_search` | Count this event only, no extra events or logic. Analytics owner sees JPMC 1,907, FFB 1,965. Our earlier figures were higher and the extra logic behind them is unknown; re-pull with this event alone. |
+| Network evidence | Mixpanel `findings_grid_domain_expand`, `is_registered = false` | Times an unreported URL was expanded to view its findings. |
+| Reports and file downloads | Mixpanel `files_download` | Only this event. JPMC 86, FFB 45. |
+| Open the merchant's website from findings | Mixpanel `findings_grid_openweb` | JPMC 1,126. |
+| Findings and scan history | Mixpanel `findings_history_page` | Clicks. JPMC 165. Otherwise internal analysts only; do not claim it for clients without this event. |
+| Deboard | Looker (not Mixpanel) | Business definition: deboarded plus paused merchants, both no longer monitored, whether or not done in the UI. Last 6 complete months. JPMC 26,273, FFB 4,678. |
+| WebID scans (JPMC) | Looker | Merchants scanned with WebID in the last 6 months: 26,747. |
+| Disputes | Mixpanel `findings_grid_dispute` (modal opened), `_submit`, `_cancel`, `_withdraw` | Never report "opened" (232 for JPMC): it is the dispute modal opening, not a dispute in the queue. "Submitted" (56) counts submit clicks, so repeats inflate it. Report 56 as an upper bound ("56 or fewer") and confirm the true count with Support. |
+| Add or remove merchants in bulk | Mixpanel `add_merchant_bulk`, `add_merchant_bulk_confirm`, `remove_merchant_bulk` | Counts UI actions only, not all additions or removals in the system. State this beside the figure. |
+
+Open, no event confirmed: "View all findings for a site" and "Go from the portfolio list to findings" (ask the analytics owner which event each is; the owner's wording for network evidence was `finding_grid_domain_expand`, the real event is `findings_grid_domain_expand`). "Findings Summary page" has no Atlas equivalent; it is an MerchantView tab. Do not report it as an Atlas capability.
+
+Rules:
+- Mixpanel counts events, not unique actions. Say "clicks" or "events", never "disputes" or "merchants", unless the event is one per unit.
+- Deboard and WebID come from Looker. Pull them from Looker, never approximate from Mixpanel.
+- Before reporting any capability count, check it against this table. If it differs from an earlier pull, the table wins; say what changed.
+
 ## Coralogix — error and performance signals
 
 - Send `mcp-version: v2`. Region endpoint from config; OAuth or API key from the
@@ -52,7 +75,7 @@ re-derived, which defeats the point of a baseline.
 
 ## Looker — business and warehouse metrics
 
-**Not connected.** No Looker MCP server is available in this workspace.
+**Not connected via MCP.** Use the REST API path in SKILL.md § Sources. Deboard and WebID counts live here.
 
 When a figure genuinely needs Looker:
 1. Say which figure and why Mixpanel or Coralogix cannot supply it.

@@ -2,18 +2,10 @@
   "v": 5,
   "attachments": {},
   "createdOnFiles": {
-    "at": "2026-11-26T16:25:00Z",
+    "at": "2026-11-29T19:45:00Z",
     "v": 1
   },
-  "designSystems": [
-    {
-      "artifact": "https://claude.ai/artifact/WwpH7cSUR2BXRTrMvea6nD",
-      "copiedAt": "2026-11-26T16:25:00Z",
-      "namespace": "g2rs",
-      "title": "G2 Risk Solutions Design System",
-      "version": null
-    }
-  ],
+  "designSystems": [],
   "faces": {
     "figtree": {
       "family": "Figtree",
@@ -33,27 +25,42 @@
   "lists": "css",
   "order": [
     "cover",
-    "p-business",
-    "p-one",
+    "today",
+    "cap-overview",
+    "cap-live",
+    "cap-live2",
+    "cap-2026",
+    "cap-feb",
+    "coverage",
+    "rm-q4",
+    "demo",
+    "close",
     "p-asks",
     "a-findings",
     "a-checkout",
     "a-ip",
     "a-orch",
     "a-ai",
-    "559d18f0",
-    "8ebfb44a",
     "f-riskset",
+    "f-urlrep",
+    "f-review",
+    "f-connected",
+    "f-api",
+    "f-migration",
+    "p-business",
+    "p-one",
+    "559d18f0",
+    "f-evidence",
+    "f-graph",
+    "f-cadence",
+    "8ebfb44a",
     "f-rules",
     "f-bespoke",
-    "f-api",
     "f-record",
     "f-frontsite",
     "f-cram",
     "f-disputes",
-    "f-cadence",
     "f-change",
-    "f-connected",
     "f-traffic",
     "f-policies",
     "f-underwriting",
@@ -61,7 +68,6 @@
     "f-webid",
     "f-cc",
     "f-wsl",
-    "f-migration",
     "f-wizard",
     "f-mcc",
     "f-users",
@@ -71,7 +77,6 @@
     "f-mrh",
     "f-categories",
     "f-webcomp",
-    "f-review",
     "f-batch",
     "f-notify",
     "f-inapp",
@@ -82,9 +87,7 @@
     "f-compass",
     "f-aisum",
     "f-timeline",
-    "f-evidence",
     "f-lang",
-    "f-graph",
     "f-comments",
     "f-activity",
     "f-snooze",
@@ -94,7 +97,6 @@
     "f-reports",
     "f-mrep",
     "f-mlr",
-    "f-urlrep",
     "f-summary",
     "f-mmp",
     "f-help",
@@ -103,32 +105,12 @@
   ],
   "sections": {
     "s1": {
-      "description": "Opening",
+      "description": "How your team works today, what Atlas delivers, and our answer to each ask, before the live demo",
       "start": "cover"
     },
     "s2": {
-      "description": "Your business and what you asked us for",
+      "description": "Appendix: your two businesses, platforms, and Atlas features",
       "start": "p-business"
-    },
-    "s3": {
-      "description": "Our answer to each ask",
-      "start": "a-findings"
-    },
-    "s4": {
-      "before": "559d18f0",
-      "description": "Live demo on a Checkout store",
-      "seq": 0,
-      "start": null
-    },
-    "s5": {
-      "before": "559d18f0",
-      "description": "Why build on what you have, moving at your pace, and next steps",
-      "seq": 0,
-      "start": null
-    },
-    "s6": {
-      "description": "Appendix: Atlas features",
-      "start": "559d18f0"
     }
   },
   "title": "Atlas for Payoneer QBR"

@@ -35,6 +35,10 @@ Scope: company-wide material only. Domain-specific pages belong in
 - [g2rs-scale-and-performance-claims](g2rs-scale-and-performance-claims.md) —
   every quantified self-claim with caveats. **Marketing figures, not baselines.**
 
+- [mv-feature-use-across-clients](mv-feature-use-across-clients.md) — which services
+  and workflow actions 55 MerchantView clients use (Apr-Jun 2026); benchmark for
+  placing one client against the rest
+
 ## Entities
 
 - [mastercard-bram-and-mmp](mastercard-bram-and-mmp.md) — BRAM program, Merchant

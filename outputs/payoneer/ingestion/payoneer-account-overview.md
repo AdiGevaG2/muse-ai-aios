@@ -2,7 +2,7 @@
 
 Payoneer is a cross-border payments platform and one of the longest-standing EverC clients. It runs its own dedicated MerchantView instance and also registers for analyst services. Start here, then follow the links.
 
-Tags: [documented] = Confluence, Jira or the published case study. [verbal] = Slack thread. [hunch] = our inference. Source files: `CS` = [2026-11-26-everc-payoneer-case-study](../source/2026-11-26-everc-payoneer-case-study.md), `IR` = [2026-11-26-payoneer-internal-research-summary](../source/2026-11-26-payoneer-internal-research-summary.md).
+Tags: [documented] = Confluence, Jira or the published case study. [verbal] = Slack thread. [hunch] = our inference. Source files: `CS` = [2026-11-26-everc-payoneer-case-study](../source/2026-11-26-everc-payoneer-case-study.md), `IR` = [2026-11-26-payoneer-internal-research-summary](../source/2026-11-26-payoneer-internal-research-summary.md), `SN` = [2026-12-02-core-payoneer-business-slack-notes](../source/2026-12-02-core-payoneer-business-slack-notes.md).
 
 ## Snapshot
 | Item | Value | Tag and source |
@@ -31,6 +31,8 @@ Payoneer is marked "At Risk" internally. Core MerchantView expires 1 Jan 2027, P
 ## Two accounts
 Core Payoneer (payouts) and Payoneer Checkout (card acceptance, launched May 2022) run as two accounts on one MV server. See [[payoneer-core-vs-checkout]]. [documented] VC
 
+Core in more detail: account holders are businesses, screened for card pay-in eligibility with Payoneer as Merchant of Record; Payoneer uses Line of Business codes, not MCC. See [[payoneer-core-business-and-classification]]. [verbal] SN
+
 ## Pages
 - [[payoneer-g2-vs-everc-capabilities]] - what G2 and EverC each cover for Payoneer, overlap, Checkout's missing history signals.
 - [[payoneer-products-glossary]] - what PMM, GO, MV, RIS, HUMINT and Transaction Laundering are.
@@ -39,6 +41,7 @@ Core Payoneer (payouts) and Payoneer Checkout (card acceptance, launched May 202
 - [[payoneer-checkout-rfi-and-renewal]] - RFI, renewal, December QBR.
 - [[payoneer-client-needs-and-asks]] - IP infringement, image scanning, orchestration, AI agents.
 - [[payoneer-core-vs-checkout]] - business and in-house differences between the two accounts.
+- [[payoneer-core-business-and-classification]] - core business model, where MV fits, classification problems on both sides.
 - [[payoneer-setup-and-portfolios]] - tenant, portfolios, integration flow.
 - [[payoneer-services-in-use]] - MV scans, Ecosystem, RIS, Proactive, custom Transaction Pattern Anomaly.
 - [[payoneer-goals-and-history]] - stated goals, results claimed, timeline.

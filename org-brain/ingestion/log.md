@@ -7,6 +7,16 @@ pages created/updated, links drawn.
 knowledge, and it grows without bound. Only `/review` and `/retro` read it. For
 what the brain knows, use `index.md` and the entity pages.
 
+## 2026-11-29 — MV clients and usage workbook
+
+**In:** `MV Clients and usage.xlsx` (12 sheets: June 2026 scan volume per account, services ticked per client, Apr-Jun 2026 action counts per client). Placed in `org-brain/` by the PM. Raw copy at [`source/2026-11-29-mv-clients-and-usage.xlsx`](../source/2026-11-29-mv-clients-and-usage.xlsx).
+
+**Routed to org brain** - covers all MerchantView clients, not one domain. Original left in `org-brain/`.
+
+**Created (1 page):** mv-feature-use-across-clients. **Links:** g2rs-merchant-risk-products, plus Payoneer wiki pages payoneer-mv-usage, payoneer-pain-points, payoneer-services-in-use.
+
+**Flagged:** Payoneer WebID not ticked here vs Customer Success doubt in the Payoneer wiki; G2 staff exclusion unknown.
+
 ## 2026-08-30 — G2RS corporate overview decks (×2)
 
 **In:** `G2RS overview simplified.pptx` (3 slides) and `G2RS overview.pptx`

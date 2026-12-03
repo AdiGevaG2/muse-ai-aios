@@ -11,6 +11,7 @@ Payoneer-only knowledge base. Raw sources in `source/`, synthesis in `ingestion/
 - [payoneer-checkout-rfi-and-renewal](ingestion/payoneer-checkout-rfi-and-renewal.md) - Checkout RFI, June 2027 renewal, December QBR.
 - [payoneer-client-needs-and-asks](ingestion/payoneer-client-needs-and-asks.md) - IP infringement, image scanning, orchestration, AI agents.
 - [payoneer-core-vs-checkout](ingestion/payoneer-core-vs-checkout.md) - payouts vs card acceptance, in-house differences.
+- [payoneer-core-business-and-classification](ingestion/payoneer-core-business-and-classification.md) - core account holders, card pay-in eligibility, classification problems.
 - [payoneer-setup-and-portfolios](ingestion/payoneer-setup-and-portfolios.md) - dedicated tenant, portfolios, integration flow.
 - [payoneer-services-in-use](ingestion/payoneer-services-in-use.md) - MV scans, Ecosystem, RIS, Proactive, custom service.
 - [payoneer-goals-and-history](ingestion/payoneer-goals-and-history.md) - goals, claimed results, timeline.
@@ -18,6 +19,7 @@ Payoneer-only knowledge base. Raw sources in `source/`, synthesis in `ingestion/
 - [payoneer-open-gaps-and-conflicts](ingestion/payoneer-open-gaps-and-conflicts.md) - unknowns and source conflicts.
 
 ## Raw sources
+- [2026-12-02-core-payoneer-business-slack-notes](source/2026-12-02-core-payoneer-business-slack-notes.md) - internal colleague's Slack notes on core business, MV use, problems.
 - [2026-11-26-g2-vs-everc-capability-research-summary](source/2026-11-26-g2-vs-everc-capability-research-summary.md) - GO vs MV QI table, inferred monitoring split.
 - [2026-11-26-payoneer-products-glossary-research-summary](source/2026-11-26-payoneer-products-glossary-research-summary.md) - research summary defining PMM, GO, MV, RIS, HUMINT (new part only).
 - [2026-11-26-payoneer-q4-qbr-internal-prep-deck](source/2026-11-26-payoneer-q4-qbr-internal-prep-deck.md) - internal QBR prep deck, 5 slides (transcription).
