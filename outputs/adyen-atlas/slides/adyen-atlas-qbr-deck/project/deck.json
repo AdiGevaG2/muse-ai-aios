@@ -1,0 +1,64 @@
+{
+  "v": 5,
+  "attachments": {},
+  "createdOnFiles": {
+    "at": "2026-11-29T16:35:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "figtree": {
+      "family": "Figtree",
+      "href": "https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "today",
+    "coverage",
+    "rm-q4",
+    "fd0975a9",
+    "a3eed9ac",
+    "fc6036ee",
+    "fe092d19",
+    "f-cadence",
+    "5793f02b",
+    "f-wizard",
+    "b03ad37a",
+    "f-comments",
+    "f-disputes",
+    "7edf7887",
+    "f-activity",
+    "f5b5e806",
+    "f-identity",
+    "f-mcc",
+    "f-graph",
+    "f-api",
+    "f-migration",
+    "demo",
+    "close"
+  ],
+  "sections": {
+    "s1": {
+      "description": "How Adyen works today and what Atlas delivers by 27 February 2027, before the live demo",
+      "start": "cover"
+    },
+    "s2": {
+      "before": null,
+      "description": "Appendix: one Atlas Overview feature slide per Adyen ask",
+      "start": "7edf7887"
+    }
+  },
+  "title": "Atlas for Adyen QBR"
+}
