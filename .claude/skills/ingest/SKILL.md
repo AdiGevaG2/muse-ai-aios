@@ -10,6 +10,14 @@ Take a raw source and fold it into a wiki so knowledge compounds. You maintain
 the wiki; the user just supplies sources. Source: $ARGUMENTS (a path, URL, or
 pasted material — ask if none given).
 
+Three modes, chosen by what the PM says:
+- **General (default):** no client or topic named. Route to a brain (Scope
+  routing below).
+- **Client:** "ingest for <client>" or `--to <client>`. Goes in that client's
+  folder.
+- **Topic:** "ingest to topic <topic>" or `--to topic:<topic>`. Goes in its own
+  folder inside a brain.
+
 There are two brains. Decide which one this source feeds **before** writing
 anything.
 
@@ -21,7 +29,36 @@ anything.
 - Read that brain's `ingestion/index.md` so you know what pages already exist —
   navigate, don't re-read every page.
 
-## Scope routing — which brain?
+## Client mode
+Root: `outputs/atlas-clients/<client>/wiki/`. No match or two matches = ask;
+never create a client folder.
+- Raw file untouched in `wiki/source/` (dated name).
+- Optional `<client>/<page>`: update that existing wiki page (`account`,
+  `requests`, `issues`, `metrics`, `timeline`, a meeting page). No page given
+  = pick the best fit and state the call. A new page = confirm the name first.
+- Add new pages to the wiki `README.md` Pages table and the source to
+  `sources.md`. Append to `timeline.md` for dated events.
+- Writes only inside the client folder; flag any org-wide or domain fact in
+  the report instead of writing it.
+
+## Topic mode
+Root: a separate folder per topic inside a brain:
+`domains/<domain>/second-brain/topics/<topic>/` or `org-brain/topics/<topic>/`.
+- Brain: domain by default; org only if clearly org-wide, and confirm with the
+  PM first. The PM can name the brain.
+- Topic folder missing = confirm the folder name, then create it with
+  `source/` (raw, untouched, dated), a `README.md` (1-2 line summary and page
+  list), and synthesis pages.
+- Topic folder exists = add to it; update pages, README, and its sources.
+- Topic material stays in its folder: do not also write it to the brain's
+  `ingestion/`. Add one link to the topic README from the brain's `index.md`
+  and a line to `log.md`.
+- Tagging, cross-linking, and conflict rules below apply.
+
+Ingested sources and client feedback stay as received in every mode; analysis
+goes in synthesis pages.
+
+## Scope routing — which brain? (general mode, the default)
 | Signal | Brain | Root |
 |---|---|---|
 | Company-wide policy, shared systems, competitors, company glossary, standing org decisions | Org | `org-brain/` |
@@ -67,7 +104,10 @@ contradict it. Surface the conflict for the PM instead of overwriting either.
   provenance tags rather than silently overwriting; `/review` resolves drift.
 
 ## Output
-Updated `source/` (raw), `ingestion/` pages (synthesis + links), `index.md`, and
+Client mode: the wiki's raw source, updated or new pages, `README.md`, and
+`sources.md`. Topic mode: the topic folder's `source/`, pages, and `README.md`,
+plus the brain's `index.md` link and `log.md` line. General mode: updated
+`source/` (raw), `ingestion/` pages (synthesis + links), `index.md`, and
 `log.md` — all within the routed brain. Briefly report which brain the source
 was routed to and why, then what was created/updated/linked.
 
