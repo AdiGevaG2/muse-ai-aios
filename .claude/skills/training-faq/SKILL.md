@@ -24,9 +24,30 @@ the rest. Never ask the PM to confirm a source they already named.
 
 ## Output
 
-One cumulative file per training series: `outputs/<series>/faq.md`. Default
-for Atlas: `outputs/atlas-knowledge-series/faq.md`. Create it on first run;
-later sessions append to it.
+The FAQ lives in the Slack canvas for the series, in the FAQ table (columns
+Question and Answer). Atlas Knowledge Series canvas: F0CLP20C2E5
+(https://g2risk.enterprise.slack.com/docs/T03NQULB4/F0CLP20C2E5). Read it with
+`slack_read_canvas`; every existing row is "listed".
+
+- **Add only.** Never edit, reword, reorder, or delete an existing row. If a
+  session changes an existing answer, or contradicts it, flag it in the reply
+  and leave the row as is.
+- **Write by replacing a topic's table section** with its existing rows copied
+  verbatim, followed by the new rows. Leave the other topics' sections alone.
+- **Topic as a sub header.** Each topic is a `##` sub header under FAQ with its
+  own two-column table (Question, Answer). Reuse an existing topic header and
+  add rows at the end of its table; add a new header only when no topic fits.
+  Rows from before topics existed stay in the first table under `## General`.
+  End each new question with the session, for example `(Session 2)`.
+- **Every new question goes under its topic sub header**, in that topic's
+  table, never at the bottom of the canvas or in a different table.
+- **Open questions** are rows with an empty answer cell.
+- **Read in full.** Teams search and list results cut messages short. Open
+  each cut-off message with `read_resource` before writing its row, and read
+  the Slack thread of every message with replies. Reply messages quote the
+  question they answer in an attachment: use that quote as the question.
+- Writing to the canvas is authorized for this series. Any other canvas or
+  channel still needs the PM's yes.
 
 ## Steps
 
@@ -82,6 +103,7 @@ later sessions append to it.
 
 ## Never
 
-- Publish the FAQ to Confluence, Slack, or Teams without the PM's yes.
+- Publish the FAQ to Confluence or Teams, or to any Slack canvas other than
+  the series canvas, without the PM's yes.
 - Post or reply in the Teams chat or Slack channel.
 - Quote chat messages or transcript lines verbatim as evidence in the reply.
