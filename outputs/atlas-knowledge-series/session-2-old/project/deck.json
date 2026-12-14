@@ -1,0 +1,98 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-29T13:35:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "G2 Atlas - Knowledge Series Session 2",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "checks-onboard",
+    "checks-compliance",
+    "checks-monitor",
+    "agenda",
+    "f-webid",
+    "webid-flow",
+    "webid-case",
+    "webid-where",
+    "webid-how",
+    "f-mcc",
+    "mcc-flow",
+    "mcc-now",
+    "mcc-case",
+    "mcc-where",
+    "mcc-how",
+    "f-cc",
+    "cc-flow",
+    "cc-case",
+    "cc-where",
+    "cc-how",
+    "f-graph",
+    "graph-flow",
+    "graph-case",
+    "graph-where",
+    "graph-how",
+    "close"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Opening",
+      "start": "cover"
+    },
+    "s1b": {
+      "description": "What Atlas checks: onboarding detection, content and policy compliance, continuous monitoring",
+      "start": "checks-onboard"
+    },
+    "s1c": {
+      "description": "Agenda",
+      "start": "agenda"
+    },
+    "s2": {
+      "description": "WebID: the feature, how the client uses it, use case, where it lives, how it works",
+      "start": "f-webid"
+    },
+    "s3": {
+      "description": "MCC: the feature, how the client uses it, use case, where it lives, how it works",
+      "start": "f-mcc"
+    },
+    "s4": {
+      "description": "Content Compliance: the feature, how the client uses it, use case, where it lives, how it works",
+      "start": "f-cc"
+    },
+    "s5": {
+      "description": "Graph and Merchant Map: the feature, how the client uses it, use case, where it lives, how it works",
+      "start": "f-graph"
+    },
+    "s6": {
+      "description": "Questions",
+      "start": "close"
+    }
+  },
+  "faces": {
+    "figtree": {
+      "family": "Figtree",
+      "href": "https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    }
+  },
+  "designSystems": [
+    {
+      "title": "G2 Risk Solutions Design System",
+      "namespace": "g2rs",
+      "artifact": "https://claude.ai/artifact/WwpH7cSUR2BXRTrMvea6nD",
+      "version": null,
+      "copiedAt": "2026-11-29T13:35:00Z"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<section id="mcc-where" class="s" data-transition="fade">
+<div class="head">
+<div class="eyebrow"><div class="eb-line"></div><div class="eb-ring"></div><p class="eb-text">MCC · Where it lives</p><p class="pill">In development</p></div>
+<h2 class="title">Onboarding, Monitoring, and Ad-hoc Scans</h2>
+</div>
+<div class="tiles">
+<div class="tile rise" style="--i:0"><x-icon class="tile-icon" name="CheckCircle"></x-icon><div class="tile-body"><p class="tile-name">Onboarding</p><p class="tile-text">Each store’s predicted code is compared with the code the merchant reported</p></div></div>
+<div class="tile second rise" style="--i:1"><x-icon class="tile-icon" name="CheckCircle"></x-icon><div class="tile-body"><p class="tile-name">Monitoring</p><p class="tile-text">The comparison runs again when the store is scanned</p></div></div>
+<div class="tile second rise" style="--i:2"><x-icon class="tile-icon" name="CheckCircle"></x-icon><div class="tile-body"><p class="tile-name">Ad-hoc Scans</p><p class="tile-text">The analyst runs it any time from the merchant page, outside the schedule</p><p class="tile-pill">End of year</p></div></div>
+</div>
+<div class="rows">
+<p class="rows-label">What the client’s analyst sees</p>
+<div class="row rise" style="--i:2"><x-icon class="row-icon" name="Search"></x-icon><p class="row-text">Predicted and reported codes <b>side by side</b>, per store</p></div>
+<div class="row rise" style="--i:3"><x-icon class="row-icon" name="Warning"></x-icon><p class="row-text">A mismatch <b>sets the finding’s severity and risk</b>; codes in the same group count as a match</p></div>
+<div class="row rise" style="--i:4"><x-icon class="row-icon" name="Verified"></x-icon><p class="row-text">Flags show when a code <b>requires card scheme registration</b> or the activity is prohibited</p></div>
+</div>
+<img class="logo" src="project/ds/g2rs/assets/logos/g2rs-logo-color.svg" alt="G2 Risk Solutions">
+<p class="page">Confidential and Proprietary – Do Not Distribute  |  </p>
+<aside>Each store has its own MCC table, one finding per row. Results: Match, Mismatch, No Reported Code, No Detected Code, or Processing Failure. Severity is set by the category of the predicted code. When WebID finds a store, Atlas predicts a code for it. The registration and prohibition flags ship this quarter: each flag shows what triggered it (the code or a content category) and what it means for the merchant. Underwriting decided no code is prohibited on its own; prohibited activity comes from content. The discovery says the result is recalculated in monitoring when the predicted code changes. Sources: Full MCC Parity mini PRD; PRD: MCC Registration and Prohibition Flags; Predictor MCC Match/Mismatch discovery.  Ad-hoc scans (live end of year): a risk analyst, risk manager, or org admin selects New Scan on the merchant page, picks any service enabled in the portfolio, and the scan starts at once, with monitoring on or off, in any status except Awaiting Results. Results show in the Ad-hoc Scans tab. Source: Ad-hoc Scans and Merchant Page Tabs mini PRD, November 2026.</aside>
+</section>

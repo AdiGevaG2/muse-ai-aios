@@ -1,0 +1,23 @@
+<section id="mcc-now" class="s" data-transition="fade" style="gap:32px">
+<div class="head">
+<div class="eyebrow"><div class="eb-line"></div><div class="eb-ring"></div><p class="eb-text">MCC · Roadmap</p></div>
+<h2 class="title">MCC Today and Next Quarter</h2>
+</div>
+<div class="road">
+<div class="rrow rise" style="--i:0"><p class="rpill live">Live now</p><p class="rtext"><b>MCC mismatch.</b> The client reports a code; Atlas predicts the store’s code and returns Match or Mismatch, by business group.</p></div>
+<div class="rrow rise" style="--i:1"><p class="rpill">This quarter</p><p class="rtext">Each store gets an MCC table, where a mismatch sets the finding’s severity and risk. Flags show when a code requires card scheme registration or the activity is prohibited.</p></div>
+<div class="rrow rise" style="--i:2"><p class="rpill next">Next quarter</p><p class="rtext">Atlas <b>predicts the code even when the client reports none</b>.</p></div>
+</div>
+<div class="core-block rise" style="--i:3">
+<p class="rows-label">CORE MCC IMPROVEMENTS</p>
+<div class="core">
+<div class="core-item"><x-icon class="row-icon" name="Lightning"></x-icon><p class="core-text">A new classification model replaces the legacy one</p></div>
+<div class="core-item"><x-icon class="row-icon" name="Database"></x-icon><p class="core-text">39 business groups, plus about 18 risky codes that stand alone</p></div>
+<div class="core-item"><x-icon class="row-icon" name="Wrench"></x-icon><p class="core-text">Internal tools to fix codes the model keeps getting wrong</p></div>
+<div class="core-item"><x-icon class="row-icon" name="Settings"></x-icon><p class="core-text">Each client’s risk settings set its own values</p></div>
+</div>
+</div>
+<img class="logo" src="project/ds/g2rs/assets/logos/g2rs-logo-color.svg" alt="G2 Risk Solutions">
+<p class="page">Confidential and Proprietary – Do Not Distribute  |  </p>
+<aside>Live now: MCC mismatch for a reported code, first built for PayPal through the onboarding integration (RT-1491). Check before the session: the Full MCC Parity mini PRD (November 2026) says the comparison today is a field in the result sent to PayPal, not yet a finding in Atlas. This quarter: the MCC table per store (Full MCC Parity) and the registration and prohibition flags (Gal's PRD, Q4). Next quarter: prediction when no code is reported. Core: the new model replaces the legacy Gemini system (K9 MCC Discovery); grouping is 39 business-level groups plus about 18 stand-alone risky codes, with 5 gambling codes folded into one group (K9 MCC Grouping Rationale); internal tools to fix repeated wrong codes (K9 MCC Internal Tools Mapping); per-client values from the client risk matrix (flags PRD, next phase). The single MCC risk verdict with five tiers (Very Low to Critical) from the discovery has no date and is not shown.</aside>
+</section>
