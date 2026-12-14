@@ -15,6 +15,14 @@ audit, 2026-08-26). They are `[documented-retired]` orientation, not verified
 current UI labels, API fields, enums, or ownership. Verify those against the
 relevant repository and approved product artifact.
 
+### Internal analyst review
+- **Definition:** G2 analysts review a scan's findings before a team lead
+	releases them to the client. Always write "internal analyst review" and
+	"internal analysts", never "analyst review" or "analysts" alone, because a
+	client's own risk analysts are also analysts.
+- **Not to be confused with:** The client's risk analyst role in Atlas.
+- **Source of truth:** `context/state-model.md`, section 2.
+
 ### Account
 - **Definition:** `[documented-retired]` Tenant or customer boundary used to
 	scope access and data.

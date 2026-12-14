@@ -37,6 +37,22 @@ Requirements are the specific target: for each one, be able to say which
 business outcome it serves. A requirement that traces to no outcome is either
 missing its rationale or does not belong in the PRD — surface which.
 
+## Map today's states (before drafting)
+When the feature changes merchant statuses, portfolios, or scans, the first
+step is the platform state model,
+`domains/atlas/second-brain/context/state-model.md`. Run
+`scripts/state-model-check.sh`; update only the rows whose source files
+changed, and fill only the gaps the feature touches, with `/reverse-engineer`.
+Never rebuild it. It lists every status and transition
+(including system-driven ones), every scan state per scan type and service
+(including internal analyst review and release, and WebID), every object attached to a merchant
+(decisions, ignores, snoozes, disputes, comments, WebID, owner) with whether
+it is per portfolio, and what happens to each today on add, move, remove, add
+back, and status change. Write no requirement before it exists. For each
+requirement, state what happens to every item in the inventory it touches, or
+list it in Open Questions. When dev raises a question the inventory missed,
+add that item to the state model.
+
 ## Write
 - Preserve every template section and order. Mark N/A sections `N/A - [reason]`.
 - Direct, concise, verdict first. No hype or invented precision.

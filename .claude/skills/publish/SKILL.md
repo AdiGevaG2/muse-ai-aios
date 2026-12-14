@@ -81,6 +81,21 @@ and skip the rest cleanly — the PM may want Confluence without touching Jira.
 - Inherit the authenticated user's permissions; don't broaden scope.
 - Record what was pushed vs. left diverged.
 
+## Notes that tag a person (screenshot fixes, open asks)
+A note that asks someone to act, such as "@Dana Fridman, fix this screenshot",
+is written the same way in the source PRD and on Confluence:
+- It sits directly below the screenshot it is about, never above it.
+- On Confluence it is a full-width note panel (`panel-note`), the same as on the
+  Add Merchant Wizard page: the mention first, then a bold lead-in
+  ("Screenshot to fix:"), then the instruction. Keep a blank line between the
+  screenshot and the panel.
+- Panels cannot sit inside a list item. When the screenshot is inside a numbered
+  step, split the list: close the `<ol>`, add the panel, reopen with
+  `<ol start="N">` so the numbering continues.
+- Targeted edits cannot address images by id. Replace the whole list node
+  (`replaceNode`), keeping every media id and every comment annotation as read.
+- Colored text must use a hex value (`#BF2669`); `rgb(...)` is refused.
+
 ## Notify Data Analysts (BI)
 Whenever a Confluence publish or update of a PRD, mini PRD, or spec changes
 anything that affects Data Analysts (BI) - data fields, statuses, events,
@@ -103,6 +118,48 @@ doron.muravnik@g2risksolutions.com after the publish succeeds.
 - End with one link per updated page.
 - Skip it when the change cannot affect BI data (wording, layout, typos).
 - Not sure whether a change affects BI: ask the PM in the "Need from you" line.
+- Record the notification in `publish-log.md`.
+
+## Notify Design (UI/UX)
+Whenever a Confluence publish or update of a PRD, mini PRD, or spec changes
+anything that needs a UI/UX change - a screen, flow, step, control, label,
+status shown to the user, empty/error state, or a screenshot that no longer
+matches - prepare a Slack message to Dana Fridman after the publish succeeds.
+Her Slack user ID is U0359BD8D08 (Dana Fridman, Senior Product Designer).
+Also use this message when the PM asks to notify Dana about notes on a page.
+- Same approval rule as the BI message: write the full planned message in the
+  reply, then put in the "Need from you" line: "Is this the message to send to
+  Dana?" Send only after the PM says yes. A yes covers that one message.
+- Do not draft it before the publish succeeds.
+- One message for the whole publish. Summarize only the UI/UX changes the PM
+  requested in this session, in 2 to 4 short bullets. Never restate the PRD.
+- Write it for a designer, grouped by screen: a numbered bold heading per
+  screen ("Merchant page, three-dot menu"), then in plain words what she sees
+  now, what to change, and why. New screens go in their own group, each with
+  when it happens and the exact message text.
+- Never use screenshot file names (across-01) or PRD section numbers as the
+  way to identify a screen; she does not know them. Describe the screen.
+- Include every open note that tags her on the page (fixes, missing screens,
+  prototype attach, open questions she owns), after verifying each one below.
+- Never ask Dana to do work you have not verified is still needed. Before
+  drafting, check every ask against the live Confluence page and the current
+  screenshot or prototype: open the image, confirm the problem is still there,
+  and confirm the missing state is not already in the prototype (if it is,
+  take the screenshot yourself). Drop anything stale or unverified; never
+  include an ask as "probably". When a note's fix itself is unclear (two
+  counts that measure different things), ask the PM before including it.
+- Report to the PM what you confirmed, what you left out and why.
+- After sending, make the page notes match the message: same plain wording,
+  tagged to Dana, no stale timing ("once Dana is back"). Show the PM the
+  before/after per note and publish only on approval. Edit the source PRD the
+  same way.
+- End with one link per updated page.
+- Skip it when the change has no visible effect (wording in the doc only,
+  data or API only, typos).
+- A change that affects both BI and UI/UX gets both messages, each scoped to
+  its reader.
+- Not sure whether a change affects UI/UX: ask the PM in the "Need from you"
+  line.
 - Record the notification in `publish-log.md`.
 
 ## Output

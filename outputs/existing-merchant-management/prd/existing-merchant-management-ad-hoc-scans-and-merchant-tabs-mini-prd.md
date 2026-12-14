@@ -62,7 +62,7 @@ Download the prototype, then open it in Chrome: [merchant-decisions-sandbox.html
 
 **1.1 Trigger an ad-hoc scan**
 
-A user can trigger an ad-hoc scan for a merchant in any status except Awaiting Results, with monitoring on or off in the current portfolio. There is no quota. Only one ad-hoc scan runs at a time for a merchant in a portfolio.
+A user can trigger an ad-hoc scan for a merchant in any status except Awaiting Results, with monitoring on or off in the current portfolio. There is no quota. Only one ad-hoc scan runs at a time for a merchant in a portfolio. A running Monitoring scan or Onboarding scan does not block an ad-hoc scan, except while the merchant is Awaiting Results.
 1. On the merchant page, the user selects **New Scan**. The button is unavailable while the merchant is Awaiting Results in the current portfolio. The button is also unavailable while an ad-hoc scan is running for the merchant in the current portfolio, whichever services that scan covers. For users other than a risk analyst, risk manager, or org admin, the button is unavailable. When the button is unavailable, hovering over it shows the reason:
    - Awaiting Results, Onboarding scan in progress: "An Onboarding scan is in progress. You can scan this merchant once its results arrive."
    - Awaiting Results, first scan results not yet in: "Available once this merchant's first scan results arrive."
@@ -83,7 +83,7 @@ A user can trigger an ad-hoc scan for a merchant in any status except Awaiting R
    <img src="../prototype/screenshots/adhoc-03-scan-running.png" alt="1.1 Scan running, merchant status unchanged" width="700">
 
    <img src="../prototype/screenshots/adhoc-07-failed-service.png" alt="1.1 A service that did not run" width="700">
-5. When the scan is complete, the results show in the **Ad-hoc Scans** tab.
+5. When the scan is complete, the results show in the **Ad-hoc Scans** tab. An ad-hoc scan does not go to internal analyst review, as with an Onboarding scan, so its results show to the client as soon as the scan completes. This applies in a portfolio with internal analyst review too.
 
    <img src="../prototype/screenshots/adhoc-05-tab-results.png" alt="1.1 Ad-hoc Scans tab with the finished scan" width="700">
 6. The status stays as it is while the scan runs. When the results arrive, the status follows the rules for a later scan in the Merchant Status per Portfolio mini PRD. Monitoring does not change.
@@ -99,10 +99,10 @@ A user can trigger an ad-hoc scan for a merchant in any status except Awaiting R
 
 **2.1 Merchant page tabs**
 1. The merchant page has three tabs: **Onboarding**, **Monitoring**, and **Ad-hoc Scans**.
-2. The **Onboarding** tab shows the merchant's Onboarding scans in the current portfolio and their results.
+2. The **Onboarding** tab shows the merchant's Onboarding scan in the current portfolio and its results.
 
    <img src="../prototype/screenshots/adhoc-17-tab-onboarding.png" alt="2.1 Onboarding tab" width="700">
-3. The **Monitoring** tab shows the merchant's Monitoring scans in the current portfolio and their results.
+3. The **Monitoring** tab shows the merchant's latest Monitoring scan in the current portfolio and its results. Earlier Monitoring scans do not show in the tab.
 
    <img src="../prototype/screenshots/adhoc-18-tab-monitoring.png" alt="2.1 Monitoring tab" width="700">
 4. The **Ad-hoc Scans** tab shows every ad-hoc scan for the merchant in the current portfolio and its results. Before any ad-hoc scan, the tab shows "No ad-hoc scans yet", with the text "Scan this merchant with the services enabled in [portfolio name]. Results show here." and a **New Scan** button. While the merchant is Awaiting Results, the text is "You can scan this merchant once its first scan results arrive." with no button. For a user who cannot trigger an ad-hoc scan, the text is "Ad-hoc scans run on this merchant show here."
@@ -134,8 +134,8 @@ A user can trigger an ad-hoc scan for a merchant in any status except Awaiting R
 
    <img src="../prototype/screenshots/adhoc-30-monitoring-empty.png" alt="2.1 Monitoring tab empty state" width="700">
 10. Onboarding findings stay in the **Onboarding** tab, including findings no user acted on. A Monitoring scan does not move, close, or remove them.
-11. When a Monitoring scan finds the same finding as an Onboarding scan, the Onboarding decision carries over to the finding in the **Monitoring** tab once that scan completes.
-12. Findings from Onboarding scans and from Monitoring scans both count toward the merchant's risk.
+11. A decision carries across the **Onboarding**, **Monitoring**, and **Ad-hoc Scans** tabs. When a scan of one type finds a finding that a scan of another type already found in the portfolio, the finding in the new scan's tab shows the finding's current decision, snooze, dispute, and comments once that scan completes. The finding in the other tab stays there. If a user changes the decision in either tab, the change shows in both, as in 2.1.7.
+12. Findings from Onboarding, Monitoring, and ad-hoc scans all count toward the merchant's risk. The merchant's risk level is the highest risk level found across all of its scans in the portfolio, whichever scan type found it.
 13. The merchant page opens on the **Onboarding** tab when the merchant has no Monitoring scan, and on the **Monitoring** tab when it has Monitoring scans.
 
    <img src="../prototype/screenshots/adhoc-19-default-onboarding.png" alt="2.1 Opens on Onboarding when there is no Monitoring scan" width="700">
@@ -222,6 +222,11 @@ The scan's findings come from `GET /api/v1/findings/{portfolioId}/{merchantId}`,
 - And the merchant stays Approved in portfolio A while the scan runs
 - And when the scan is complete, **New Scan** is available again, and the scan and its results show in the merchant page's **Ad-hoc Scans** tab
 
+**Scenario: A running Monitoring scan does not block an ad-hoc scan**
+- Given a merchant Approved in portfolio A with a Monitoring scan running
+- When a user triggers an ad-hoc scan in portfolio A
+- Then the ad-hoc scan starts at once, and the Monitoring scan keeps running
+
 **Scenario: No second ad-hoc scan while one is running**
 - Given a merchant in portfolio A with an ad-hoc scan running for service 1, and service 2 enabled in portfolio A
 - When a user opens the merchant page in portfolio A
@@ -297,6 +302,12 @@ The scan's findings come from `GET /api/v1/findings/{portfolioId}/{merchantId}`,
 
 **Part 2: Merchant page tabs**
 
+**Scenario: Ad-hoc scan results skip internal analyst review**
+- Given a merchant in portfolio A, which has internal analyst review
+- When a user triggers an ad-hoc scan and the scan completes
+- Then the results show in the Ad-hoc Scans tab at once, without a release
+- And New Scan is available again
+
 **Rule: 2.1 Merchant page tabs**
 
 **Scenario: Merchant page tabs**
@@ -322,6 +333,18 @@ The scan's findings come from `GET /api/v1/findings/{portfolioId}/{merchantId}`,
 - When a user opens the **Ad-hoc Scans** tab in portfolio A
 - Then the new ad-hoc scan shows first
 - And the older ad-hoc scan shows below it, with its date
+
+**Scenario: Merchant risk is the highest level across all scans**
+- Given a merchant in portfolio A with an ad-hoc scan whose highest finding is Critical, and a Monitoring scan whose highest finding is High
+- When a user opens the merchant page in portfolio A
+- Then the merchant's risk level is Critical
+- And when a later ad-hoc scan finds only Medium findings, the merchant's risk level stays Critical
+
+**Scenario: Monitoring tab shows the latest Monitoring scan**
+- Given a merchant in portfolio A with an older Monitoring scan and a newer Monitoring scan
+- When a user opens the **Monitoring** tab in portfolio A
+- Then the tab shows the newer Monitoring scan and its results
+- And the older Monitoring scan does not show
 
 **Scenario: Tabs show scans of the current portfolio only**
 - Given a merchant with an ad-hoc scan in portfolio A and an ad-hoc scan in portfolio B
@@ -389,11 +412,18 @@ The scan's findings come from `GET /api/v1/findings/{portfolioId}/{merchantId}`,
 - Then the finding still shows in the **Onboarding** tab with its decision To Review
 - And it counts toward the merchant's risk
 
-**Scenario: Onboarding decision carries over to Monitoring**
-- Given an Onboarding finding with the decision Approved in portfolio A
-- When a Monitoring scan finds the same finding and completes
-- Then the finding in the **Monitoring** tab shows the decision Approved
-- And before that scan completes, the **Monitoring** tab does not show the finding
+**Scenario Outline: Decision carries across tabs**
+- Given a finding in the \<first tab\> tab of portfolio A with the decision Approved, a snooze, an open dispute, and a comment
+- When a \<scan type\> scan finds the same finding and completes
+- Then the finding from that scan in the \<second tab\> tab shows the decision Approved, the snooze, the open dispute, and the comment
+- And the finding stays in the \<first tab\> tab
+
+| first tab | scan type | second tab |
+| --- | --- | --- |
+| Onboarding | Monitoring | Monitoring |
+| Onboarding | ad-hoc | Ad-hoc Scans |
+| Monitoring | ad-hoc | Ad-hoc Scans |
+| Ad-hoc Scans | Monitoring | Monitoring |
 
 **Scenario: API ad-hoc scan**
 - Given a merchant To Review in portfolio A with an enabled Onboarding service
@@ -448,7 +478,6 @@ Owner: @doron.muravnik@g2risksolutions.com
 
 ## Open Questions / Assumptions
 
-- Atlas matches findings by finding ID, and the finding ID includes the product (sort key `S#{storeId}#PRD#{productId}#EVH#{evidenceHash}#CAT#{categoryId}`). Onboarding and Monitoring are different products in the portfolio, so the same evidence gets a different finding ID in each, and the Onboarding decision never carries over. Can Atlas match the Onboarding finding to the Monitoring finding on store, evidence URL, and category, without the product? How much work is it? Step 2.1.11 and the scenario "Onboarding decision carries over to Monitoring" depend on the answer. Owner: dev team.
 - The prototype's merchant page has no Merchant Details tab. Where does the Merchant Details tab sit next to the Onboarding, Monitoring, and Ad-hoc Scans tabs, and what does it show? Owner: @dana.fridman@g2risksolutions.com.
 - What does the **Monitoring** tab's empty state show before the first Monitoring scan completes? Step 2.1.9 depends on the answer. Owner: @dana.fridman@g2risksolutions.com.
 - API identifiers for the Watchlist, Sanctions & Legal, Consumer Ratings, and Adverse Media services. Today the API names only CC, MCC, and GRAPH.
