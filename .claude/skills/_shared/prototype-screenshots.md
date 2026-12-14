@@ -35,13 +35,14 @@ Markdown form:
 - A dashed, light grey border, 0.5pt, `#d0d5dd`, inside the PNG itself.
 - Exported at 1x: the PNG's pixel width equals the width of the screen
   element on screen, for example 602px for the 600px wizard modal plus
-  its border. Text in the screenshot then matches the doc's text size.
+  its border.
 
-Set `width` to the image's pixel width. The final PNG is exported at 1x (see
-step 7 below), so its text is the size it has on screen, close to the doc's
-own text. Many markdown viewers ignore `width`, so a 2x PNG shows its text
-larger than the doc's even with `width` set. The 1x export is what keeps
-the size right.
+Text in a screenshot must be smaller than the doc's own text, never larger
+(Adi, 2026-12-13). Display each screenshot at about 0.8 of its 1x pixel
+width, for example 550px for a 700px image and 503px for a 640px image, so
+its text is about 13px against the doc's 16px. Set `width` to that value.
+Many markdown viewers ignore `width`, so the 1x export keeps the size close
+there.
 
 ## Capture the screenshots
 
@@ -83,8 +84,9 @@ hosted at publish`.
 ## In Confluence
 
 Upload each screenshot as a page attachment and embed it inline as an image
-(`media-single`) at a fixed pixel width equal to the image's pixel width,
-never a percentage of the page, so its text matches the page text size. Left-aligned under its numbered caption with
+(`media-single`) at a fixed pixel width of about 0.8 of the image's 1x pixel
+width (550px for a 700px image), never a percentage of the page, so its text
+is smaller than the page text. Left-aligned under its numbered caption with
 `data-layout="align-start"`. Never center it. Make `Open prototype` a link to the hosted
 copy. Do not use the HTML attachment's file card as the link: clicking it does
 not open the prototype.
