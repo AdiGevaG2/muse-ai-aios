@@ -1,0 +1,111 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-29T13:35:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/WwpH7cSUR2BXRTrMvea6nD",
+      "copiedAt": "2026-11-29T13:35:00Z",
+      "namespace": "g2rs",
+      "title": "G2 Risk Solutions Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "figtree": {
+      "family": "Figtree",
+      "href": "https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "overview",
+    "sd-divider",
+    "87faccd3",
+    "sd-flow2",
+    "sd-flow",
+    "sd-case",
+    "sd-where",
+    "cm-divider",
+    "2cc8b846",
+    "cm-flow2",
+    "cm-flow",
+    "cm-case",
+    "cm-where",
+    "dp-divider",
+    "49428485",
+    "dp-flow2",
+    "dp-flow",
+    "dp-case",
+    "dp-where",
+    "id-divider",
+    "9a7d0095",
+    "id-flow2",
+    "id-flow",
+    "id-case",
+    "id-where",
+    "sn-divider",
+    "d6590831",
+    "sn-flow2",
+    "sn-flow",
+    "sn-case",
+    "sn-where",
+    "mc-divider",
+    "ce32cc14",
+    "mc-flow2",
+    "mc-flow",
+    "mc-case",
+    "mc-where",
+    "close"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Opening",
+      "start": "cover"
+    },
+    "f1": {
+      "description": "Same Finding, Same Decision: divider, feature, journey, how the client uses it, use case, where it lives",
+      "start": "sd-divider"
+    },
+    "f2": {
+      "description": "Finding Comments: divider, feature, journey, how the client uses it, use case, where it lives",
+      "start": "cm-divider"
+    },
+    "f3": {
+      "description": "Finding Disputes: divider, feature, journey, how the client uses it, use case, where it lives",
+      "start": "dp-divider"
+    },
+    "f4": {
+      "description": "Merchant Details Check: divider, feature, journey, how the client uses it, use case, where it lives",
+      "start": "id-divider"
+    },
+    "f5": {
+      "description": "Snooze and Reactivate: divider, feature, journey, how the client uses it, use case, where it lives",
+      "start": "sn-divider"
+    },
+    "f6": {
+      "description": "Monitoring Controls: divider, feature, journey, how the client uses it, use case, where it lives",
+      "start": "mc-divider"
+    },
+    "s6": {
+      "description": "Questions",
+      "start": "close"
+    }
+  },
+  "title": "G2 Atlas - Knowledge Series Session 2"
+}
