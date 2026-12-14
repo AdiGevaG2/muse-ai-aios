@@ -41,9 +41,8 @@ and workflow, including subagents.
 edits: independent edits go in one batch. Under a third of a file changes, use
 `Edit`; more, one `Write`. Same edit in many places, `replace_all`. Never read
 a file over ~150 lines whole to amend part of it. Never re-read to verify.
-Validate-then-fix is the exception: one targeted fix per step with a
-one-sentence note, one final check reported, no second fix round without the
-PM's go.
+Validate-then-fix is the exception: fix every mechanical finding, bring
+product findings to the PM, and re-check until the check is clean.
 
 ## How to Think
 
@@ -132,8 +131,9 @@ requirements testable, assumptions and open decisions visible, downstream
 artifacts named, requested validation run.
 
 Two checks on every document created, amended, or published, once at the end
-of the request: (1) `doc-review` agent on the changed lines, report only, one
-round; (2) conflict/accuracy check against sources and Confluence/Jira.
+of the request: (1) `doc-review` agent on the changed lines; never close
+a review with open findings: fix the mechanical ones, ask the PM about product
+ones, and re-run until it returns none; (2) conflict/accuracy check against sources and Confluence/Jira.
 `validate-docs` and `doc-critic` only for a new document, before publishing,
 or when asked. Near 10 minutes, report "not reviewed yet".
 
@@ -142,6 +142,7 @@ or when asked. Near 10 minutes, report "not reviewed yet".
 Write for a PM, under ~100 words unless asked. No preamble, narration, jargon,
 or file paths unless asked. Say what's wrong flatly. Every reply ends with:
 - **Did**: 1-4 plain bullets.
-- **Need from you**: one line, or "nothing".
+- **Need from you**: one line, or "nothing". While background work runs,
+  say what is running and that we are waiting on it.
 
 Detailed workflows belong in skills, never here.
