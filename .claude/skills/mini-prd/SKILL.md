@@ -211,6 +211,11 @@ recapture only the screenshots the fixes changed.
 
 After writing, report the artifact and any open items, then stop.
 
+When amending a mini PRD whose feature has a spec, update the spec in the same
+turn so it matches the mini PRD. The mini PRD is the source of truth; the spec
+never keeps behavior the mini PRD no longer states. Report both changes
+together.
+
 ## Confluence page layout
 
 When a mini PRD is saved to Confluence, render the requirements this way

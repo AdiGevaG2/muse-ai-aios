@@ -98,5 +98,9 @@ Default for new features:
 `outputs/<feature-name>/prd/<feature-name>-prd.md`, with the version stamped at
 the top. For historical features, follow the README.
 
-After writing, report the artifact and unresolved items, then stop — do not roll
-into the spec in the same turn. Do not ask for approval.
+After writing a new PRD, report the artifact and unresolved items, then stop.
+Do not roll into the spec in the same turn. Do not ask for approval.
+
+When amending a PRD whose feature has a spec, update the spec in the same turn
+so it matches the PRD. The PRD is the source of truth; the spec never keeps
+behavior the PRD no longer states. Report both changes together.
