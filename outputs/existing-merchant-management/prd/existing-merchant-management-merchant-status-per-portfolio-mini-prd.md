@@ -72,9 +72,10 @@ Machine state: [https://claude.ai/artifact/ToKBpHuWK78XECuHvteixL?sk=X-79eJUqx57
 2. With Onboarding, the Onboarding scan runs at once. With Monitoring, the Monitoring scan runs in the portfolio's next scan cycle.
 3. Awaiting Results is a system status. Only Atlas sets it, and no user can select it.
 4. While the merchant is Awaiting Results, the status list is disabled, and no user can change the status or turn off monitoring for this merchant in the current portfolio. If monitoring is off for this merchant in the current portfolio, the Turn On Monitoring link button is available.
-5. When the first Onboarding scan or Monitoring scan results arrive, the status changes to To Review, with or without a finding. If the scan fails or never returns, the merchant stays Awaiting Results until scan results arrive. A user then approves, rejects, or terminates the merchant. See 1.4 and 1.5.
+5. When the first Onboarding scan or Monitoring scan results arrive, the status changes to To Review, with or without a finding. For a Monitoring scan in a portfolio with internal analyst review, the results arrive when they are released to the client, not when the scan finishes. Onboarding scans do not go to internal analyst review. Until the release, the merchant stays Awaiting Results. While Atlas retries a failed scan, the merchant stays Awaiting Results. If the scan fails and Atlas will not retry it, the status changes to To Review. A user then approves, rejects, or terminates the merchant. See 1.4 and 1.5.
 6. A running scan does not change the status.
-7. When a merchant removed from the portfolio is added back, it is Awaiting Results there while a scan in that portfolio is still running. If a scan there completed, the merchant is To Review when that scan has a new risk finding. Otherwise its status stays as it was before the scan completed.
+7. When a merchant removed from the portfolio is added back, it is Awaiting Results there, as for a merchant new to the organization added with Monitoring. It stays Awaiting Results until its first Monitoring scan results there arrive, then To Review.
+8. While the merchant is Awaiting Results with Monitoring, the merchant page shows the date of the next scheduled scan. While that scan runs, the merchant page shows the label "Scan is running" until the results arrive. See the Manage a Merchant Across Portfolios mini PRD, 2.3.
 
 **1.2 Start the review**
 1. For a merchant with the Onboarding scan type in the current portfolio, the status list shows To Review, Under Review, Approved, and Rejected.
@@ -150,10 +151,11 @@ For a merchant with the Monitoring scan type in the current portfolio, Terminate
 
 **1.7 Status after a later scan**
 1. A scheduled or ad-hoc scan that finds a new risk finding sets the status to To Review in the portfolio where it ran, when the status there is Approved or Under Review.
-2. Atlas does not send a notification when a scan finds a new risk finding. The status change to To Review is the signal.
-3. A scheduled or ad-hoc scan with no new risk finding leaves the status as it is. This includes scans with no findings, scans with No Risk findings only, and scans whose findings all have the same finding ID as earlier findings.
-4. Each scan's findings list shows only the new risk findings of that scan. Findings from earlier scans do not show in it. The exception: when a Monitoring scan finds the same finding as an Onboarding scan, the finding shows in that Monitoring scan's findings list with the Onboarding decision, once the Monitoring scan completes.
-5. A scan that finishes after the merchant was Rejected or Terminated in a portfolio does not change its status there.
+2. Atlas sets To Review only when users in the portfolio can review the new risk finding. For a Monitoring scan in a portfolio with internal analyst review, that is when the scan's findings are released to the client, not when the scan finishes. Until the release, the status stays as it is.
+3. Atlas does not send a notification when a scan finds a new risk finding. The status change to To Review is the signal.
+4. A scheduled or ad-hoc scan with no new risk finding leaves the status as it is. This includes scans with no findings, scans with No Risk findings only, and scans whose findings all have the same finding ID as earlier findings.
+5. Each scan's findings list shows only the new risk findings of that scan. Findings from earlier scans do not show in it. The exception: when a Monitoring scan finds the same finding as an Onboarding scan, the finding shows in that Monitoring scan's findings list with the Onboarding decision, once the Monitoring scan completes.
+6. A scan that finishes after the merchant was Rejected or Terminated in a portfolio does not change its status there.
 
 **1.8 Merchant Activity Log**
 1. On the merchant page, select View Logs in the three-dot menu to open the Merchant Activity Log. The log shows the merchant's activity: status changes, monitoring changes, adds to a portfolio, removals from a portfolio, and scan requests. It does not record the change from Awaiting Results to To Review when the first scan results arrive.
@@ -180,7 +182,7 @@ Development of this feature will be done by December 4, 2026.
 2. Turning monitoring on or off for this merchant in the current portfolio never changes its status. A user's selection or a scan's results change it, as described in 1.2 to 1.7.
 
 **Status descriptions**
-- **Awaiting Results**: the merchant was added to the portfolio, with Onboarding or with Monitoring, and its first scan results there have not arrived. Only Atlas sets this status, and no user can change it.
+- **Awaiting Results**: the merchant was added to the portfolio, with Onboarding or with Monitoring, and its first scan results there have not arrived. For a Monitoring scan in a portfolio with internal analyst review, the results arrive when they are released to the client. Only Atlas sets this status, and no user can change it.
 - **To Review**: the Onboarding scan or Monitoring scan results arrived, or a later scan found a new risk finding. A user needs to decide on the merchant. Atlas sets this status when scan results arrive, and a user can also select it.
 - **Under Review**: a user is reviewing the merchant. Others in the portfolio see that a review is in progress. A user sets this status.
 - **Approved**: the portfolio works with the merchant. A user sets this status.
@@ -322,6 +324,34 @@ Entries cannot be edited or deleted.
 | Onboarding | the Onboarding scan has not finished |
 | Monitoring | portfolio A's next scan cycle has not run |
 
+**Scenario: Awaiting Results until internal analyst review releases the results**
+- Given a merchant added with Monitoring to portfolio A, which has internal analyst review
+- When its first Monitoring scan finishes and its results are not yet released to the client
+- Then its status in portfolio A is Awaiting Results, and the status list is disabled
+- And when the results are released to the client, its status in portfolio A is To Review, with or without a finding
+
+**Scenario: Add a removed merchant back**
+- Given a merchant removed from portfolio A, with an earlier scan there
+- When a user adds it back to portfolio A
+- Then its status in portfolio A is Awaiting Results, and the status list is disabled
+- And when its first Monitoring scan results there arrive, its status in portfolio A is To Review
+
+**Scenario: Next scheduled scan and Scan is running while Awaiting Results**
+- Given a merchant Awaiting Results with Monitoring in portfolio A
+- When a user opens the merchant page in portfolio A before the scan starts
+- Then the page shows the date of the next scheduled scan
+- And while the scan runs, the page shows the label "Scan is running" until the results arrive
+
+**Scenario Outline: First scan fails while Awaiting Results**
+- Given a merchant Awaiting Results in portfolio A
+- When its first scan fails and Atlas \<retry\>
+- Then its status in portfolio A is \<status\>
+
+| retry | status |
+| --- | --- |
+| retries the scan | Awaiting Results |
+| will not retry the scan | To Review |
+
 **Scenario: Awaiting Results cannot be selected**
 - Given a merchant that is To Review in portfolio A
 - When a user opens the status list
@@ -459,6 +489,12 @@ Entries cannot be edited or deleted.
 - Then the finding is not new, the earlier decision carries to the new scan, and the merchant stays Approved
 - And once the Monitoring scan completes, the finding shows in that Monitoring scan's findings list with the earlier decision
 
+**Scenario: New risk finding held for internal analyst review**
+- Given a merchant Approved in portfolio A, which has internal analyst review
+- When a scheduled scan finds a new risk finding and its findings are not yet released to the client
+- Then the merchant stays Approved in portfolio A
+- And when the findings are released to the client, its status in portfolio A is To Review
+
 **Rule: 1.8 Merchant Activity Log**
 
 **Scenario: Status change in the Merchant Activity Log**
@@ -573,8 +609,7 @@ Owner: @doron.muravnik@g2risksolutions.com
 
 ## Open Questions / Assumptions
 
-- What is a merchant's status when it is added back to a portfolio it was removed from? Step 1.1.7 says it keeps its earlier status unless a completed scan found a new risk finding. Step 1.1.1, and the scenario "Add a removed merchant back" in the Manage a Merchant Across Portfolios mini PRD, say it is Awaiting Results until its scan results arrive, then To Review. Owner: @adi.geva@g2risksolutions.com
-- If a merchant's first scan fails or never returns, the merchant stays in Awaiting Results and no user can change its status (step 1.1.5). What should happen then? Owner: @adi.geva@g2risksolutions.com
+- When does Atlas stop retrying a first scan that fails or never returns, so the merchant changes from Awaiting Results to To Review (step 1.1.5)? The retry rule is taken from Atlas today. Owner: @adi.geva@g2risksolutions.com
 - The definition of "new risk finding" and the scenario "Same finding after moving from Onboarding to Monitoring" depend on the open question on finding ID matching in the Ad-hoc Scans and Merchant Page Tabs mini PRD. Owner: dev team.
 - Confirm whether the first API consumers are Atlas clients, customer integrations, or both. Define how integration credentials map to portfolio permissions and to the actor in the history.
 - Does List merchants return one item for each portfolio a merchant is in today, and is `merchantId` the same across those portfolios? This part assumes yes to both. Owner: Core.

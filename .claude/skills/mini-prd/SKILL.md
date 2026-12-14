@@ -21,6 +21,22 @@ straight to a developer.
    `/prd`.
 3. `references/mini-prd-template.md`.
 
+## Map today's states (before drafting)
+When the feature changes merchant statuses, portfolios, or scans, the first
+step is the platform state model,
+`domains/atlas/second-brain/context/state-model.md`. Run
+`scripts/state-model-check.sh`; update only the rows whose source files
+changed, and fill only the gaps the feature touches, with `/reverse-engineer`.
+Never rebuild it. It lists every status and transition
+(including system-driven ones), every scan state per scan type and service
+(including internal analyst review and release, and WebID), every object attached to a merchant
+(decisions, ignores, snoozes, disputes, comments, WebID, owner) with whether
+it is per portfolio, and what happens to each today on add, move, remove, add
+back, and status change. Write no requirement before it exists. For each
+requirement, state what happens to every item in the inventory it touches, or
+list it in Open Questions. When dev raises a question the inventory missed,
+add that item to the state model.
+
 ## Write
 
 - Preserve the template's sections and order: TL;DR, Definitions, Problem and
@@ -153,8 +169,8 @@ straight to a developer.
 Required. Never skip it. If time runs out, stop and ask the PM first. About
 five minutes. Run each check only when it applies:
 
-1. **Status by event**, when the feature has statuses. In working notes, not
-   the PRD, list every status against every event: added new, added again or
+1. **Status by event**, when the feature has statuses. From the state
+   inventory, in working notes, not the PRD, list every status against every event: added new, added again or
    to another portfolio, uploaded again, scan arrives, scan fails or never
    returns, user changes status, monitoring on/off, API call. Every empty
    cell goes into the PRD or to the PM as a question.
