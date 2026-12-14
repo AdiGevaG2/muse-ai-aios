@@ -1,11 +1,12 @@
 # Full MCC Parity in Atlas
 
 Domain: atlas
-Stage: Mini PRD
-Status: Draft, pending PM review before Confluence republish
+Stage: Spec (draft)
+Status: Mini PRD draft, pending PM review before Confluence republish. Spec draft written 2026-12-10.
 
 ## Read First
 
+- [Spec](spec/full-mcc-parity-in-atlas-spec.md)
 - [Mini PRD](prd/full-mcc-parity-in-atlas-mini-prd.md)
 - [Discovery](discovery/full-mcc-parity-in-atlas-discovery.md)
 

@@ -100,7 +100,8 @@ Approved artifacts are controlled. Below the PRD: name the decision, state the
 evidence, change it, list and propagate to affected downstream artifacts,
 report it. Product-intent changes go through PRD Drift. A PM amendment is just
 an edit: no version bump, changelog, or propagation into README/knowledge
-unless asked or a doc now states the opposite.
+unless asked or a doc now states the opposite. The PRD is the source of truth
+for the spec: every PRD change updates the feature's spec in the same request.
 
 ## Context
 
