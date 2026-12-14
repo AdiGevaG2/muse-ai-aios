@@ -1,0 +1,1282 @@
+Payoneer + G2RS Quarterly Business Review Dec2026
+
+Hey, Carl, good morning.
+
+Carl Degroote  0:19
+Hello, everybody. Hey.
+
+Adi Geva  0:21
+Hey there.
+Hi.
+
+Juan Jose Jovel Ramos  0:23
+Morning, Tal.
+
+Carl Degroote  0:23
+How you doing? Oh, big group.
+
+Helen Rapaport  0:24
+Bye.
+
+Tal Koren  0:25
+Morning!
+
+Juan Jose Jovel Ramos  0:26
+Big group today.
+
+Tal Koren  0:28
+Play.
+
+Juan Jose Jovel Ramos  0:29
+We've got Helen. Morning, Helen.
+
+Helen Rapaport  0:30
+I, I, I want to find.
+Everyone.
+
+Sven Siorpaes  0:39
+Hi, good morning, everyone.
+
+Juan Jose Jovel Ramos  0:39
+Planning.
+Morning.
+We'll just give it another minute for a few more people to join in.
+Before we get started.
+
+Carl Degroote  1:01
+And we can also record who on the session, because Sven, for example, needs to leave early, and Richard cannot join the first part, so...
+
+Juan Jose Jovel Ramos  1:06
+Mhm.
+Okay, yeah, no worries. Yeah, I've got my AI agent recording as well.
+
+Carl Degroote  1:15
+Great.
+
+Juan Jose Jovel Ramos  1:16
+So I'll share the notes and the recording for you afterwards.
+
+Carl Degroote  1:20
+Yeah.
+
+Juan Jose Jovel Ramos  1:31
+Do you know if Khairul is able to join?
+
+Carl Degroote  1:35
+Probably, but yeah, we can start without him. He will join.
+
+Juan Jose Jovel Ramos  1:38
+Yeah, cool. There's just one other person from Payoneer side, Zachary. I think we're...
+
+Shirly Lustik  1:44
+Yeah, just emailed him.
+
+Juan Jose Jovel Ramos  1:52
+Just give him another minute.
+
+Adi Geva  1:56
+What?
+
+Juan Jose Jovel Ramos  1:59
+Let's go on.
+Hey, Guru, good afternoon.
+
+Khairul Harun  2:36
+Hey, well, good afternoon. Hi, everyone.
+
+Adi Geva  2:40
+Hi.
+
+Speaker 1  2:42
+Hello!
+
+Juan Jose Jovel Ramos  2:46
+All right. Shirly, what do you think? Should we start with some introductions and then when Zachary joins, you can jump in.
+
+Shirly Lustik  2:51
+Yeah.
+Yes, let's do it.
+
+Juan Jose Jovel Ramos  2:56
+Yeah, cool. Perfect. Yeah, so good morning, good afternoon, everyone. So for today's QBR, we've unfortunately had a, we've had to rejig the agenda. Unfortunately, Franz, who was going to give us the compliance update, is unable to join due to a bit of a conflict in his agenda. But then we'll organize a separate session.
+just for the compliance and the scheme updates. So basically, what we're going to focus on today is Atlas. I think we've all been anticipating the release of Atlas. So we've got part of our product team here to really demo Atlas to you and then give you an opportunity to ask questions.
+and also showcase to you some of the features that are rolling out in Atlas. But before we do that, maybe we can do a quick round of introductions just so we know everyone who's on the call today. So maybe we start from Payoneer side. Carl, did you want to kick us off?
+
+Carl Degroote  3:54
+Yeah, sure. Hi, I'm Carl. Nice to meet you. Heading up risk and compliance in Payoneer checkouts together with Richard. Richard hopefully will join a bit later in the session. He's based in Singapore. I'm based in Barcelona. I've been with Payoneer for about 8 years.
+Nice to meet you.
+
+Juan Jose Jovel Ramos  4:13
+Awesome, thanks Carl. Now I'm going to go to the right of my screen. Tal, do you want to the next?
+
+Tal Koren  4:18
+Yeah, of course. Of course. So, hi, my name is Tal. I answer to my Payoneerish name of Tal. I've been in Payoneer for many years now. I lead the portfolio risk management management for the compliance organization, so we oversee the entire risk.
+compliance fraud and AML for the Payoneer platform.
+
+Juan Jose Jovel Ramos  4:44
+Nice, thanks, sir. I'm gonna go to my right, Ciro.
+
+Khairul Harun  4:51
+Hi, hi everyone. So, I'm Khairul, based in Singapore. Been with Payoneer, I think about four years now, I think.
+
+Juan Jose Jovel Ramos  5:01
+Thanks, Khairul. Hello, over to you.
+
+Helen Rapaport  5:06
+Hi everyone, I'm Helen. I've been Payoneer for 5 1/2 years. So with checkouts, with the resisting respect very closely with Carl.
+
+Juan Jose Jovel Ramos  5:17
+So, thanks, Alla, and Sven.
+
+Sven Siorpaes  5:20
+Hi everyone, I'm Sven. I'm from the product team in Checkout, responsible for Onboarding and Merchant Risk related topics. And I'm based in Munich, Germany.
+
+Juan Jose Jovel Ramos  5:32
+Nice, nice to meet you, Smith. Cool. I'm going to jump over to the G2RS side, because I think that's everyone covered on the Payoneer side. Shirly, did you want to kick us off?
+
+Shirly Lustik  5:41
+Yes, hi, nice to meet you all. My name is Shirly Lustik. I'm working with, I mean, the G2 side, working with Tal, with Zachary, sorry, Tal. Israeli living in London. I've been here for a year, I think, in G2. Nice to meet you all.
+
+Juan Jose Jovel Ramos  6:01
+Awesome, thanks, Shirly. I'm gonna go to my right, Alla.
+
+Alla Avgustinov  6:05
+Hi everyone, my name is Alla. Nice to meet you, product manager with G2RS working on the new Atlas platform that we're going to demo today. Israeli living in Tel aviv.
+
+Juan Jose Jovel Ramos  6:18
+Thanks, Alla.
+Uh, Sasha or Oleksandr, as, as, as you prefer.
+
+Speaker 1  6:23
+Hi there, I'm Sasha. Yep, yep, it's all the same. It's Sasha or Oleksandr Bashtovyi. I am a risk operations analyst who is working on the manual review side for the manual checkout portfolios, like additional signals and all that, and looking for in-depth review for some configures. Yeah.
+
+Juan Jose Jovel Ramos  6:42
+Awesome. Thanks, Sasha. Jack.
+
+Speaker 1  6:43
+Nice to meet you.
+
+Jack Voice  6:46
+Yeah, hi, morning, afternoon, everybody. Jack Voice. I'm one of the enterprise account execs here at, well, G2RS and Everc supporting both one and Shirly on the account. Great to meet you all.
+
+Juan Jose Jovel Ramos  6:58
+Awesome, thanks, Jack, and Adi.
+
+Adi Geva  7:01
+Hi. So as Alla mentioned, we together lead the Atlas, the new platform for G2RS. Been here for the past seven months, based in Israel.
+Not in Tel aviv, but in Israel, in the suburbs.
+
+Juan Jose Jovel Ramos  7:23
+Awesome. Thanks, Adi. Cool. And I think I know most of you, but for Sven, I'm the senior customer success for Payoneer on the Everc side. I've been with the company now for two years, spent all my life in either banking or payments.
+Nice to meet you all. Nice, thanks. Before we get into the content, we thought we might just spend a couple of minutes really, you know, for us, it's important to hear from you, you know, what are your focuses for leading into 2027? What are the key, you know, priorities for you, the team?
+
+Sven Siorpaes  7:39
+Stupid view.
+
+Juan Jose Jovel Ramos  7:59
+And you know, what are you looking to work on or, you know, anything that's giving you kind of pain points. So really just wanted to hand it over to you, Carl and Tel, if you wanted to spend a few minutes before we get into the demo to share some insights.
+
+Carl Degroote  8:12
+Sure.
+Yeah, I can give a quick intro. So checkout has been through quite a lot of transformations over the last years. So we had a very successful 26. So some of you might know, so we transferred our whole portfolio to Stripe. So we've been running on Stripe now.
+And we're still having, we're seeing like a yearly year-on-year growth of about 25% of processing volume. We should end the year about $1.2 billion in processing volume.
+Again, very happy with Stripe as a provider. It allows us scalability, you know, to launch in new territories very fast. Of course, it comes also with challenges, of course. We were still learning their risk appetite, especially when it comes to lines of businesses where
+accounts might be stopped for specific reasons, and then we need to figure out why, etc. And they also work with a lot of alternative payment method providers. So these also have their own policies and their own appetite. So it's a very complex puzzle that we need to manage. And at the same time, manage the relationship with our merchants so that they can keep accepting payments, etc.
+But all in all, we're very happy with the partnership and we had a very successful year. Our core portfolio is still similar. So most of our merchants are still cross-border, tangible goods, e-commerce merchants, SMBs that do about $100,000 a month, based in Hong Kong,
+Singapore, US, and the UK, and soon we're going to launch Europe. We do have new LOBs, we call them, so new line of businesses that we are interested in, such as gaming, for example, and other digital merchants like streaming, etc.
+And that, of course, comes with its own challenges. So I think one of the main challenges we will have going forward is that the more of those applications we get, the more manual reviews we'll have to do. And therefore, we're looking internally, but also looking at providers that can help us with speeding up the assessment of these restricted LOBs.
+So what we have in mind is like either we build agents in-house or we rely on a provider to do this for us. But basically, we would have all our supportability criteria for LOB. The agent runs a quick assessment against our policies and does external validations, and then it makes a recommendation.
+to, in this case, Helen, who's on the call, who's our LOB expert, and then she signs off on the recommendation. So we really want to speed up in 27, this whole assessment decision-making process for restricted LOBs, because they're very time consuming, and we'll have more and more of those LOBs if we want to grow in those
+non-core e-commerce verticals. So that's a very big focus for us. Another one is automation in general. So we want to rely more and more on the provider to help us making the decisions to onboard the merchants or not. And one of the core elements that we're missing today is, for example, a very reliable merchant trust score, I call it. It's not a credit risk score, but it's a trust score. Like, can we really trust
+Can we do business with with this with this? Sorry, can we really do business and trust this business to accept payments for consumers? And again, we're building something in-house, but in an ideal scenario, also our provider can help us manage that trust score and have like models that get updated with our.
+with our data and trained, et cetera, et cetera. So that's a very big focus for us as well. And then a bit more niche, but also something that's quite challenging for us is getting financial information for merchants that are a bit bigger. To give you an example, in Vietnam, we have a very big opportunity in the furniture.
+LOB. But furniture has a very long delivery, so it can be up to 60, 90 days where they ship from Vietnam to the US, for example. And a lot of these LOBs are pre-orders and there we have very high financial exposures, up to half a million to a million. But it's very hard to get financial information from the merchants. And it's also
+hard to assess it in an automated way. So again, if we can find a provider who can help us closing that gap on getting financial information and also analyzing the statements automatically, that's also something that we will look at in. So I think to summarize,
+We had a very successful year. We're growing. We're looking into new LOBs that will be challenging for us, where we need a provider that can help us speed up the assessment very quickly with quality information and recommendations. And yes, in general, we are looking at a lot of automation, shortening decision times,
+having a scalable platform that can push out decisions quickly at scale.
+I hope that makes sense. Happy to take any question.
+
+Adi Geva  13:39
+Yeah, it makes it makes a lot of sense, and and thank you for that.
+
+Carl Degroote  13:43
+Okay.
+
+Adi Geva  13:44
+I have a few questions. I will start with one. Can you take me through your process, like Payoneer? Oh, you went?
+
+Carl Degroote  13:46
+Yeah, yeah.
+Yeah, go ahead. Sorry.
+
+Adi Geva  14:00
+Okay, no worries. Can you designate through Payoneer process of assessing the merchant? So is it in the onboarding phase? Is it after the merchant is already onboarded and using the platform? Where exactly are you trying to get?
+the results on.
+
+Carl Degroote  14:22
+Claire.
+
+Adi Geva  14:22
+In which space of the life cycle of the Merchant?
+
+Carl Degroote  14:25
+Yeah, I will talk for my like product line and then Talko will talk about her product line because we're like, we're like in different universes even though we're both Payoneer. But so for checkout, it's very straightforward. So there's a KYC part where we're not involved. So the KYC, so to be able to use checkout, you need to have a Payoneer accounts and the Payoneer accounts, KYC,
+
+Adi Geva  14:36
+Yes.
+
+Carl Degroote  14:49
+due diligence, sanction screening and all that stuff is done on the Payoneer Central side, which is more Douglas area. And so we are responsible for taking the typical credit risk, fraud risk, reputational illegal transaction risk of a merchant. And what we do is
+
+Adi Geva  14:56
+Mhm.
+
+Carl Degroote  15:08
+So when the KYC is done or is validated, we obviously scan the website with a provider like yours. So we want to make sure that the website is not selling anything that's not compliant with our policies, that they're not doing anything illegal, that their reputation is okay, that you won't have any expected surprises, that they're connected to another ecosystem, et cetera. So that's all the, I call it intelligence.
+that we're relying on you guys to provide us if we can trust this business, basically. That's what I was talking before about trust score. We're trying to develop something in-house also because we have a lot of good signals. But if a provider is doing a better job, obviously we would love to work with a provider because I think it's always better because then you need to maintain the model and it also takes a lot of resources.
+
+Adi Geva  15:52
+Mhm.
+
+Carl Degroote  15:52
+So once we know that, okay, the website looks fine, like what they sell looks fine, then for now we ask processing history from every merchant, which is a very high friction process. So we want to know what is your chargeback rate, fraud rates, et cetera, with your current payment provider.
+So basically, how good is your business performing with the other payment provider? Again, that's very high friction, etc. That's something we want to change going forward. So Richard, who's not on the call, developed a new model that will assign a collateral to each merchant. So today we ask for processing history and then based on the business model of the merchant, whether they are a drop shipper or a not drop shipper model or a digital merchant,
+We have standard packages of collateral where we will keep a certain percentage of your money for a specific time frame until we are comfortable with you and then we can lower the collateral. But at first we keep that to protect ourselves against financial risk or credit risk and negative balances of these merchants.
+
+Adi Geva  16:44
+Mhm.
+Hmm.
+Make some.
+
+Carl Degroote  16:58
+Yeah, basically, so if you provide the processing history, everything looks fine. We go through the scanning of your website, everything looks fine. Nothing came up in the KYC. You get onboarded to checkout, you start processing with us, and then the monitoring starts, which is a whole different area with a lot of daily monitoring going on.
+to see any outliers and address those. These people are not on the call today, but we have two people that are focused on monitoring. And that's also done in Payoneer. We're not using a vendor today. We are doing it ourselves, but we're also looking at vendors to help us with that.
+
+Adi Geva  17:27
+Mhm.
+
+Carl Degroote  17:38
+I hope that makes sense.
+
+Adi Geva  17:38
+So that was, yeah, thank you so much. That was my second question around monitoring. So this covers the onboarding and of course in Atlas we have both, we have onboarding and we have monitoring products. So
+
+Carl Degroote  17:45
+Yeah, yeah.
+Yeah.
+
+Adi Geva  17:56
+We can provide.
+
+Carl Degroote  17:56
+Yeah, the website monitoring itself, we do it already every month, right, with you guys. So that's just to make sure nothing substantial has changed on the website. But I'm talking about like, I don't know, a merchant has increase in chargebacks or a merchant has their ticket size starts to change. This type of monitoring, we do it.
+currently in-house with RBI tools. But again, we were also looking at vendors who can help us with that.
+
+Adi Geva  18:16
+Thank you.
+
+Carl Degroote  18:23
+And the fraud prevention, sorry, to close off and then I'll hand over to Topo. So the fraud prevention, meaning like our stolen cards being used with a merchant, et cetera, that's we use Radar, which is the Stripe system to, so they are our vendor basically to prevent consumer fraud.
+And actually, they're doing an amazing job. So our fraud rates are extremely low and we almost have no rules. It's all machine learning and score based. So it's very easy to maintain and the performance is very good. So we're not going to, we're not looking at vendors in that space at the moment.
+
+Juan Jose Jovel Ramos  19:03
+Awesome. Thank you, Paul. Appreciate that.
+
+Adi Geva  19:03
+Sounds good.
+
+Carl Degroote  19:04
+All right.
+
+Adi Geva  19:05
+Thank you so much.
+
+Juan Jose Jovel Ramos  19:07
+Tal.
+
+Tal Koren  19:08
+Yeah, okay. Okay. I hope this won't be too confusing, right? Because there are different product line product lines within within Payoneer. So Carl talked about checkout. I'm going to talk about two. I'm going to talk about the main platform and I'm going to talk about.
+our B2B invoicing platform. So if something doesn't make sense, please let me know because I think it's important. So when we talk about the Payoneer platform, we're talking about Onboarding to the Payoneer platform as an account holder. This is where we do our main KYC in line of business risk assessment.
+our regulatory requirements, periodic reviews and all of that. So this is our main platform. It went through a tremendous, tremendous.
+update and renovation. And so we moved from a legacy onboarding process to a modernized CLM, customer lifecycle management, railways, which is much more updated, much more AI techie in that sense. So we went through.
+pretty complicated two years of rollout into our new CLM railways. And that has been a successful launch. And we are, I think, over the rollout and we are in full, I would say, usage and migration of the new platform.
+Another product that we, and this is where it starts to get a bit more interesting, another product that we tried and are still a bit struggling with is moving from in-house rule-based platform into a new rule system, rules and model system.
+So we have a very legacy, it's even older than me here in Payoneer and I'm celebrating my 18th year here. So we have a very legacy outdated in-rule system. It's an in-house built rule engine. We build our own rules, we monitor them, we deploy them, we delete them, we remove them.
+So this is a very in-house system. We worked with a vendor to modernize the platform, to build us a platform that supports models and rules. Now, moving a rule legacy, a rule that has been active for 15 years into a new system.
+It's hard. Migrating 700 rules from different systems into one centralized system is even worse. And a product that was designed to be fully launched in 2026 has now been moved towards like 2027.
+we're still going to go ahead with it. But we kind of shift our strategy where we decided that we're building models in-house and using the vendor for rules and using and obtaining that model score into a centralized system. So we kind of pivoted where we were in 2026 towards where we will be in 2027.
+It's extremely relevant for compliance because this is where our fraud and AML models are going to exist. So we're still in that process. And I think when you asked about priorities, definitely Q1, Q2, let's say.
+half of 2027. Our priority is definitely on rolling out that new system. So we're focused on those fraud prevention models, data enrichment vendors that could assist us with performance of the model. And sorry, retiring.
+those legacy rules within our system and focus on coverage and performance. So this is where our priorities lay. When it comes to you guys.
+You are helping us with Onboarding and line of business URL monitoring for a specific product. It's called B2B Invoicing Platform. It's a separate product, so customers, they don't register directly to that product, sorry, they register to.
+obtain A Payoneer account. And one of the additional services that a customer might be interested in is that invoicing platform. This is where the integration with you guys kicks in. The customer provides additional information. Some of these informations are collected at the Onboarding stage. Some of the additional requirements
+would be fulfilled later on. That information is sent to you guys and you're monitoring that. I believe this is like the Merchant View product that we have.
+And we have the additional services, the human service, an extremely important service for us. We've been hit hard in 2026 with our card scheme violations. Unfortunately, the same trend that we've seen before, where pharmaceutical sellers are abusing
+our B2B invoicing platform. So they, to us, stay on board as like a freelancer customer, a B2B seller. However, behind the scenes, that customer is actually doing illegal processing from pharmaceutical sellers and when Website, sorry. So we perfected and focused our contract with you guys.
+so that you are focusing on the specific vertical, because unfortunately, this is where we're being abused and this is a priority for us. And that will continue to be a priority for us as long as, you know, we keep getting those fines, we keep getting, you know, abused there. So we will continue.
+continue to focus on fighting those customers, locating them. Obviously, we're trying to move towards like a 0 tolerance type of risk assessment where we will not support these customers. However, the identification is extremely, extremely hard, right? There is not a lot of signals, right?
+Carl mentioned also, we have large signal set and feature set. Unfortunately, it's just not enough to try and catch those customers when they register, right? So we have a lot of efforts and a lot of resources into that domain. Maybe 2 last things that are within our priority, our work with our GO to marketing.
+I think the theme that I've been hearing this year is growing upmarket. So this is moving from logtail customers into larger or mid-sized customers. So what we call tri-CPs or VIP or managed customers. This is where our go-to-market teams will focus on.
+So larger customers, Chinese sellers would continue to be within that priority, and it could go and be expanded to that vertical as well. Lines of businesses, I have to say nothing, nothing, you know,
+Nothing that we haven't seen before. Yes, we're being asked to support additional lines of businesses. Travel, once again, hits the, is being prioritized by go to marketing, but we've been in those situations years ago, so I'm not that surprised. And AI, so obviously being an AI native company,
+trying to run as many models and as many agents as we can. I think we are a bit, so it's a priority, but we are a bit behind. And when I'm saying we in risk and compliance, it's harder, right? It's harder to build agents. It's harder to build an agent that assess our.
+very specific risks that we that we have. We built in-house a new case management system and we utilized those agents and it's a it's still in rollout. It's a bit of a new product line that we that we launched. So that's also something that we're focusing a lot in 2027.
+
+Adi Geva  27:35
+Thank you, Tal.
+
+Juan Jose Jovel Ramos  27:37
+Thanks, Tal. Appreciate that. Any questions from the team?
+
+Adi Geva  27:41
+Yeah, I have a question. It was specifically on the first point that you mentioned, the usage of the B2B invoice platform, right? So you're basically saying that it's not during the onboarding, it can be during the onboarding of a merchant, but...
+But A merchant is creating a Payoneer account, and then they are requesting to opt in into the B2B invoice, right? So it can be in the merchant life cycle, it can be the beginning, it can be wherever.
+
+Tal Koren  28:14
+Right, right, right, because the use case that Payoneer serves is not just like merchants. We serve account holders and that could be an account holder that only comes to Payoneer to get, you know, funds from Amazon, funds from Airbnb. They don't need a B2B invoicing product.
+
+Adi Geva  28:24
+Yeah.
+
+Tal Koren  28:33
+They don't need merchant services, right? So the use case that they're coming into the Payoneer platform doesn't necessarily correlate with one product here or one product there. So they onboard to Payoneer. This is, again, the standard KYC onboarding. And then as the customer kind of grows and we understand their needs, then we know.
+to fit the right product into the use case of that customer. But we don't ask for everything up front. Yes, in the new CLM railways, we do have much stricter onboarding and we collect a lot of information up front, right? So this.
+is what we're trying to do, collect as much as we can. Obviously, we're trying to reduce that friction, but if we need additional documents, right, so as the use case that Carl said, for example, right, for checkout, there's additional steps to be onboarded as a merchant besides the standard KYC check that the platform is doing.
+
+Adi Geva  29:36
+Thank you.
+
+Alla Avgustinov  29:38
+I would like to ask another question on the assessments that you were referring to. Sorry, on the assessments that you were referring to earlier. So you mentioned Pharma.
+I was curious if there are any other prominent usual suspects that you have gotten assessments on.
+
+Tal Koren  30:00
+No, if we're talking about the card scheme specifically, Pharma, illegal Pharma has been the number one in this year. It was 100%. In previous years, I've seen maybe one or two like IP infringements and one tobacco, but you know, it's like 90.
+95% Pharma.
+
+Alla Avgustinov  30:23
+And when you decide to clear those merchants, so we have the card brand requirements for each such, say, high risk category, right? There's Pharma, tobacco, as you mentioned, et cetera. Does Payoneer have their own strict policy requirements that a merchant would need to pass in order to be
+Like, cleared.
+
+Tal Koren  30:47
+Okay, so first things first, we do not support these verticals point. We do not support Pharma sellers. We do not support tobacco sellers. This is prohibited line of business point. So we don't, we don't have a policy because we don't support.
+supported. These customers are coming in the front gate and saying that they're doing businesses that we do support. So freelancing work, B2B goods, sellers, they do not tell us upfront because we will immediately block them from our platform because it's not supported.
+
+Alla Avgustinov  31:25
+They hide behind the so-called legitimately looking businesses. Gotcha. Thank you.
+
+Tal Koren  31:27
+Correct.
+Correct, correct, correct.
+
+Alla Avgustinov  31:34
+Thanks.
+
+Juan Jose Jovel Ramos  31:36
+Nice.
+Okay.
+Thanks, Tal. Appreciate that.
+Um, Adi Alla, are we good to um jumping into Atlas?
+Yeah.
+
+Adi Geva  31:49
+Yeah.
+
+Juan Jose Jovel Ramos  31:51
+Perfect. If you want to drive or would you like me to drive?
+
+Adi Geva  31:56
+Um, I can present one sec.
+
+Juan Jose Jovel Ramos  31:58
+Right.
+
+Adi Geva  32:15
+Let me know when you can see my screen.
+
+Juan Jose Jovel Ramos  32:18
+Yep, we can see that. I'm not sure if you want to put it into presenter mode, so it's...
+Excellent.
+
+Adi Geva  32:35
+Okta.
+Eod.
+Um, okay, so, so let's uh, let's jump in, um.
+So, we have basically, we went through the data of Payoneer and the usage of the Everc platform.
+And basically we have information on two different type of users, right? We have the Payoneer users and we have the G2RS analyst team. We mapped all the features that is currently used. And I want to go over.
+what you are using currently, what is already in Atlas, and what is planned up next.
+Okay, so from, if we will summarize them, you're using today 13 features and we have in Atlas 19 and I will go over each one of them. By the end of the year, we will add 13 more capabilities and by the end of February, 8 more capabilities.
+So, let's jump into the to the capabilities themselves. So, we have the finding handling, which in checkout is used more than in core, and finding investigation, Merchant status, the option to snooze, which is...
+almost never used. These data is for the past 90 days. Okay, so, oh, sorry, for the six months. Six months, 90 days.
+Why did I pull? I think it was 90 days.
+The snooze is almost never used, but we do have it in Atlas. It's a very good feature. We have the comments on a finding. We have disputes. And risk appetite is around all the risk metrics, configurations, the rules that
+Payoneer is setting for themselves when they are scanning merchants. And I will go into that in depth in a few slides.
+Also live in Atlas, so we have the G2RS review, of course, it's also available. Monitoring, monitoring controls, pausing monitoring, resuming monitoring, also available. The URL level report, that's the most used report by Payoneer.
+Portfolio hierarchy, that's basically what you have today with the accounts, right? Do you have different accounts for checkout and for core? So in Atlas, it is called portfolios, and each portfolio will have their own different configuration, different risk appetite. We can define also different.
+Users for that.
+as I said, user management. And also we have in Atlas Graph, which will provide the option for Payoneer to see if there are any connected sites to the site that was reported. So we're uploading a Merchant or a Payoneer client.
+And you're providing a specific URL, and we can tell you how we found connections to different URL across the web, by e-mail, by phone number, by any other details that we can collect on the URL that was reported.
+Ready by the end of this year, meaning in the next month. We will have a new wizard for adding a new merchant. Of course, we also provide the option to bulk upload merchants if needed. And we support APIs as well. So if you want to use an API and not directly the UI, it's also available.
+available for you. Existing Merchant Management, meaning if we want to change the status of the merchant, if we want to reject them, if we want to approve them, we will be able to do it in Atlas. Analyst assignment.
+We will provide the option to assign a specific Merchant or a specific scan that we that we just came in with to a specific analyst in order for them to take take the review forward.
+And also we will add to the connected side, the graph, what I mentioned before, not just the connection that we found, also an evidence of screenshots. So we will show you how we found this connection between the URL. And of course, client migration is also on our Roadmap.
+migrating form Merchant view into Atlas.
+By the end of February, we will also introduce a report center, meaning you will be able to view all the reports in one location, generate reports, download reports from a different, like a specific model. The finding summary report will also be live. Agentic Underwriting, that's a new service.
+that we will also introduce by the end of February. This will allow, Alla can explain more after I will finish this slide on the agenda and the writing. Web traffic today is done by hand in G2RS staff and that answers Carl's pain point when he said it takes
+too long to assess a Merchant, because we have some features that we're doing by hand today. And in Atlas, we plan to do it automatically. So we will introduce the web traffic feature and watch lists and adverse media also will be done in Atlas automatically.
+Planned next is the merchant history. We will show all the scans that were done for this merchant previously to the scan that we are presenting.
+So basically from all the features that Payoneer is using, we have one feature that is planned next, but all the rest of the feature already exist in Atlas.
+Okay, any questions before I'm jumping? I want Alla to also introduce the agenda Underwriting, but any questions before we jump into that?
+
+Tal Koren  39:45
+I do maybe maybe like a tech a technical understanding or or maybe context. So you are migrating Merchant View into into Atlas. What does it mean for us technically?
+
+Adi Geva  39:47
+Yeah.
+So.
+First, it's at will. You don't have to migrate into Atlas. You can choose to migrate into Atlas. We will continue to support Merchant View and everything that you have today. But in Atlas, we have, of course, the new capabilities that will allow a new pain points.
+
+Tal Koren  40:04
+Okta.
+Okay.
+Okay.
+
+Adi Geva  40:20
+So, but Merchant View will for sure be supported.
+
+Tal Koren  40:25
+Thanks. Okay, good.
+
+Juan Jose Jovel Ramos  40:26
+Because, Tal, if I'm not mistaken, I think there is an API integration between Merchant View and Payoneer, and we will also continue to offer that API integration into Atlas.
+
+Tal Koren  40:34
+Yes.
+Yes.
+Yeah, yeah, just because we didn't like plan any integration efforts here. So I was concerned, you know, for two minutes that this is something that is expected. No, but I get it. Thanks.
+
+Adi Geva  40:47
+Cortana.
+
+Juan Jose Jovel Ramos  40:48
+Gotcha.
+Yeah, yeah. But we can share, I can share with you as well the API specs, if you also want to circulate that internally with your teams and, you know, we can start thinking about, you know, scoping them out, what level of support do you need to potentially think about a migration at some staging.
+
+Adi Geva  40:52
+Don't be don't be concerned.
+
+Juan Jose Jovel Ramos  41:11
+2027 or beyond.
+
+Tal Koren  41:13
+Are there any plans to sunset Merchant View in the near-ish corporate future?
+
+Adi Geva  41:21
+No.
+
+Alla Avgustinov  41:21
+No.
+
+Tal Koren  41:22
+Okay, thanks.
+
+Adi Geva  41:25
+Thank you. Thank you, though, for raising that. I see it's important.
+
+Juan Jose Jovel Ramos  41:30
+Maybe just a question from me: are the Merchant history when is it says plan next? Is that like a general?
+
+Adi Geva  41:38
+Yeah, it's the Nexi view.
+
+Juan Jose Jovel Ramos  41:41
+And next Q, OK.
+Cookly.
+Helen, any questions from your side on the Payoneer checkout side?
+
+Helen Rapaport  41:50
+Not from my end at the moment. Maybe Carl, do you have any questions on this?
+
+Juan Jose Jovel Ramos  41:52
+Yep.
+
+Carl Degroote  41:57
+I'm still puzzled what it means, actually. So 7 of your 8 most used features work in Atlas.
+
+Adi Geva  42:05
+Mhm.
+
+Carl Degroote  42:07
+But that's good, but...
+That's, I mean, I don't, so what's the added value of Atlas? Because if seven out of eight already work, so that means we already have them and they already work.
+
+Adi Geva  42:20
+That you have yet what you're using, but we do have you.
+
+Carl Degroote  42:23
+Yeah, so I don't understand what the what the added value of Atlas is then, if if...
+All of it already, we already have it, no?
+
+Adi Geva  42:33
+No, it's the what I'm presenting here is what you do today and what we support in Atlas. In Atlas, we have plenty more capabilities that are not used today by Banner because it's not in Merchant View.
+For example, if I will go back...
+We have web traffic in Atlas. We have watch list and adverse media in Atlas. Also, we have the graph and Merchant map in Atlas, which is not in the in Merchant view.
+But this slide is basically summarizing what you're using today versus what.
+what you will need in Atlas and of course you can use more features that we are introducing.
+
+Juan Jose Jovel Ramos  43:19
+I think, Carl, if I can mention anything, it's like what we've done is mapped what your current functionality and how it, if you were to migrate tomorrow into Atlas, not that Atlas is available tomorrow, but I'm saying if you migrate to Atlas, what you currently use will be there day one.
+
+Adi Geva  43:24
+Yeah.
+
+Juan Jose Jovel Ramos  43:36
+Yeah, just as a core functionality of Atlas. Now, we will get to it, but there are additional products, there are additional features that are rolling out with Atlas that you don't have access to right now in Merchant View. And that, we'll get to that in the next couple of slides.
+
+Adi Geva  43:52
+Yeah.
+
+Juan Jose Jovel Ramos  43:53
+Is that clear?
+Sort of.
+
+Carl Degroote  43:58
+Not really, but...
+
+Speaker 1  44:00
+I would like to just to add one point, Carl. Remember, we have discussed on the previous QBR the additional points that we have rolled down. Like, you remember, we had more signals. So basically, as I understand it, Atlas is the platform that is working on integrating those signals and adding more. So
+Like, remember there was some points that could be possibly added this year. So all those points that were discussed previously, they are like rolling out into the Atlas, like additional features that we have discussed previously. Remember on the previous QBR, like the points and additional signals. So yeah, so something like that.
+
+Juan Jose Jovel Ramos  44:35
+Yep, yep.
+
+Carl Degroote  44:41
+Yeah, yeah, I mean, I, again, maybe it will come in the next slide. I was expecting to see more innovation, more intelligence. Yeah, okay, okay, okay, cool. Because this is a bit like, I don't know, I don't even know what it means. Like, okay, add a merchant, add a merchant.
+
+Adi Geva  44:49
+Yeah, we have.
+Yeah.
+
+Carl Degroote  44:59
+Like you say, probably we can already do that, I think, and I'm not sure how important it is for us. I don't even know.
+Like, okay, 796 uploads. You know, like, I really don't know what this means for us, to be honest. But yeah, I think the story hopefully will become clear a bit later on.
+
+Adi Geva  45:21
+Yeah.
+So as Juan said, this was meant for you to see if you want to move to Atlas. Tomorrow, you will be able to, because you will have everything that you have today.
+But in the next slides, we will introduce the new features. Not all of the features, because we have plenty, but we did the ones that are that can be interesting to you specifically.
+
+Carl Degroote  45:52
+Okay, yeah, I guess I took it as a given that we will at minimum be able to do and that does what we do today. You know what I mean? That's why I was a bit confused.
+
+Adi Geva  45:59
+Yes, but it depends on the, like, on the development of the platform, right? Because we're developing it, so I'm presenting to you which we already developed. So this is this is the stage of Atlas today.
+
+Carl Degroote  46:13
+Okay.
+
+Adi Geva  46:16
+Okay.
+So I want to mix it up a bit. So the identic Underwriting, I will.
+
+Tal Koren  46:29
+But, but, but you you skip you skip the slide that that spiked my in that spiked my interest.
+
+Adi Geva  46:29
+I will give Alla.
+No, I will go back. I will go back.
+
+Alla Avgustinov  46:37
+Based on what Tel answered to me before, I think the previous slide is actually of more interest than this one, but I'm happy to lead on with the agentic Underwriting. This is, that's why I was actually asking the question about Pharma and all the high-risk categories. This is our solution for acquirers or PSPs that actually support high-risk categories.
+
+Juan Jose Jovel Ramos  46:37
+Yeah.
+
+Adi Geva  46:44
+Yeah?
+You.
+
+Alla Avgustinov  47:01
+categories where there are certain card scheme, card brand requirements in order to clear the merchant where you have to perform an insane amount of checks sometimes. And this is highly manual and highly time consuming. So the agentic solution that we're working on is essentially performing those on your behalf.
+If you would like to start support, I'm not saying that it's a priority for you, but we have other partners and clients that we've been speaking with that they would like to enter into some high-risk categories that they just can't support because they have to manually clear them. The agentic Underwriting solution does exactly that. So if we're going to for tobacco, it will go into the merchant's website and...
+understand if the relevant age gates are in place and whether the relevant shipping restrictions are in place, because there are some places in the world where you can't, under no circumstance, send tobacco products like Arizona in the States, for example. And so they will just go one by one based on the requirement of each category and clear those or not clear those, but then it will hand you the evidence
+So you can make an informed decision or a verdict on whether you would like to proceed with that. Like I said, this is supporting this is supporting lines of business where you actually you actually do clear high risk categories. The categories that we're focusing on is adults, tobacco, gambling, Pharma, and crypto businesses.
+I think that sums it up pretty much.
+
+Juan Jose Jovel Ramos  48:36
+So this is, Carl, this is a functionality that you currently don't have access to in Merchant View, that within Atlas, this is just an added product, an added feature that we enable, and then you will have the findings accessible to you through Atlas.
+
+Tal Koren  48:54
+I think to me that sounds like a merchant, like a checkout merchant services type of product, but the slide before that was interesting to me.
+
+Carl Degroote  49:05
+Yeah, we don't have gambling on adults, so...
+I understand the value of the product if you have such portfolios, but we don't, we don't have it, so...
+
+Adi Geva  49:15
+But you did say that it's a new line of business that you're considering, right?
+
+Carl Degroote  49:22
+No, no, no, gaming, gaming.
+
+Adi Geva  49:23
+Gaming, oh, okay.
+
+Juan Jose Jovel Ramos  49:24
+People.
+
+Carl Degroote  49:25
+Yeah, yeah. So we don't support gambling or adults. We do. Actually, gaming is also an interesting one. So we do have a validation list. We run manually. Helen, who's on the call, runs this manually. Of course, we have AI tools internally. But you know, we have like clear validations, what's gaming, what's gambling. So that in itself is already an assessment just to make sure it's not gambling and it's gaming.
+
+Adi Geva  49:49
+Yeah.
+
+Carl Degroote  49:49
+And then within gaming, we have certain things we need to check, like a bullet list of, let's say, 10 validations we do. So in my mind, the ideal provider is like, you have two ways of doing it. Either we upload our, what we call onboarding framework to you, to your system, and you check every URL against our policies, basically.
+automatically. And if there's no policy or if there's a specific scheme regulations that not in the policy, you kind of enrich it with that decision. But that's like a technical discussion. But yeah, so.
+
+Adi Geva  50:11
+It.
+
+Alla Avgustinov  50:24
+That's more or less what we were going for. That's why I asked Carl before, when I was under the impression that you actually do work with Pharma, I was asking whether there are specific policies, but this is relevant for gaming as well, whether there are specific policies on top of the card brand requirements that you would like to clear.
+
+Carl Degroote  50:42
+Yeah, of course. Yeah. We have about 30 restricted LOBs. So we have 30 different, so supplements is medical devices, supplements, drones. We need to make sure they don't not use for military purposes. You know, like we have like 29 or 30 LOBs that
+
+Alla Avgustinov  50:43
+Right, so...
+
+Carl Degroote  51:00
+We check manually. And in my ideal world, we upload our validations to you in according to our risk appetite and the validations, and your system automatically checks our policy against the website. That's in my mind how it should work. And then of course, you will have gaps, right? So you'll probably say,
+
+Alla Avgustinov  51:02
+Mhm.
+Yeah.
+
+Carl Degroote  51:19
+hey, this is not in your policy. We recommend that you do this or we did this check for you. Because anyway, it's a product solutioning discussion. But yeah, but I understand where this comes from. This is the base because this is what the card schemes are focused on. If you have a portfolio like that, obviously there's all these checks you need to do.
+
+Alla Avgustinov  51:32
+And that's.
+Exactly.
+
+Carl Degroote  51:42
+So, I understand that.
+
+Alla Avgustinov  51:44
+Yeah, and it's a valid discussion to have because we are moving into that direction. We're just focusing initially on the categories that have generated the most quote un quote buzz in terms of assessments. You know how card schemes obsess over something and then they move on to something else.
+
+Carl Degroote  51:58
+Yeah, of course.
+
+Alla Avgustinov  52:03
+So this is the solution that we're trying to provide. So it might not be immediately relevant to you based on the list of priorities that we currently have for the upcoming quarter, or rather this quarter, but as we expand the solution into more categories where we can enrich it with the policies that you were talking about, Carl.
+
+Carl Degroote  52:03
+Yeah, yeah.
+
+Alla Avgustinov  52:23
+This might become a lot more relevant for the line of businesses that you are interested in.
+
+Carl Degroote  52:32
+Khoo.
+Yeah, sounds good.
+
+Adi Geva  52:37
+Good. So let's go back.
+We will start from the beginning, so we have.
+We have this feature of front side detection. Basically, we will automatically, we can automatically go over a merchant website, the URL that was reported, and to say if it looks like a front site for a different business.
+Basically, they're not what they said they are. And that's exactly to the pain point Tal presented on pharmaceuticals that are presenting themselves as something else. So we have this feature and it will be available in live in Atlas in this quarter.
+And.
+Any questions around that?
+
+Tal Koren  53:30
+I probably do and I don't want to steal the thunder a lot from the conversation. I have two questions or maybe 2 use cases just to tell me like if this works or not or if this is like a product fit or not.
+We have two use cases. One, a customer that provides a website that looks like a templated website. And again, my use case is different from Carl's use case, right? So I have the B2B invoicing platform. This is where a customer comes in and wants to get paid.
+through our invoicing platform, and we ask them to provide online presence. And they provide us with their online presence, and it could be a templated website, it could be a valid website, it could be a social profile, a social profile like, you know, Linkedin profile, but putting those aside, so a customer that provides.
+a generic website. Again, it's not a website that has checkout necessarily, right? So they come to us for those invoicing services. Do you think that this type of check would also work on non-checkout, non-consumer-based?
+offline businesses, offline B2B services, and use cases like that.
+
+Adi Geva  54:53
+When you say offline, you just mean like offline payment wise, right? They're not receiving or...
+
+Tal Koren  55:00
+Well, thank you for correcting me. Like when we say offline, this is usually either a website that doesn't work or a website that looks like a templated website.
+Right, so it's not necessarily the website that generates volume through Payoneer. It's a website where they declare that this is what they're doing. They might have catalogs of items, specifically for the B2B offline goods services.
+However, they don't have an active checkout there. So that's the use cases that I'm interested to see if this works.
+
+Adi Geva  55:34
+Mhm.
+So, Fsd will definitely cover that, the template, um, and...
+
+Alla Avgustinov  55:43
+Outside detection.
+Front side detection.
+
+Adi Geva  55:46
+Yeah, sorry. I said FSD, sorry. Front side detection. So front side detection will definitely cover that. We also have a new feature, which I mentioned before, is the web traffic. And web traffic, we are assessing the traffic inside the website.
+
+Alla Avgustinov  55:49
+Yes.
+
+Tal Koren  55:50
+Okay.
+
+Adi Geva  56:08
+And we're not just looking at the users that are going through this website. We are evaluating their usage, the location. Like if we have a million entries to the website, but all comes from a specific IP, then we know we know it's probably a violation there.
+And it's probably, it's not really traffic that we can rely on. So it will, you will need to use two features in order to know that. So it's the website traffic and the front side detection.
+
+Carl Degroote  56:46
+Yeah, Tal, by the way, we also have this use case in Checkout. We do fish out on the regular basis front sides.
+
+Tal Koren  56:52
+No, I know, I know, go to market are fighting over the same customers, I know.
+
+Carl Degroote  57:00
+No, that's why we are working on a trust score. So this is not a score, right? This is not a probability. It's like...
+You're just saying we think it is, but you don't. Do you also disclose what led you to make that recommendation? Okay.
+
+Adi Geva  57:13
+Yes. Yes, we are explaining exactly why we think it's a front site and also adding evidence in screenshots or other evidence that we're finding.
+So we're explaining why it is a front side, and we will of course give it the risk level that you will configure in the portfolio, specifically for the front side.
+
+Carl Degroote  57:28
+Okay.
+
+Tal Koren  57:40
+Does it mean that the users have to log into Atlas to review the answers?
+
+Adi Geva  57:49
+You can log into Atlas, but you can also send via API just a get request to receive the findings and the risk levels, and with the evidence and the and the and the images and everything will come back in the sorry in the response.
+
+Tal Koren  58:01
+Mhm.
+
+Adi Geva  58:15
+Does that make sense?
+
+Carl Degroote  58:17
+Yeah, great. So this will be available this quarter.
+
+Tal Koren  58:18
+Mhm.
+
+Adi Geva  58:20
+Yes.
+
+Carl Degroote  58:21
+which is the end of the year.
+
+Adi Geva  58:24
+Yes.
+
+Carl Degroote  58:26
+And it's just part if we use Merchant View and we don't switch, will it all, or we need to switch to Atlas, I guess, to get it.
+
+Adi Geva  58:34
+It's in, it's in the new platform.
+
+Carl Degroote  58:36
+Yeah, yeah, okay. No, this is certainly something we want. I mean, depending if it's included in the price or not, I don't know, but...
+
+Alla Avgustinov  58:37
+We won't be adding.
+
+Adi Geva  58:38
+Yeah.
+
+Tal Koren  58:43
+Yeah.
+
+Adi Geva  58:44
+Yeah.
+
+Tal Koren  58:44
+Yeah, it's interesting. I joined Carl's and for sure.
+
+Alla Avgustinov  58:49
+I think it's also worth mentioning that together with the front side detection, we also are, Adi maybe you have a slide about this, so I'm jumping ahead, transaction laundering.
+
+Adi Geva  58:59
+No.
+
+Alla Avgustinov  59:01
+We are also working on a transaction monitoring solution. So if the connected website, or rather it's still in the works, but high level, if a connected website to this front site is clearing transactions and it wasn't declared, then it.
+kind of goes higher up on the signals ladder in terms of suspected potential front for other types of transactions. So this is another solution that we're working on that is kind of, they all speak to each other and correlate in different ways. So we have the solution that identifies connections between websites.
+
+Carl Degroote  59:26
+Mhm.
+
+Alla Avgustinov  59:42
+based on different signals, such as maybe emails or different identifiers. And then those are verified for whether there is an online payment solution in the connected website that wasn't declared, which automatically elevates the signal of that connected website, because why wouldn't you declare
+Why would you only declare a website through which you're not taking any payments, but then you're clearly connected to another one that does? So again, this is all, as they say, in development now. So I'm sorry for my Slack notifications. It's a Zoom. I'm sure you can relate. But this is stuff that we have in progress right now.
+
+Carl Degroote  1:00:21
+So, Juan, if we decide to switch in January next year, would this be part of the, do we need to resign a contract or we can just add this feature?
+
+Juan Jose Jovel Ramos  1:00:31
+Well, it would be an additional service. Obviously, there are.
+
+Carl Degroote  1:00:34
+So we need to renegotiate everything or we can just...
+
+Juan Jose Jovel Ramos  1:00:37
+No, no, no, so this, and Jack maybe step in here if I'm saying something that's not right, but this is an additional service, so we would just...
+
+Carl Degroote  1:00:48
+Price it.
+
+Juan Jose Jovel Ramos  1:00:49
+From a contracting perspective, we would just add this to the contract. We don't need to renegotiate everything.
+
+Jack Voice  1:00:55
+Yeah, exactly right. Spot on.
+
+Carl Degroote  1:00:55
+Okay, but there's a price to it. There's a price tag to this specific. Okay.
+
+Juan Jose Jovel Ramos  1:00:58
+Yes, yeah, yeah, yes, yes.
+
+Carl Degroote  1:01:03
+All right, I guess it depends how good it is.
+
+Adi Geva  1:01:06
+Mhm.
+
+Carl Degroote  1:01:07
+So I guess, can we test it also? We have a lot of, well, not a lot, but I do have a nice database of front sides. So I can test it also.
+It would be great if we can test it. I mean, how good it is.
+
+Adi Geva  1:01:22
+Yeah.
+Yeah, I think it's a great idea and I think if you will join us as a design partner to test the new features, that would be very, very helpful for both of us.
+But, as I said, it's in development, so...
+
+Juan Jose Jovel Ramos  1:01:37
+Jack is.
+Yeah.
+
+Carl Degroote  1:01:39
+Yeah, okay. Well, let us know when when it's ready and then we can run like a POC if if because that's this feature is somebody everybody wants if it's good.
+
+Juan Jose Jovel Ramos  1:01:41
+And...
+
+Tal Koren  1:01:44
+I was so out of sleep.
+
+Carl Degroote  1:01:50
+Good.
+
+Adi Geva  1:01:50
+So, FSD and web traffic or just FSD?
+
+Carl Degroote  1:01:56
+Sorry?
+
+Adi Geva  1:01:59
+Sorry, I'm calling it FSD all the time. I'm just shortening it because it's too long. Front side detection and website traffic or just front side detection you're interested in.
+
+Carl Degroote  1:02:02
+Ah, okay, okay, okay.
+I think they go hand in hand in my view. Like, so yeah, front side, front, sorry, front side detection.
+
+Adi Geva  1:02:15
+I agree.
+
+Juan Jose Jovel Ramos  1:02:22
+Yeah.
+
+Carl Degroote  1:02:22
+Like if we have a merchant that declares they're going to do $100,000 a month and there's no online presence, there's nothing, obviously these are or no traffic, there's no visitors or they spent very little time on this website. Less time than the benchmark, you know, when you shop on a website, you typically need at least 30 seconds.
+
+Adi Geva  1:02:31
+Mhm.
+Play.
+
+Carl Degroote  1:02:44
+So like if those benchmarks, like for me, these are all red signals that then add up to a probability that this is a front site. At the end of the day, it's always a probability. I don't think you can be 100% sure. So that's why I was thinking it would be great to see the risk signals you pick up and website traffic would be one of them. I would include in the.
+probability factors to come to an outcome. So that's why I say they go hand in hand for me. Like I would expect it to be part of this actually.
+
+Adi Geva  1:03:11
+Agree.
+It is a separate feature.
+But it is, of course, it will be presented in the entire findings. So you will see everything in one place.
+
+Carl Degroote  1:03:30
+Because website traffic, again, it's only relevant in the checkout case for, again, establishing the footprint of the merchant, which goes back to front sites or not. Is it a real business or not? And also we use it for like sanctioned countries. So if somebody only sells to Cuba,
+and we see in the traffic that actually the merchants only has visitors from Cuba, this will be escalated, even if the website is not a front site. Because we had one merchant, for example, who's selling electro-domestic products to Cuba. And we only detected it through traffic analysis.
+
+Adi Geva  1:03:56
+Mhm.
+
+Carl Degroote  1:04:10
+that actually all the customers were connected from Cuba, but they were paying with cards from the US. So somehow they got access to prepaid US cards and they were, so this also can be very valuable to use website traffic in the context of sanctioning.
+
+Adi Geva  1:04:15
+Mm.
+Mhm.
+
+Carl Degroote  1:04:30
+So, these are the main use cases we use it for.
+
+Juan Jose Jovel Ramos  1:04:38
+And sorry, before we move on, Adi, Tal, on your side, how would a proof of concept look like for you? Is this something that we, did you want to test it to see?
+
+Tal Koren  1:04:52
+I think the way that I see it, I also have a list of websites that I could share over. Some of them are good, some of them are bad. And just interesting to see what was the decision at that point of time. No transactions, right? I'm not talking about transaction monitoring whatsoever.
+
+Juan Jose Jovel Ramos  1:04:57
+Welcome.
+Mm-hmm.
+
+Tal Koren  1:05:12
+Just from that onboarding signal, we send you the URL and maybe some the basic account information that we have, and interesting to see what the decision would look like, what the signals or features would look like. That's like a that's like a standard POC to me in my perspective.
+
+Juan Jose Jovel Ramos  1:05:21
+Mhm.
+Yeah.
+Yeah, perfect. Nice. Cool. Between Jack and myself, we can...
+coordinate and get that list from you and present back the findings. And likewise, Carl, when you're ready, please shoot through a list of merchants and then we can start getting prepared for that.
+
+Carl Degroote  1:05:53
+Cool, makes sense.
+
+Juan Jose Jovel Ramos  1:05:55
+Thanks. I just wanted to pick on something there, Adi, before you move on. Watch list, is that a feature or a product that's also rolling out within Atlas?
+
+Adi Geva  1:06:05
+Yes.
+
+Alla Avgustinov  1:06:05
+Yes.
+
+Adi Geva  1:06:07
+We will continue.
+
+Juan Jose Jovel Ramos  1:06:07
+Okay, okay, sorry, jumping ahead.
+
+Alla Avgustinov  1:06:09
+We are not necessarily by the end of this year, maybe a little further, probably into the beginning of 2027, but watch list and sanction lists and all of those we are going to cover as well.
+
+Adi Geva  1:06:10
+I have a slightly.
+
+Juan Jose Jovel Ramos  1:06:27
+Okay. Excellent.
+
+Carl Degroote  1:06:30
+Can I say two things about also the front side, what we found very valuable in detecting it? And I don't know if you thought about this, but what we see a lot is that what they do is they, you know, when you process a transaction, the merchant has to send back a callback URL.
+
+Adi Geva  1:06:38
+Mhm.
+
+Carl Degroote  1:06:49
+we call it, which is like the page you see when your payment was successful. And because the real consumer that's buying on the illegal websites, they don't know the website that was onboarded with us. So they're expecting to see the same brands or URL
+
+Adi Geva  1:06:53
+Mhm.
+
+Carl Degroote  1:07:08
+from the illegal side they bought on, not the websites we bought on. So what, sorry, that we onboarded. So when there's a difference between the URL we onboarded and the callback URL, if you have a legitimate callback URL, usually it's the website name slash a screen that you see like your payment was successful.
+
+Adi Geva  1:07:28
+Yeah.
+
+Carl Degroote  1:07:28
+on the same URL, like if that is different, so if that URL they send back is different from the one we onboarded, we catch a lot of those because actually they're redirecting to a completely different domain. But of course, to be able to detect that, you need to do a test transaction on the website.
+
+Adi Geva  1:07:42
+Mhm.
+
+Carl Degroote  1:07:49
+Just giving you an idea of maybe that's something you can automate with AI agents, but that's very valuable. We cannot replicate it at scale, unfortunately, today, but we do catch it. So we do have an, we have something that monitors if those URLs are different, and then we
+
+Adi Geva  1:07:51
+Yeah.
+
+Carl Degroote  1:08:08
+dive a bit deeper. If we have a vendor who can do it for us, that would also be great. And the second relevant trigger we have is that when, for example, a merchant onboards and they have specific price points on their websites, but then in the transactions we see that the price points are different.
+
+Adi Geva  1:08:10
+Yeah.
+
+Carl Degroote  1:08:30
+for example, then obviously it's not possible that the products are sold on this website. They must come from somewhere else. But again, here, again, something for you to think about is that maybe you can ask your clients to upload transaction data to your system or to API.
+
+Adi Geva  1:08:31
+Mm.
+
+Carl Degroote  1:08:50
+and then correlate the transaction data with what you expect to see either through benchmarking for that Mcc or through what's available on the website and see if there's any discrepancies. Because sometimes you can extract a lot of value from comparing the website information with transaction data.
+Well, fork, you don't have the transaction data, right? But maybe you can build an interface where we upload the transaction data or there's an API to provide transaction data to you.
+
+Adi Geva  1:09:12
+Yeah.
+Yeah, so I, I will.
+
+Carl Degroote  1:09:21
+It's just some ideas I give you because I think there's a lot of opportunity there.
+
+Adi Geva  1:09:23
+No, no, it's good ideas. And I will answer the first point, but first I want to ask something about the second point. When you said about the pricing of the product.
+
+Carl Degroote  1:09:26
+Ooo.
+Yeah, yeah, yeah.
+
+Adi Geva  1:09:35
+You mean it's changing inside the website or it is changed in the checkout itself, like in the payment?
+
+Carl Degroote  1:09:44
+I think for pricing, there's two things I can say that I've seen and like commonly being used by front sites. First of all, they can't be bothered choosing commercial competitive price points because it takes too much effort. They can't be bothered. So
+So basically, the pricing doesn't make sense. That's the first thing you can pick up, and that should be part of your risk signals that come back to the probability of a front site. And then the second one is like, because the front site is, so the one, the site they provided to us, they're not going to update that site.
+
+Adi Geva  1:10:10
+Yeah, it is.
+Yes.
+
+Carl Degroote  1:10:23
+right, with price points. So it's actually just the front end. That front is quite static. It's not like, because there's no commercial activity, it's not like they add new products and the price point will change. So there's nothing happening there. But we do see a change in the price points because there might be different.
+Like sometimes there's one front site with like hundreds of illegal sites under it. And of course they have a lot of different price points there because they're not going to like submit the new front site for every illegal website. So we do see that like the price points are, there's a very broad spectrum of price points and they might change over time.
+
+Adi Geva  1:10:50
+Mhm.
+Yeah.
+
+Carl Degroote  1:11:01
+For one Website, and that's for us a huge trigger.
+
+Adi Geva  1:11:05
+Mhm.
+
+Carl Degroote  1:11:06
+You know?
+
+Adi Geva  1:11:07
+Yeah, makes sense. Thank you for that. And regarding the first input that you gave, so currently we do have in G2RS a team that is doing the transaction laundering, meaning actually doing transactions, testing transactions on
+on specific websites with different payment methods. And we are storing the list. So we do have a list of potential and we're currently always doing more testing of transactions.
+
+Carl Degroote  1:11:37
+Mhm.
+
+Adi Geva  1:11:52
+So this is exactly what we're doing, like checking, as you said, with the callback, checking the whatever we're adding back. So we do have this service in G2RS transaction on the ring.
+
+Carl Degroote  1:11:52
+Mhm.
+Okay.
+Okay, that's great. Yeah, I mean, I think it's an additional validation you can do. Like if you suspect the sites, I wouldn't do it obviously for every site, right? But if they fall in a critical category, maybe an optional service could be, okay, run a test transaction on this website and we will check all the.
+
+Adi Geva  1:12:15
+Mhm.
+Yeah.
+
+Carl Degroote  1:12:22
+all the data, you know, if there's any inconsistencies, like callback URLs and things like this, it can be highlighted by, if you have it already, amazing, like, yeah, that's very valuable.
+
+Shirly Lustik  1:12:33
+Yeah.
+
+Adi Geva  1:12:35
+Yeah, we do.
+
+Carl Degroote  1:12:38
+Okay.
+
+Adi Geva  1:12:38
+It's.
+So we will go to the next feature. We have WebID. WebID basically provides the option to upload a Merchant without a URL, and we will find the URL for you.
+It sounds like a very simple feature. It's not in the back end, but it is a good feature for clients that not always getting, as Tal mentioned, like you're getting a Linkedin page or something else. We can definitely use the details that you are providing to
+Find like a site for the Merchant.
+
+Tal Koren  1:13:24
+which details, like what will be the inputs that you would need to get that information?
+
+Adi Geva  1:13:29
+So it can be country, it can be address, phone number, e-mail, any like, like, like business, sorry?
+
+Alla Avgustinov  1:13:38
+Legal name?
+Legal name.
+
+Adi Geva  1:13:43
+Legal name. So at.
+
+Tal Koren  1:13:45
+Both from both individuals and companies.
+
+Adi Geva  1:13:48
+Yes.
+
+Alla Avgustinov  1:13:50
+We do collect a few bits of information upon which we can source the website, but obviously our level of level of, what's the word, confidence, thank you. Level of confidence goes down with with the with the
+
+Adi Geva  1:14:02
+Confluence.
+
+Alla Avgustinov  1:14:11
+bits of information, the fuzzier they become. So if we have a match on the legal name, we're pretty sure that we're there. And if we have a match on a combination of, currently I don't exactly remember the specific combination, but it's a combination of a principal with an address or something along those lines, then the level of confidence obviously is lower.
+But we only source those, we only suggest the websites where we are sure upon a higher than a certain percentage of level of confidence. We would rather go on things that are kind of a one-to-one match, right, like legal name or things of that nature.
+
+Tal Koren  1:14:56
+So if I have a use case of a Chinese Merchant, I can send you the high level information. So classic KYC name, address, URL, company name, whatever. And you will attempt to search.
+out there and bring back all the URLs, no URLs, or fuzzy matching of URLs. Is it also with their MCCs, like a detection, like a detection score or just a URL?
+
+Alla Avgustinov  1:15:29
+So, this is, sorry.
+Sorry, so this is kind of the all the use case that you described actually fans into three or maybe four different solutions that we provide. This one is only for merchants that don't have a URL on file at all. Like we have their legal name, we have the address, we might have principal names, et cetera, but we don't have a website. That's what we're looking for here.
+and we will provide the website with, like I said, above a certain level. When we're confident above a certain level, we will provide you with the website. If you have a URL and you want to identify the connections to other businesses that they might be connected to, this is what we call the graph solution, where we match on
+
+Tal Koren  1:16:15
+Is it?
+
+Alla Avgustinov  1:16:16
+address, emails, and different details about the, say, reported merchant, right? Their URLs, domains, addresses, et cetera. And then the last thing that you mentioned was the Mcc. So we can, that's regardless, we can provide.
+MCC prediction for once we have a website, once we have a URL, we can provide an MCC prediction. The same is true for this WebID service. Until we have a URL, obviously we can't, but once we identify one for you, you can automatically, you will be able to automatically set it up for MCC scans and then content scans.
+So once it kind of, it's the life cycle, right? We submit a merchant that has no URL, we send it to WebID to have the URL identified. And once the, obviously, it's all configurable and you can make it automatic or manual. But once we've identified the URL, we can send them to NCC identification, to content classifications, and then different other services such as.
+watch lists that Juan mentioned before, et cetera.
+
+Tal Koren  1:17:22
+Okay, I'm interesting, like you spiked my curiosity. Maybe on the Eve question, if you will, do merchants or PSPs, do they use this service in order to reduce friction on their onboarding or when they suspend?
+expect that a URL that was provided to them is not the real URL. Like, what are the use cases that this product serves?
+
+Alla Avgustinov  1:17:51
+This product only serves the use cases of no URL at all. So I would say the former of the two you mentioned, because it's only if they don't have any URLs. If they have a URL, they will probably subscribe to the graph service where the graph takes the URL together with.
+the rest of the information we have about that URL, and then tries to identify possible connections, whether legitimate or not so legitimate. So this one specifically, I would say it's mostly to unblock Onboarding, even if you don't have a URL.
+
+Tal Koren  1:18:38
+Got it. I'm in my, I'm in my thinking phase, so thank you. Sorry.
+
+Adi Geva  1:18:38
+So, Olson.
+So also to add to what Alla said around MCC prediction, so if you don't have an MCC, we will predict it. But if you are providing an MCC, we will also provide you if there is a mismatch. So the Merchant provided a specific MCC and then we went to the website and we're seeing it's a different MCC, then we will provide the mismatch in the finding.
+With the appropriate risk level, of course.
+Okay, yeah. Gentic, we went over it. So one more feature, or not one more, but one of the features is basically customer review and adverse media. I will add it to Alla to.
+to talk about quickly, do we have until, sorry, do we have until 1230? Like 8 minutes?
+
+Juan Jose Jovel Ramos  1:19:39
+1230 your time, yes. Yeah, just another 8 minutes.
+
+Adi Geva  1:19:41
+Okay.
+So, we won't be able to to like jump into the system itself.
+
+Juan Jose Jovel Ramos  1:19:47
+You can do a very quick demo if you like, but you have been a couple of minutes.
+
+Alla Avgustinov  1:19:47
+We can all.
+We can always schedule a follow-up if needed.
+
+Adi Geva  1:19:50
+I will.
+Adyen.
+
+Juan Jose Jovel Ramos  1:19:54
+Pmm.
+I think for Tal, it's probably a little less relevant to see the UI. Nevertheless, it's always nice to kind of see the improvements to the system, but for Carl and team who are in the UI a little bit more, maybe that.
+
+Alla Avgustinov  1:19:56
+If...
+
+Juan Jose Jovel Ramos  1:20:10
+More relevant, but again, we can also do a separate session to take you through.
+
+Adi Geva  1:20:12
+Me.
+Yeah, the I think that looking in the UI just like.
+Gives everything a context, like, as we are humans and it's difficult to read API responses, so, so it just gives the content of context of what we have and the findings and everything, like in one big picture. OK, so maybe...
+
+Juan Jose Jovel Ramos  1:20:26
+Yeah.
+
+Adi Geva  1:20:38
+Um, a few points from Alla on the on Chrome.
+
+Alla Avgustinov  1:20:43
+So customer reviews and adverse media coverage is essentially us looking into different sources such as Trustpilot, Google reviews, and for North American merchants, the BBB and the CFPB, where we pull the information on the ratings and the scores they've gotten through those agencies.
+And we monitor those on an ongoing basis to see if they go up and down or down. And then the adverse media is the coverage of essentially bad news about the principles and bad coverage or any coverage that is unfavorable that you might want to be aware of.
+
+Adi Geva  1:21:38
+Is this like?
+
+Alla Avgustinov  1:21:40
+Right. Legal court listeners where we will essentially check on an ongoing or a ad hoc basis, whether the principals or the businesses involved in any of these three, which is something that if you'd like to be aware of, you'll be able to just turn it on and then we will.
+Continuously screened for that.
+
+Adi Geva  1:22:12
+Okay.
+Any questions?
+Um...
+I think that.
+This will be a good point to jump into Atlas just quickly.
+Just to show you a bit of the system.
+Okay, so this is the merchant list. So we have here all the merchants that are in Atlas, meaning that was onboarded or added to monitoring. We can, of course, sort the list.
+according to a lot of options of filtering. The list is sorted by default by the review status. So meaning the ones that you need to take action on will be on the top of the list. And then inside of that, it will be sorted by the risk level. So critical will be in top.
+high than medium low. Let's jump into because we don't have a lot of time. Let's jump into.
+I want to show you the settings for a second.
+So inside the settings, you can have different portfolios, right? So you can have one for checkout, one for core, or whatever you want. You can define as many portfolios as you want. And for the portfolio, you can define which services will run. So for Onboarding, on monitoring, and also you can define the cadence for the service. So
+For example, content categories you want to run monthly, but graph you want to run quarterly, you can just change it and save the settings. You can also define your risk appetite for the portfolio. By the way, Tal, this is also related, it is related to you because the API will basically
+have a portfolio behind the scenes with your own risk appetite. Okay, so this configuration we will do, of course, for you if you don't want to go into the UI, but the API can be defined according to that as well.
+Okay, so the content category, so we have here the default, what is provided by G2, but you can also change it to custom and say, I understand that G2RS is defining it as no risk, but I'm defining it as critical, pay the client, like Payoneer. You can also do the same on Mcc categories.
+And on top of that, you can also define specific rules. So saying, for example, racism and payment page detected. So if racism is configured as, I don't know, medium, for example, but if I'm finding racism and
+as well finding a payment page, then racism should be critical. So you can add as many conditions as you want and as many outcomes as you want for the rule. You can define, of course, plenty of rules there.
+Sorry for going that quickly. And I will jump into one Merchant just to show you we have all the evidence here in one page, all the findings, sorry, the violations. You can make a decision.
+for the specific finding, you can jump to the evidence. So you will see the screenshot, you will see an explanation. This is a work in progress. We will add more options to this evidence. We will highlight specifically and we will have more informative
+finding explanation. You can add comments to a finding and you can also open disputes for findings or meaning you found, we found something for you and you don't think it's a relevant finding, then you can open a dispute and it will be handled.
+By G2RS.
+Regarding the Mcc, what I said before, Tal, so we have the predicted one. This is what basically Atlas recognized as the Mcc for the Merchant. And we have the reported one and we will see if it's a match or a mismatch. And of course, the risk level associated with it.
+We are also going over the policies of the website. A new cool feature that we will also introduce next year will be change detection. And change detection meaning we found policies in some scan, and now when we scanned it again, we saw a change in the policies of the website or a change in the payment.
+Page or a change in the product page, or whatever page that you want. We will just present the before and after, so you can define if this violation is relevant or not. Another one.
+Okay, this is the graph. So this is the reported URL. We created this Merchant with this reported URL, and we found all of these, all of these URLs connected to the one that were reported. And if we're clicking on it,
+We're seeing that the e-mail is the same e-mail, and this is why we think it's a connected site. Of course, you can also ignore the connected site if you don't want to see it anymore. And in the next phase of graph, we will also show
+an illustration of the connections between the sides.
+I think that's it.
+
+Carl Degroote  1:28:26
+Sorry, I need to drop. Thank you so much. I need to drop. I don't know.
+
+Adi Geva  1:28:29
+I know why I also need to draw, but thank you so much.
+
+Carl Degroote  1:28:31
+Okay, great. Do you have more to go, do you think? Like, or...
+
+Adi Geva  1:28:34
+No, no, I'm good.
+
+Carl Degroote  1:28:36
+Okay, okay. Okay, so Juan will follow up on this. Yeah, thank you so much for presenting and speak to you soon. Thank you. Nice to meet you all. Bye bye. Bye. Bye. Thank you, everyone.
+
+Juan Jose Jovel Ramos  1:28:41
+Yeah.
+No, no worries. Thank you so much for your time.
+
+Adi Geva  1:28:47
+Thank you so much for explaining everything. Thank you. Bye. Bye.
+
+Khairul Harun  1:28:49
+Thank you.
+
+Alla Avgustinov  1:28:51
+Thank you for your time. Thanks. Bye-bye.
+
+Tal Koren  1:28:52
+Bank.
+
+Juan Jose Jovel Ramos  1:28:53
+Thanks, guys. Bye.
+
+Helen Rapaport  1:28:55
+Bye.
+
+Tal Koren  1:28:56
+That's fine.
+
+Adi Geva  1:28:56
+And.
+Mm.

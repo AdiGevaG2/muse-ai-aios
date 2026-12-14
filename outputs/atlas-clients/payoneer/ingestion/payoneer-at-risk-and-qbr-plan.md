@@ -21,6 +21,9 @@ Source: `QD` = [2026-11-26-payoneer-q4-qbr-internal-prep-deck](../source/2026-11
 2. Understand Payoneer's priorities for the next 6 to 12 months and align capabilities and roadmap.
 3. Find ways to expand the partnership: additional use cases, products, integrations.
 
+## Outcome
+The client QBR was held on 2 December 2026 (Atlas demo and client priorities; compliance update moved to a later session). What was said, asked and agreed: [[payoneer-qbr-dec-2026-meeting]]. [verbal] QT. This resolves the date question above: 2 December was the client QBR.
+
 ## Links
 - Client asks to answer in the QBR: [[payoneer-client-needs-and-asks]].
 - Open pain points the client may raise: [[payoneer-pain-points]].

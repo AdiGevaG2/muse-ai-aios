@@ -7,6 +7,7 @@ Payoneer-only knowledge base. Raw sources in `source/`, synthesis in `ingestion/
 - [payoneer-g2-vs-everc-capabilities](ingestion/payoneer-g2-vs-everc-capabilities.md) - onboarding and monitoring comparison, overlap, gaps.
 - [payoneer-products-glossary](ingestion/payoneer-products-glossary.md) - what each contracted product is, by platform.
 - [payoneer-at-risk-and-qbr-plan](ingestion/payoneer-at-risk-and-qbr-plan.md) - "At Risk" status, December QBR objectives.
+- [payoneer-qbr-dec-2026-meeting](ingestion/payoneer-qbr-dec-2026-meeting.md) - 2 Dec QBR: client priorities, Atlas demo, reactions, POC and contract answers.
 - [payoneer-contracts-and-arr](ingestion/payoneer-contracts-and-arr.md) - G2RS, core EverC and Checkout contracts, ARR, expiry calendar.
 - [payoneer-checkout-rfi-and-renewal](ingestion/payoneer-checkout-rfi-and-renewal.md) - Checkout RFI, June 2027 renewal, December QBR.
 - [payoneer-client-needs-and-asks](ingestion/payoneer-client-needs-and-asks.md) - IP infringement, image scanning, orchestration, AI agents.
@@ -19,6 +20,7 @@ Payoneer-only knowledge base. Raw sources in `source/`, synthesis in `ingestion/
 - [payoneer-open-gaps-and-conflicts](ingestion/payoneer-open-gaps-and-conflicts.md) - unknowns and source conflicts.
 
 ## Raw sources
+- [2026-12-02-payoneer-qbr-meeting-transcript](source/2026-12-02-payoneer-qbr-meeting-transcript.txt) - Teams transcript of the client QBR (Atlas demo, client priorities).
 - [2026-12-02-core-payoneer-business-slack-notes](source/2026-12-02-core-payoneer-business-slack-notes.md) - internal colleague's Slack notes on core business, MV use, problems.
 - [2026-11-26-g2-vs-everc-capability-research-summary](source/2026-11-26-g2-vs-everc-capability-research-summary.md) - GO vs MV QI table, inferred monitoring split.
 - [2026-11-26-payoneer-products-glossary-research-summary](source/2026-11-26-payoneer-products-glossary-research-summary.md) - research summary defining PMM, GO, MV, RIS, HUMINT (new part only).
