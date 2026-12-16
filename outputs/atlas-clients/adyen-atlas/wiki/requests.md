@@ -13,6 +13,18 @@ What Adyen has asked G2RS to build or support. "QBR status" is the status the No
 | SmartScan comments in reports | Analyst comments in the CSV export. | Complete | Delivered before 2026-10-25 (Anna Pogreb weekly update). |
 | SmartScan sold items | Separate sold-out listings from removed listings. | Complete | Shipped 2026-11-05: `Live`, `Sold Out`, `Removed` states, CSV `Product Status` column, Availability filter (Slack #announce-apps-new-features). |
 
+## Raised at the November 2026 QBR
+
+Source: [source/2026-12-06-qbr-nov-2026-note-to-adyen-channel.md](source/2026-12-06-qbr-nov-2026-note-to-adyen-channel.md). Author: Mary Williams. `[verbal]`
+
+| Request | What Adyen said | Status |
+|---|---|---|
+| Client configuration | Adyen wanted to see the level of client configuration G2RS will support. Its biggest pain points are the manual processes to manage its data and results. | Open. Relates to the platform-level workflow asks in [feedback-2026-06-11.md](feedback-2026-06-11.md). |
+| Fast onboarding | Adyen needs fast onboarding, not as fast as PayPal. | Open. The 2026-11-16 sync read "onboarding" as a speed need but Adyen had not defined it. See [meeting-2026-11-16-qbr-internal-sync.md](meeting-2026-11-16-qbr-internal-sync.md). |
+| "Generic" URL and availability checks | Adyen mentioned the same or a similar requirement G2RS is working on with PayPal. The note does not say what a generic check is. | Open. What it covers is Unknown. |
+
+Context from the same note: Adyen is redesigning its customer risk framework to combine website, transaction, AML, customer risk reviews, agentic workflows and other operational signals into a more dynamic, event-driven model. The note calls this another significant opportunity for G2RS.
+
 ## Not on the QBR deck
 
 | Date | Request | Status | Source |
