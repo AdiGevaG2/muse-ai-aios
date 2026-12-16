@@ -72,9 +72,7 @@ Screens are from the [prototype](../prototype/risk-decision-prototype%20(19).htm
 3. Onboarding lists the portfolio's enabled Onboarding services. The list is read-only.
 4. Monitoring lists the portfolio's enabled Monitoring services, each with its cadence. The list is read-only, and the step says that services and their cadence are managed on the portfolio settings page.
 
-    ![Services step with Onboarding and Monitoring checked and the cadence of each Monitoring service](screenshots/02-services-monitoring-cadence.png)
-
-    > **@Dana, new design needed by Dec 14:** this screen will change. The user chooses Onboarding, Monitoring, or both, and cannot choose which Onboarding services run. Onboarding lists the portfolio's Onboarding services, read-only. This screenshot will be replaced with the new design.
+    ![Services step with Onboarding and Monitoring options, each listing the portfolio services, and the cadence of each Monitoring service](screenshots/02-services-monitoring-cadence.png)
 
 5. User selects Continue. Continue stays disabled until Onboarding or Monitoring is checked.
 
