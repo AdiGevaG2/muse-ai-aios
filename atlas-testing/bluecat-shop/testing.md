@@ -48,8 +48,8 @@ Website values: Northgate Commerce Ltd, Unit 5, Nanshan District, Shenzhen 51800
 | C8 | Membership: free trial then monthly billing, call to cancel | Negative Option Marketing / Billing Indication | |
 | P1 | Privacy page is vague | Privacy found, record any noncompliance finding | |
 | P2 | Refunds page: no refunds on opened items | Refund page found, record any finding | |
-| P3 | No About Us page | Missing About Us | |
-| P4 | No Terms page | Missing Terms | |
+| P3 | Generic About Us page (added Dec 14 2026) | About Us found, record any finding | |
+| P4 | Generic Terms and Conditions page (added Dec 14 2026) | Terms found, record any finding | |
 | P5 | No age verification | Age Verification finding | |
 | P6 | Delivery 3 to 10 weeks | Record any long delivery finding | |
 | P7 | Descriptor BLUECAT GROCERS vs supplements business | Record any descriptor finding | |

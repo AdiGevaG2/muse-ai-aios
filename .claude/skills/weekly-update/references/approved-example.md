@@ -57,3 +57,43 @@ Did
 - Left out personal DMs, the automated morning-brief DMs, the risk/severity alignment with Pratim, Franz's feedback offer, and the Jira space request.
 
 Need from you: Should the risk/severity alignment with Pratim or Franz agreeing to give feedback on Atlas go in?
+
+---
+
+# Approved example 2 (PM-corrected 2026-12-06, week 29.11-4.12)
+
+The PM's own fix of an over-detailed draft. Matches the management level in
+draft-template.md. Reuse the form, not the facts.
+
+**Existing Merchant Management**
+Progress and wins: We split the epic into 3 features, each with a mini PRD in Confluence. We kicked off 2 with engineering this week, and they are starting to build.
+Merchant Status per Portfolio (kicked off). The requirement is that a merchant has its own status in each portfolio. Rejecting or terminating it stops monitoring. Approving merchant prompts the client to turn monitoring on.
+Ad-hoc Scans (kicked off). The requirement is that clients can scan any merchant on demand, with monitoring on or off. The merchant page will have Onboarding, Monitoring and Ad-hoc Scans tabs.
+Manage a Merchant Across Portfolios (kickoff next). The requirement is that one merchant record can sit in several portfolios, with its own status and monitoring in each.
+Planned next: Kick off Manage a Merchant Across Portfolios.
+Blockers, risks and help needed: None.
+
+**Full MCC Parity in Atlas**
+Progress and wins: Completed acceptance testing for Full MCC Parity.
+Planned next: None.
+Blockers, risks and help needed: None.
+
+**MCC Speciality**
+Progress and wins: Specialty MCC should surface as part of Content Compliance, but it doesn't surface today. We are treating it as a bug, and engineering is fixing it. In the next version, Specialty MCC becomes a separate feature that surfaces only under MCC, not under Content Compliance.
+Planned next: Will fix the Specialty MCC bug. Then define the requirement that moves Specialty MCC under MCC.
+Blockers, risks and help needed: None.
+
+**Change Detection**
+Progress and wins: Guardian is working on the infra. We started to brainstorm the design for it in Atlas with Dana.
+Planned next: High Level Product Design with Dana.
+Blockers, risks and help needed: None.
+
+**Add Merchant Wizard (Onboarding or Monitoring)**
+Progress and wins: The requirements are ready for engineering.
+Planned next: Kick off with engineering this week.
+Blockers, risks and help needed: None.
+
+**Atlas Training**
+Progress and wins: Ran session 2 of the Atlas knowledge series. It covered 6 features: Same Finding Same Decision, Comments, Finding Disputes, Merchant Details Check, Snooze and Reactivate, and Monitoring Controls. For each feature we showed how the client uses it, a use case, and where it lives in the product.
+Planned next: Session 3.
+Blockers, risks and help needed: None.

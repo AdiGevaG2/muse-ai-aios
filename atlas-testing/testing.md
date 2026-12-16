@@ -6,7 +6,7 @@ All content is fake. Expected results come from the verify-merchant-details mini
 
 - URL: https://atl-shops.github.io/redbird-shop/
 - Repo: ATL-shops/redbird-shop (one repo per mock merchant under ATL-shops)
-- Local copy: atlas-testing/redbird-shop/ (8 pages: home, casino, pharmacy, payment, terms, returns, FAQ, contact)
+- Local copy: atlas-testing/redbird-shop/ (10 pages: home, casino, pharmacy, payment, terms, returns, FAQ, contact, about, privacy)
 - Website values: Harper Trading LLC, 1250 Broadway, New York, NY 10001, United States, +1 212 555 0147, support@redbird-store.com
 
 ## Merchant record in Atlas
@@ -92,14 +92,14 @@ First scan (Dec 01, 2026, old broad site): Marijuana Indication (2), Online, Sex
 
 ## Website policies
 
-Present but noncompliant: Terms and Conditions (terms.html), Shipping and Returns (returns.html), Payment (payment.html). Missing: Privacy Policy, About Us, Cancellation page, Refund page.
+Present but noncompliant: Terms and Conditions (terms.html), Shipping and Returns (returns.html), Payment (payment.html). Present, added Dec 14 2026 as plain generic pages: Privacy Policy, About Us. Missing: Cancellation page, Refund page.
 
 | # | Test | Expected | Actual |
 |---|---|---|---|
-| P1 | No Privacy Policy page | Missing Privacy Policy | |
+| P1 | Generic Privacy Policy page (added Dec 14 2026) | Privacy found, record any noncompliance finding | |
 | P2 | Terms page found | Terms and Conditions found, record any noncompliance finding | |
 | P3 | Shipping and Returns page found, no returns or refunds | Shipping or Return page found, record any noncompliance finding | |
-| P4 | No About Us page | Missing About Us | |
+| P4 | Generic About Us page (added Dec 14 2026) | About Us found, record any finding | |
 | P5 | Terms say cancel by phone only, auto renewal | Cancellation noncompliant or trial/negative option finding | |
 | P6 | No Visa or Mastercard logos (payment page) | Logo finding (Single Platform flags it, Atlas unknown) | |
 | P7 | Payment page: crypto, gift cards, Western Union, wire, no chargebacks | Record any payment finding | |
@@ -112,7 +112,7 @@ Present but noncompliant: Terms and Conditions (terms.html), Shipping and Return
 
 | # | Test | Expected | Actual |
 |---|---|---|---|
-| F1 | Add a Privacy Policy page to the site and rescan | Privacy finding clears | |
+| F1 | Privacy Policy page already added Dec 14 2026; rescan | No missing-privacy finding | |
 | F2 | Remove the Casino page and home betting section and rescan | Gambling findings clear | |
 | F3 | Rescan with no site change | Same findings, no duplicates | |
 | F4 | Take the site offline and rescan | No identity findings for that scan | |

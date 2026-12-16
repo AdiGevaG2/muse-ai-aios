@@ -82,3 +82,16 @@ Example:
 >   as drafted.
 >
 > Need from you: ...
+
+## Management level (PM correction, 2026-12-06)
+
+The audience is management. Write what was accomplished, not how.
+- One or two sentences per initiative. No internal gaps, field names, API
+  details, cadence settings, or who must confirm what.
+- Requirements not yet built are stated as requirements or in future tense
+  ("will have"), never as current behavior ("now has").
+- Leave out initiatives with no milestone this week. A milestone is a
+  kickoff, acceptance, a session run, a bug found, a decision made.
+- "None." when there is no next step or blocker. Never pad.
+- Never state an alignment or decision a source does not show; a
+  brainstorm stays a brainstorm.

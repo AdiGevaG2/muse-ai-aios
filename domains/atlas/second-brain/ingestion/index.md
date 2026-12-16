@@ -112,3 +112,6 @@ Updated on every ingest.
 Known gaps in what we hold: the graph/ecosystem deep-dive, WebID, product-level
 algorithms, and the Web Shield / single-platform unification session were all
 deferred to Days 2–3.
+
+## Topics
+- [Topic: Merchant Scan History](../topics/merchant-scan-history/README.md): why clients need scan history as proof of monitoring (card-brand rules, investigations, examiners, liability).

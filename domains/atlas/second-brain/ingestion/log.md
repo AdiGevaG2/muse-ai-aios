@@ -3,6 +3,8 @@
 Append-only. Newest first. One line per ingest/update: what came in, which pages
 were created/updated, which links were drawn.
 
+- **2026-12-15** - Research summary on why clients need merchant scan history, pasted by the PM, ingested to topic `topics/merchant-scan-history/`. Stored at `source/2026-12-15-scan-history-regulatory-need-research.md`. Created `why-clients-need-scan-history.md` and topic README. Linked to crawler-capability-gaps, go-policy-analysis-vars-fiserv (VARS name clash), change-detection, finding-disputes.
+
 - **2026-11-19** - Unattributed internal answer on disputes and false
   positives, pasted by the PM, ingested to domain brain. Stored at
   `source/2026-11-19-dispute-process-and-false-positive-handling.md`.
