@@ -33,6 +33,13 @@ behavior-level sense-check (does each behavior serve its requirement, do edge
 cases and volumes hold up arithmetically, would a user of this flow get the
 outcome the PRD promises).
 
+## One source of truth (before drafting)
+Before writing any section or behavior, check whether it already exists in a
+spec or PRD published to Confluence or one in progress. If it does, stop and ask
+the PM: add it again, or add a short summary with a reference link to the
+document that owns it. Never copy it in silently. Developers should not re-read
+what is built, being built, or planned in the near term.
+
 ## Steps
 1. **Write the spec** using `references/spec-template.md` for shape. Stamp the
    PRD version/source. Mark unresolved requirements inline with

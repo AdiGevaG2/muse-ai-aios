@@ -53,6 +53,13 @@ requirement, state what happens to every item in the inventory it touches, or
 list it in Open Questions. When dev raises a question the inventory missed,
 add that item to the state model.
 
+## One source of truth (before drafting)
+Before writing any section or requirement, check whether it already exists in a
+PRD published to Confluence or one in progress. If it does, stop and ask the PM:
+add it again, or add a short summary with a reference link to the PRD that owns
+it. Never copy it in silently. Developers should not re-read what is built,
+being built, or planned in the near term.
+
 ## Write
 - Preserve every template section and order. Mark N/A sections `N/A - [reason]`.
 - Direct, concise, verdict first. No hype or invented precision.

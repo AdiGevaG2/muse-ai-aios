@@ -44,3 +44,14 @@ BI notification: not sent yet; pending the PM's call on whether this change affe
 - Manage a Merchant Across Portfolios - Mini PRD (4459790370), version 15 to 16 (targeted edits): the 4 fix notes and 3 add notes rewritten in the same wording as the message; 8 inline comments kept. Same edits in the source PRD.
 - Version 16 to 17 (targeted edits), PM decision: the portfolio card shows no service counts (1.1 step 3); the counts note to Dana rewritten to match. Follow-up Slack DM to Dana Fridman, approved by the PM.
 - Version 17 to 18 (targeted edits): last 3 notes to Dana rewritten (merchants list label, Remove on the row, Re-add when the portfolio is inactive). Consolidated Slack DM to Dana Fridman with every open ask, approved by the PM; the PM deletes the 2 earlier DMs.
+
+## 2026-12-15 - One source of truth: monitoring prompt and next scan date to the Status PRD; bulk upload removed from Across Portfolios
+
+Pushed (targeted node edits, authored by Adi Geva, all 8 inline comments kept on the Across page):
+- Manage a Merchant Across Portfolios - Mini PRD (4459790370), version 20 to 21: bulk upload content removed (1.1 upload item, 1.2 Remove row item, Terms row, upload and Remove row scenarios); 2.1 reduced to a link to Status PRD 1.3; 2.3 reduced to a link to Status PRD 1.10; next scan date removed from TL;DR, Problem, Goal, Part 2 summary; Key Requirement 4 kept as struck "Old text" because it carries a comment; the 2.3 rule and "No monitoring question" scenario removed; Dana note points to Status PRD 1.10.1.
+- Merchant Status per Portfolio - Mini PRD (4453826781), version 8 to 9: approval prompt (heading, message, buttons, answers, no-services case) added to 1.3; new 1.10 Next scheduled scan with screenshot; acceptance: no-question scenario and Rule 1.10. Screenshots reuse the Across page attachments.
+
+Left diverged (local has it, Confluence does not):
+- Status page 1.1.8 (next scan date and "Scan is running" while Awaiting Results) and its scenario. Live 1.1.7 also reads differently from local. Not pushed; the "Scan is running" rule is on neither Confluence page until this is resolved.
+
+BI and Design notifications: not sent; pending the PM's call.

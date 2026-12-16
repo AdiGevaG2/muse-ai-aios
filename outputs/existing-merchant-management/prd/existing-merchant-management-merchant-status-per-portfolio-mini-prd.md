@@ -75,7 +75,9 @@ Machine state: [https://claude.ai/artifact/ToKBpHuWK78XECuHvteixL?sk=X-79eJUqx57
 5. When the first Onboarding scan or Monitoring scan results arrive, the status changes to To Review, with or without a finding. For a Monitoring scan in a portfolio with internal analyst review, the results arrive when they are released to the client, not when the scan finishes. Onboarding scans do not go to internal analyst review. Until the release, the merchant stays Awaiting Results. While Atlas retries a failed scan, the merchant stays Awaiting Results. If the scan fails and Atlas will not retry it, the status changes to To Review. A user then approves, rejects, or terminates the merchant. See 1.4 and 1.5.
 6. A running scan does not change the status.
 7. When a merchant removed from the portfolio is added back, it is Awaiting Results there, as for a merchant new to the organization added with Monitoring. It stays Awaiting Results until its first Monitoring scan results there arrive, then To Review.
-8. While the merchant is Awaiting Results with Monitoring, the merchant page shows the date of the next scheduled scan. While that scan runs, the merchant page shows the label "Scan is running" until the results arrive. See the Manage a Merchant Across Portfolios mini PRD, 2.3.
+8. While the merchant is Awaiting Results with Monitoring, the merchant page shows the date of the next scheduled scan. While that scan runs, the merchant page shows the label "Scan is running" until the results arrive.
+
+   <img src="../prototype/screenshots/across-30-scan-running.png" alt="Awaiting Results with Monitoring: Scan is running" width="700">
 
 **1.2 Start the review**
 1. For a merchant with the Onboarding scan type in the current portfolio, the status list shows To Review, Under Review, Approved, and Rejected.
@@ -92,8 +94,18 @@ Machine state: [https://claude.ai/artifact/ToKBpHuWK78XECuHvteixL?sk=X-79eJUqx57
 2. The status changes to Approved in the current portfolio.
 
    <img src="../prototype/screenshots/10-approved-monitoring-off.png" alt="1.3 Approved merchant" width="700">
-3. If monitoring is off for this merchant in the current portfolio and the portfolio has monitoring services enabled, Atlas asks whether to turn on monitoring for the merchant. See the Manage a Merchant Across Portfolios mini PRD, 2.1.
-4. Approval and monitoring are separate. The status changes to Approved when the user selects it, before Atlas asks about monitoring. The user's answer determines whether monitoring turns on or stays off for this merchant in the current portfolio. The merchant stays Approved either way.
+3. If monitoring is off for this merchant in the current portfolio and the portfolio has monitoring services enabled, Atlas shows:
+   - Heading: "Turn on monitoring for [merchant name]?"
+   - Message: "[Merchant name] is Approved. Monitoring scans this merchant on a schedule. When a scan finds a new risk finding, the merchant's status changes to To Review."
+   - The buttons Turn On Monitoring and Not now.
+
+   <img src="../prototype/screenshots/across-25-after-approval.png" alt="Turn on monitoring after approval" width="480">
+
+   When the merchant changes from Rejected or Terminated to Approved, this prompt does not show. The prompt in 1.6 shows instead.
+4. If the user selects Turn On Monitoring, monitoring turns on for this merchant in the current portfolio, and scheduled scans begin on the portfolio's schedule. The merchant page shows the Monitoring On label, and its row shows "Monitored". The merchant stays Approved.
+5. If the user selects Not now, or closes the question with X or Escape, monitoring stays off for this merchant in the current portfolio, and the merchant page shows the Turn On Monitoring link button.
+6. If the current portfolio has no monitoring services enabled, Atlas completes the approval without asking. Monitoring stays off for this merchant in the current portfolio.
+7. Approval and monitoring are separate. The status changes to Approved when the user selects it, before Atlas asks about monitoring. The user's answer determines whether monitoring turns on or stays off for this merchant in the current portfolio. The merchant stays Approved either way.
 
 **1.4 Reject**
 
@@ -173,6 +185,13 @@ For a merchant with the Monitoring scan type in the current portfolio, Terminate
 2. Existing snoozes, comments, and disputes stay on the merchant's findings and URLs in that portfolio, including disputes in progress.
 3. A snooze does not alert while the merchant is Rejected or Terminated. When its end date passes, the finding does not return to To Review, and no user is notified.
 4. The merchant's other portfolios do not change.
+
+**1.10 Next scheduled scan**
+1. When monitoring is on for this merchant in the current portfolio, the merchant page shows the date of the next scheduled scan for each service there.
+
+   <img src="../prototype/screenshots/across-29-next-scan.png" alt="Next scan date per service in the tooltip" width="700">
+
+2. When monitoring is off for this merchant in the current portfolio, the merchant page shows no next scan date.
 
 Development of this feature will be done by December 4, 2026.
 
@@ -398,6 +417,16 @@ Entries cannot be edited or deleted.
 | Turn On Monitoring | on |
 | Not now | off |
 
+**Scenario Outline: No monitoring question after approval**
+- Given a merchant Under Review in portfolio A with \<setup\>
+- When a user in portfolio A selects Approved
+- Then it is Approved in portfolio A, monitoring stays \<monitoring\> there, and Atlas does not ask about monitoring
+
+| setup | monitoring |
+| --- | --- |
+| monitoring on | on |
+| monitoring off, where portfolio A has no monitoring services enabled | off |
+
 **Rule: 1.4 Reject**
 
 **Scenario: Reject a merchant in one portfolio**
@@ -523,6 +552,18 @@ Entries cannot be edited or deleted.
 | --- |
 | Rejected |
 | Terminated |
+
+**Rule: 1.10 Next scheduled scan**
+
+**Scenario Outline: Next scan date**
+- Given a merchant with monitoring \<monitoring\> in portfolio A
+- When a user opens the merchant page in portfolio A
+- Then it shows \<dates\>
+
+| monitoring | dates |
+| --- | --- |
+| on | the next scheduled scan date for each service in portfolio A |
+| off | no next scheduled scan date |
 
 **Part 2: Status definitions**
 
