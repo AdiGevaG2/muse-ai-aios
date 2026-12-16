@@ -8,6 +8,8 @@ Pulled 2026-11-12. Search term "Adyen" in Outlook mail, Outlook calendar and Sla
 
 - "Adyen: Product Feedback Session, June 11, 2026, Internal Notes", pasted by Adi Geva on 2026-11-13. Source for [feedback-2026-06-11.md](feedback-2026-06-11.md).
 
+- Note tagged "to adyen" on the November 2026 QBR, pasted by Adi Geva on 2026-12-06, written by Mary Williams, channel not stated: [source/2026-12-06-qbr-nov-2026-note-to-adyen-channel.md](source/2026-12-06-qbr-nov-2026-note-to-adyen-channel.md). Source for the QBR section of [requests.md](requests.md).
+
 ## Outlook emails read in full
 
 - "QBR Adyen - Atlas update - deck", Mary Williams and Juan Jovel, 2026-11-12. Deck: "Adyen QBR - November 2026.pptx" (SharePoint, GlobalEC site).

@@ -35,5 +35,6 @@
 | 11-16 | Adyen QBR internal sync, 15:30 UTC. |
 | 11-16 | Sync outcome: JJ to ask Sasha about moving the Atlas product session one to three weeks later. Client material to state dates, not G2RS quarters. See [meeting-2026-11-16-qbr-internal-sync.md](meeting-2026-11-16-qbr-internal-sync.md). |
 | 11-25 | Planned QBR day at Adyen HQ, Amsterdam (Wednesday). Atlas session may move to the week of 7 December, or to January. |
+| 11 (QBR) | Adyen asks to see the level of client configuration G2RS will support, describes its customer risk framework redesign, and raises fast onboarding and "generic" URL and availability checks. Exact date not stated. See [requests.md](requests.md). |
 
 Outside 2026: relationship started June 2018. Contract expires 6 June 2027.

@@ -19,7 +19,7 @@ Scope: this folder only. Not linked into `org-brain/` or `second-brain/`.
 | [../adyen-asks-mv-atlas-list.md](../adyen-asks-mv-atlas-list.md) | One list: each Adyen ask and MerchantView feature in use, against Atlas now and Atlas planned by 27 Feb 2027 |
 | [../atlas-for-adyen-by-feb-27.md](../atlas-for-adyen-by-feb-27.md) | Which Adyen asks Atlas answers by 27 Feb 2027, per the Monday roadmap, and the recommended QBR story |
 | [feedback-2026-06-11.md](feedback-2026-06-11.md) | Adyen's Atlas feature asks from the June feedback session, with usage evidence and Atlas coverage |
-| [requests.md](requests.md) | What Adyen has asked G2RS to build or support, with QBR status |
+| [requests.md](requests.md) | What Adyen has asked G2RS to build or support, with QBR status, and asks raised at the QBR |
 | [metrics.md](metrics.md) | Volume, engagement, SmartScan, card brand and TL figures from the QBR deck |
 | [../baseline/adyen-mv-usage-baseline.md](../baseline/adyen-mv-usage-baseline.md) | What Adyen does in MerchantView today, from Mixpanel and Looker |
 | [issues.md](issues.md) | Defects, incidents, data-quality problems affecting Adyen |
@@ -35,6 +35,9 @@ Scope: this folder only. Not linked into `org-brain/` or `second-brain/`.
 - Correct the "+42% growth June to November" claim on QBR slide 6; the deck's own chart does not support it.
 - Get Juan's notes from the 2026-11-11 bi-weekly meeting with Adyen.
 - Confirm whether the Atlas product session stays on 25 November or moves to December or January (JJ asking Sasha, per the 2026-11-16 sync).
-- Find out what Adyen means by onboarding: speed and SLA, extra signals, or both.
+- Find out what Adyen means by onboarding: speed and SLA, extra signals, or both. The QBR note says fast onboarding, slower than PayPal, plus "generic" URL and availability checks like the PayPal work. Still undefined.
+- Find out what "generic" URL and availability checks mean for Adyen and whether they match the PayPal requirement.
+- Find out which client configuration options Adyen needs, and which manual data and results processes hurt most.
+- Find out the scope and timing of Adyen's customer risk framework redesign (website, transaction, AML, reviews, agentic workflows, event-driven model).
 - Confirm the date for the one-off cleanup of carried Email and Phone Mismatch findings (RT-1407).
 - Confirm the outcome of the IP mismatch request for Adyen's UAE Mastercard onboarding. It is not on the QBR deck.
