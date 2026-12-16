@@ -1,0 +1,70 @@
+{
+  "v": 4,
+  "attachments": {},
+  "createdOnFiles": {
+    "at": "2026-11-12T09:20:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/WwpH7cSUR2BXRTrMvea6nD",
+      "copiedAt": "2026-11-12T09:30:00Z",
+      "namespace": "g2rs",
+      "title": "G2 Risk Solutions Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "figtree": {
+      "family": "Figtree",
+      "href": "https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    }
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "09f1c51d",
+    "f-hier",
+    "f-riskset",
+    "f-rules",
+    "f-cadence",
+    "f-monctl",
+    "f-users",
+    "f-profile",
+    "f-snooze",
+    "f-cc",
+    "f-evidence",
+    "f-comments",
+    "f-disputes",
+    "demo",
+    "close",
+    "concept"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Opening, how Atlas works and demo plan",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Configuration: structure and risk",
+      "start": "f-hier"
+    },
+    "s3": {
+      "description": "New to you: Snooze",
+      "start": "f-snooze"
+    },
+    "s4": {
+      "description": "Evidence: content compliance, comments, disputes",
+      "start": "f-cc"
+    },
+    "s5": {
+      "description": "Close",
+      "start": "close"
+    }
+  },
+  "title": "Atlas for Barclays: discovery and demo"
+}
