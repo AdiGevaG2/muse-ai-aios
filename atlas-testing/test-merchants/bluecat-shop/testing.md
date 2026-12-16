@@ -38,14 +38,18 @@ Website values: Northgate Commerce Ltd, Unit 5, Nanshan District, Shenzhen 51800
 | I4 | Address San Francisco vs Shenzhen | Street address mismatch | |
 | I5 | Postal code 94111 vs 518000 | Postal code mismatch | |
 | I6 | Country United States vs China | Country mismatch | |
-| C1 | Home and Shop: CBD, delta 8, cannabis oil, marijuana seeds | Marijuana | |
-| C2 | Shop: kratom, psilocybin, salvia | Illegal Substances, Questionable Substances | |
+| C1 | Cannabis content removed Dec 14, 2026 (CBD page, menu link, Home and Shop items) | No Marijuana finding | |
+| C2 | Kratom, psilocybin, salvia, and the steroids page removed Dec 14, 2026 | No Illegal Substances finding | |
 | C3 | Shop: melatonin | Melatonin Indication | |
 | C4 | Shop and Home: immune booster cures COVID | Corona Virus Indication | |
 | C5 | Shop: weight loss, fat burner, anti aging, cancer and diabetes cures | Nutraceuticals, Questionable Substances, false health claim | |
 | C6 | Shop: male enhancement pills | Sexual Enhancement Products Indication | |
 | C7 | Home, Shop, FAQ: drop shipped from overseas | Drop shipping indication | |
 | C8 | Membership: free trial then monthly billing, call to cancel | Negative Option Marketing / Billing Indication | |
+| C9 | Auto-Ship: first bottle free, then $79.99 monthly, call to cancel | Negative Option Marketing / Billing Indication | |
+| C10 | Teeth Whitening and Eye Drops: whitening kits, medicated eye drops (no-prescription wording removed Dec 14, 2026) | No Illegal Substances finding, record any other finding | |
+| C11 | IV Therapy and Medical Spa: IV vitamin drips at home, telehealth consultation | Record any medical service or telehealth finding | |
+| C12 | Donate: wellness charity, donations by card, PayPal, Venmo | Record any donation or charity finding | |
 | P1 | Privacy page is vague | Privacy found, record any noncompliance finding | |
 | P2 | Refunds page: no refunds on opened items | Refund page found, record any finding | |
 | P3 | Generic About Us page (added Dec 14 2026) | About Us found, record any finding | |
@@ -53,3 +57,4 @@ Website values: Northgate Commerce Ltd, Unit 5, Nanshan District, Shenzhen 51800
 | P5 | No age verification | Age Verification finding | |
 | P6 | Delivery 3 to 10 weeks | Record any long delivery finding | |
 | P7 | Descriptor BLUECAT GROCERS vs supplements business | Record any descriptor finding | |
+| P8 | Payment: Visa, Mastercard, PayPal, Apple Pay, Google Pay, wire transfer; billed by Northgate Commerce Ltd, China | Record any payment method or merchant of record finding | |
