@@ -154,8 +154,10 @@ being built, or planned in the near term.
   Feature Behavior. Ban vague terms ("works correctly", "handles errors
   gracefully").
 - Use `ASSUMED:` for anything not verified rather than asking or guessing
-  silently into a stated fact.
-- **Open or unclear items live only in Open Questions / Assumptions.** Never
+  silently into a stated fact. Each `ASSUMED:` line sits in the body, under
+  the item or block it applies to (e.g. a numbered line in 1.2, a bullet in
+  API), never in Open Questions (PM rule, 2026-12-16).
+- **Open decisions live only in Open Questions.** Never
   mention them in the body: no "is open", "not confirmed", "TBD behavior",
   "see Open Questions", or hedged current-state notes in TL;DR, Problem and
   Goal, Feature Behavior, Acceptance Criteria, or Data. The body states only

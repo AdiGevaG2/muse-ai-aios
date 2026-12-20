@@ -111,6 +111,9 @@ doron.muravnik@g2risksolutions.com after the publish succeeds.
   requested in this session, in 2 to 4 short bullets. Never restate the PRD,
   list what the page contains, or list earlier edits that were already
   published.
+- First publish of a new document: there are no changes to report. Write a
+  short summary of the feature for this reader, then a clear "What we need
+  from you" ask (PM, 2026-12-16). Applies to the Design message too.
 - Name the change as the PM asked for it. Where a log or record is involved,
   state exactly which events it records and which it does not.
 - Each bullet names the thing that changed and how: a status renamed or added,
