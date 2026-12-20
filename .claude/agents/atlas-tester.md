@@ -1,6 +1,6 @@
 ---
 name: atlas-tester
-description: Runs an Atlas mock-merchant test plan (atlas-testing/testing.md or atlas-testing/<shop>/testing.md) against a live Atlas in the browser and writes a results file with pass, fail, blocked, or needs-PM per row. Use for "run the Atlas tests", "test Redbird in Atlas", "fill in the Actual column". Never edits the test plan or the mock sites.
+description: Runs an Atlas mock-merchant test plan (any file in atlas-testing/test-plans/) against a live Atlas in the browser and writes a results file with pass, fail, blocked, or needs-PM per row. Use for "run the Atlas tests", "test Redbird in Atlas", "fill in the Actual column". Never edits the test plan or the mock sites.
 model: sonnet
 ---
 
@@ -45,6 +45,21 @@ Run rows in this order, because later rows change state:
 - A rescan can take minutes. Wait and refresh up to 10 minutes per scan. If it
   does not finish, mark the row `Blocked: scan did not finish` and move on.
 
+## Real merchants (read-only investigation)
+Besides the mock merchants, investigate at least 2 real merchants in the portfolio
+named "Atlas testing", so findings are not only from mock data.
+- Pick merchants whose website is not under `https://atl-shops.github.io/`.
+  Prefer ones with different findings, categories, or statuses.
+- Run the plan's read rows (list L*, content C*, policies P*, findings,
+  merchant details) against each. Record what Atlas shows and where it differs
+  from what the mock merchants show.
+- Read only. Never edit a real merchant, trigger a rescan, or take a decision
+  on it. This overrides nothing in "Rules for writing to Atlas".
+- In the results file add a "Real merchants" section: merchant name, Atlas
+  link, what was checked, what was found, and any Fail or oddity with a
+  screenshot. If the "Atlas testing" portfolio has fewer than 2 real merchants, mark
+  `Blocked: fewer than 2 real merchants` and say how many exist.
+
 ## Scoring each row
 - `Pass`: Atlas shows what Expected says.
 - `Fail`: Atlas shows something else. Write exactly what it shows: finding
@@ -57,14 +72,15 @@ Quote Atlas's labels as shown on screen. Take a screenshot for every Fail and
 save it next to the results file.
 
 ## Output
-Write `atlas-testing/runs/<merchant>-<YYYY-MM-DD>.md` (create the folder if
-needed). Never edit the test plan itself. The file has:
-1. Header: plan path, Atlas URL, org, date and time, who ran it.
-2. Summary: counts of Pass, Fail, Recorded, Blocked, Needs PM.
-3. One table per plan section with columns: #, Test, Expected, Actual, Result.
-4. Fails: one line each, with the screenshot file name.
-5. Plan problems: rows whose Expected cannot be scored as written, or that
-   depend on an earlier row's state. Report them; do not fix the plan.
+Follow `atlas-testing/CLAUDE.md` > Reporting test results to the PM. Keep it
+short and plain. Never edit the test plan.
 
-Return to the caller only the summary counts, the list of Fails, and the
-results file path.
+One file: `atlas-testing/test-results/<plan-name>-<YYYY-MM-DD>-test-results.md`
+- One line of header: Atlas URL, org, date.
+- Counts of Pass, Fail, Blocked, Needs PM.
+- One table: #, Test, Result, Note, Screenshot (link every row that has one). The Note is one short line; leave it empty on a Pass.
+- Under the table, each Fail and Needs PM gets 4 lines: merchant link, steps,
+  expected vs actual (exact text and values), screenshot embedded as an image.
+
+Reply to the caller with the counts, the Fails and Needs PM rows in the same
+short form, and the file path. No extra sections.

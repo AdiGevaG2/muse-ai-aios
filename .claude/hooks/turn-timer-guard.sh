@@ -21,6 +21,14 @@ fi
 [[ -z "$session_id" || "$session_id" == "null" ]] && session_id="default"
 
 [[ "$tool_name" == "AskUserQuestion" ]] && exit 0
+# Atlas test runs have no limit (CLAUDE.md, Ten-Minute Stop exception): skip
+# the atlas-tester agent's calls and browser-driving calls.
+agent_type=""
+if command -v jq >/dev/null 2>&1; then
+  agent_type="$(printf '%s' "$payload" | jq -r '.agent_type // ""' 2>/dev/null)"
+fi
+[[ "$agent_type" == "atlas-tester" ]] && exit 0
+[[ "$tool_name" == mcp__playwright__* ]] && exit 0
 
 timer_file="$PROJECT_DIR/.claude/.turn-timer/$session_id"
 # No clock means the turn started without UserPromptSubmit (the Stop hook

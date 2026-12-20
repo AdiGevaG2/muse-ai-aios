@@ -7,6 +7,18 @@ pages created/updated, links drawn.
 knowledge, and it grows without bound. Only `/review` and `/retro` read it. For
 what the brain knows, use `index.md` and the entity pages.
 
+## 2026-12-20 - Ballerine (competitor), topic
+
+**In:** ballerine.com (home + 11 linked pages), as a fetch report. Raw at [`topics/ballerine/source/2026-12-20-ballerine-website.md`](../topics/ballerine/source/2026-12-20-ballerine-website.md).
+
+**Part 2 (same day):** 10 more pages (Company Analysis, Blocklist, Agentic Commerce, Transaction Analysis, High-risk verticals, GoSignal, banking, fintech, marketplaces, glossary). Raw at `topics/ballerine/source/2026-12-20-ballerine-website-part2.md`; overview and benchmark updated.
+
+**Part 3 (same day):** glossary index (69 terms) and 16 definition pages. Raw at `topics/ballerine/source/2026-12-20-ballerine-glossary.md`; new page `ballerine-glossary.md`. Glossary contradicts itself on dates, thresholds and fines; not to be quoted.
+
+**Part 4 (same day):** 30 more glossary terms (non-scheme). Raw at `topics/ballerine/source/2026-12-20-ballerine-glossary-part2.md`; practices folded into `what-good-looks-like.md` without figures.
+
+**Routed to org brain, topic folder** `org-brain/topics/ballerine/` (PM named org brain and folder). Pages: README, ballerine-overview, what-good-looks-like. Linked to g2rs-positioning-and-differentiators, g2rs-solution-suite, mastercard-bram-and-mmp, transaction-laundering. Agents `risk-analyst` and `risk-manager` now read what-good-looks-like.
+
 ## 2026-11-29 — MV clients and usage workbook
 
 **In:** `MV Clients and usage.xlsx` (12 sheets: June 2026 scan volume per account, services ticked per client, Apr-Jun 2026 action counts per client). Placed in `org-brain/` by the PM. Raw copy at [`source/2026-11-29-mv-clients-and-usage.xlsx`](../source/2026-11-29-mv-clients-and-usage.xlsx).

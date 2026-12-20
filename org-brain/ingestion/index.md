@@ -58,3 +58,7 @@ Scope: company-wide material only. Domain-specific pages belong in
 - [atlas-consolidation-context](atlas-consolidation-context.md)
   — the pre-EverC product surface read as a consolidation "before" picture; flags
   marketplace monitoring as a previously-unrecorded two-system overlap
+
+## Topics
+
+- [ballerine](../topics/ballerine/README.md) - competitor: AI-agent merchant risk vendor; benchmark for analyst and manager agents

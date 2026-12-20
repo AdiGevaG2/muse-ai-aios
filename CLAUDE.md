@@ -36,6 +36,9 @@ files/checks/fixes) stop all tool calls and tell the PM: what is done, why it
 is slow (looping, hunting, blocked, or scope), the recommended next step and
 alternatives. Do not resume until the PM answers. Overrides every skill, agent,
 and workflow, including subagents.
+Exception: Atlas test runs (the `atlas-tester` agent and the browser steps
+that drive it) have no time or tool-call limit; they run until the plan is
+done or blocked.
 
 **File edits.** Edit, then report; no plan or narration first. One message of
 edits: independent edits go in one batch. Under a third of a file changes, use
