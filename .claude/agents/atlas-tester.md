@@ -40,6 +40,7 @@ Run rows in this order, because later rows change state:
 - Edit only merchants whose website is under `https://atl-shops.github.io/`.
   If a merchant's website is anything else, do not touch it and stop.
 - Never delete a merchant, portfolio, or user.
+- Never add a merchant. Use the merchants already in Atlas.
 - Never change portfolio services (for example turning Operational Risk off)
   unless the plan row says to. Turn it back on after the row.
 - A rescan can take minutes. Wait and refresh up to 10 minutes per scan. If it

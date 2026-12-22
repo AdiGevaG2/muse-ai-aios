@@ -1,0 +1,757 @@
+- generic [ref=e1]:
+  - generic [ref=e3406]:
+    - generic [ref=e3407]:
+      - img "G2 Risk Solutions" [ref=e3408]
+      - navigation [ref=e3409]:
+        - link "Scans Configuration" [ref=e3410] [cursor=pointer]:
+          - /url: /#/settings/scans
+        - link "Users & Roles" [ref=e3411] [cursor=pointer]:
+          - /url: /#/settings/users
+      - generic [ref=e3412]: MLRC Playground Prod
+    - generic [ref=e3413]:
+      - link "Users" [ref=e3416] [cursor=pointer]:
+        - /url: /#/settings/users
+      - generic [ref=e3419]:
+        - generic [ref=e3420]:
+          - generic [ref=e3421]:
+            - heading "User Management" [level=3] [ref=e3422]
+            - text: Manage team members and their access roles across the account.
+          - button "plus Add User" [ref=e3423] [cursor=pointer]:
+            - img "plus" [ref=e3425]
+            - generic [ref=e3429]: Add User
+        - generic [ref=e3430]:
+          - generic [ref=e3432]:
+            - textbox "Search names" [ref=e3437]
+            - generic [ref=e3439]:
+              - combobox [ref=e3443]
+              - generic: Role
+            - generic [ref=e3445]:
+              - combobox [ref=e3449]
+              - generic: Status
+          - table [ref=e3456]:
+            - rowgroup [ref=e3462]:
+              - row [ref=e3463]:
+                - columnheader "Name" [ref=e3464] [cursor=pointer]
+                - columnheader "Status" [ref=e3469]
+                - columnheader "Roles & Portfolios" [ref=e3470]
+                - columnheader [ref=e3471]
+            - rowgroup [ref=e3472]:
+              - row [ref=e3473]:
+                - cell "Automation automation@everc.com" [ref=e3474]:
+                  - generic [ref=e3475]:
+                    - generic [ref=e3476]: Automation
+                    - generic [ref=e3477]: automation@everc.com
+                - cell "Active" [ref=e3478]
+                - cell "Beta Testers Risk Manager - Internal Org Admin" [ref=e3480]:
+                  - generic [ref=e3481]:
+                    - generic [ref=e3482]: Beta Testers
+                    - generic [ref=e3483]: Risk Manager - Internal
+                    - generic [ref=e3484]: Org Admin
+                - cell [ref=e3485]:
+                  - button [ref=e3486] [cursor=pointer]
+              - row [ref=e3492]:
+                - cell "fedors@everc.com fedors@everc.com" [ref=e3493]:
+                  - generic [ref=e3494]:
+                    - generic [ref=e3495]: fedors@everc.com
+                    - generic [ref=e3496]: fedors@everc.com
+                - cell "Active" [ref=e3497]
+                - cell "Org Admin" [ref=e3499]
+                - cell [ref=e3502]:
+                  - button [ref=e3503] [cursor=pointer]
+              - row [ref=e3509]:
+                - cell "sergeyk@everc.com sergeyk@everc.com" [ref=e3510]:
+                  - generic [ref=e3511]:
+                    - generic [ref=e3512]: sergeyk@everc.com
+                    - generic [ref=e3513]: sergeyk@everc.com
+                - cell "Active" [ref=e3514]
+                - cell "Beta Testers Org Admin" [ref=e3516]:
+                  - generic [ref=e3517]:
+                    - generic [ref=e3518]: Beta Testers
+                    - generic [ref=e3519]: Org Admin
+                - cell [ref=e3520]:
+                  - button [ref=e3521] [cursor=pointer]
+              - row [ref=e3527]:
+                - cell "Alla Avgustinov alla.avgustinov@g2risksolutions.com" [ref=e3528]:
+                  - generic [ref=e3529]:
+                    - generic [ref=e3530]: Alla Avgustinov
+                    - generic [ref=e3531]: alla.avgustinov@g2risksolutions.com
+                - cell "Active" [ref=e3532]
+                - cell "Beta Testers Risk Analyst - External Org Admin Risk Analyst - External • Alla Test Portfolio" [ref=e3534]:
+                  - generic [ref=e3535]:
+                    - generic [ref=e3536]: Beta Testers
+                    - generic [ref=e3537]: Risk Analyst - External
+                    - generic [ref=e3538]: Org Admin
+                    - generic "Risk Analyst - External • Alla Test Portfolio" [ref=e3539]
+                - cell [ref=e3540]:
+                  - button [ref=e3541] [cursor=pointer]
+              - row [ref=e3547]:
+                - cell "uzield@everc.com uzield@everc.com" [ref=e3548]:
+                  - generic [ref=e3549]:
+                    - generic [ref=e3550]: uzield@everc.com
+                    - generic [ref=e3551]: uzield@everc.com
+                - cell "Active" [ref=e3552]
+                - cell "Beta Testers API Client Risk Analyst - Internal Org Admin" [ref=e3554]:
+                  - generic [ref=e3555]:
+                    - generic [ref=e3556]: Beta Testers
+                    - generic [ref=e3557]: API Client
+                    - generic [ref=e3558]: Risk Analyst - Internal
+                    - generic [ref=e3559]: Org Admin
+                - cell [ref=e3560]:
+                  - button [ref=e3561] [cursor=pointer]
+              - row [ref=e3567]:
+                - cell "annap@everc.com annap@everc.com" [ref=e3568]:
+                  - generic [ref=e3569]:
+                    - generic [ref=e3570]: annap@everc.com
+                    - generic [ref=e3571]: annap@everc.com
+                - cell "Active" [ref=e3572]
+                - cell "Beta Testers Org Admin" [ref=e3574]:
+                  - generic [ref=e3575]:
+                    - generic [ref=e3576]: Beta Testers
+                    - generic [ref=e3577]: Org Admin
+                - cell [ref=e3578]:
+                  - button [ref=e3579] [cursor=pointer]
+              - row [ref=e3585]:
+                - cell "adi.geva@g2risksolutions.com adi.geva@g2risksolutions.com" [ref=e3586]:
+                  - generic [ref=e3587]:
+                    - generic [ref=e3588]: adi.geva@g2risksolutions.com
+                    - generic [ref=e3589]: adi.geva@g2risksolutions.com
+                - cell "Active" [ref=e3590]
+                - cell "Org Admin" [ref=e3592]
+                - cell [ref=e3595]:
+                  - button [ref=e3596] [cursor=pointer]
+              - row [ref=e3602]:
+                - cell "ilyas@everc.com ilyas@everc.com" [ref=e3603]:
+                  - generic [ref=e3604]:
+                    - generic [ref=e3605]: ilyas@everc.com
+                    - generic [ref=e3606]: ilyas@everc.com
+                - cell "Active" [ref=e3607]
+                - cell "Org Admin" [ref=e3609]
+                - cell [ref=e3612]:
+                  - button [ref=e3613] [cursor=pointer]
+              - row [ref=e3619]:
+                - cell "Avremy Back avrahamb@everc.com" [ref=e3620]:
+                  - generic [ref=e3621]:
+                    - generic [ref=e3622]: Avremy Back
+                    - generic [ref=e3623]: avrahamb@everc.com
+                - cell "Active" [ref=e3624]
+                - cell "Beta Testers Risk Analyst - External Org Admin" [ref=e3626]:
+                  - generic [ref=e3627]:
+                    - generic [ref=e3628]: Beta Testers
+                    - generic [ref=e3629]: Risk Analyst - External
+                    - generic [ref=e3630]: Org Admin
+                - cell [ref=e3631]:
+                  - button [ref=e3632] [cursor=pointer]
+              - row [ref=e3638]:
+                - cell "danaf@everc.com danaf@everc.com" [ref=e3639]:
+                  - generic [ref=e3640]:
+                    - generic [ref=e3641]: danaf@everc.com
+                    - generic [ref=e3642]: danaf@everc.com
+                - cell "Active" [ref=e3643]
+                - cell "Beta Testers Risk Manager - External Org Admin" [ref=e3645]:
+                  - generic [ref=e3646]:
+                    - generic [ref=e3647]: Beta Testers
+                    - generic [ref=e3648]: Risk Manager - External
+                    - generic [ref=e3649]: Org Admin
+                - cell [ref=e3650]:
+                  - button [ref=e3651] [cursor=pointer]
+              - row [ref=e3657]:
+                - cell "Shmuel Blitz shmuelb@everc.com" [ref=e3658]:
+                  - generic [ref=e3659]:
+                    - generic [ref=e3660]: Shmuel Blitz
+                    - generic [ref=e3661]: shmuelb@everc.com
+                - cell "Active" [ref=e3662]
+                - cell "Beta Testers Org Admin" [ref=e3664]:
+                  - generic [ref=e3665]:
+                    - generic [ref=e3666]: Beta Testers
+                    - generic [ref=e3667]: Org Admin
+                - cell [ref=e3668]:
+                  - button [ref=e3669] [cursor=pointer]
+              - row [ref=e3675]:
+                - cell "mary.williams@g2risksolutions.com mary.williams@g2risksolutions.com" [ref=e3676]:
+                  - generic [ref=e3677]:
+                    - generic [ref=e3678]: mary.williams@g2risksolutions.com
+                    - generic [ref=e3679]: mary.williams@g2risksolutions.com
+                - cell "Active" [ref=e3680]
+                - cell "Org Admin" [ref=e3682]
+                - cell [ref=e3685]:
+                  - button [ref=e3686] [cursor=pointer]
+              - row [ref=e3692]:
+                - cell "reut.mugami@g2risksolutions.com reut.mugami@g2risksolutions.com" [ref=e3693]:
+                  - generic [ref=e3694]:
+                    - generic [ref=e3695]: reut.mugami@g2risksolutions.com
+                    - generic [ref=e3696]: reut.mugami@g2risksolutions.com
+                - cell "Active" [ref=e3697]
+                - cell "Org Admin" [ref=e3699]
+                - cell [ref=e3702]:
+                  - button [ref=e3703] [cursor=pointer]
+              - row [ref=e3709]:
+                - cell "Muralidhar Mikkilineni - g2 muralidhar.mikkilineni@g2risksolutions.com" [ref=e3710]:
+                  - generic [ref=e3711]:
+                    - generic [ref=e3712]: Muralidhar Mikkilineni - g2
+                    - generic [ref=e3713]: muralidhar.mikkilineni@g2risksolutions.com
+                - cell "Active" [ref=e3714]
+                - cell "Risk Manager - External" [ref=e3716]
+                - cell [ref=e3719]:
+                  - button [ref=e3720] [cursor=pointer]
+              - row [ref=e3726]:
+                - cell "Sarah Craven sarah.craven@g2risksolutions.com" [ref=e3727]:
+                  - generic [ref=e3728]:
+                    - generic [ref=e3729]: Sarah Craven
+                    - generic [ref=e3730]: sarah.craven@g2risksolutions.com
+                - cell "Active" [ref=e3731]
+                - cell "Org Admin" [ref=e3733]
+                - cell [ref=e3736]:
+                  - button [ref=e3737] [cursor=pointer]
+              - row [ref=e3743]:
+                - cell "Maryna A - history test marynaa@everc.com" [ref=e3744]:
+                  - generic [ref=e3745]:
+                    - generic [ref=e3746]: Maryna A - history test
+                    - generic [ref=e3747]: marynaa@everc.com
+                - cell "Active" [ref=e3748]
+                - cell "Org Admin" [ref=e3750]
+                - cell [ref=e3753]:
+                  - button [ref=e3754] [cursor=pointer]
+              - row [ref=e3760]:
+                - cell "alexg@everc.com alexg@everc.com" [ref=e3761]:
+                  - generic [ref=e3762]:
+                    - generic [ref=e3763]: alexg@everc.com
+                    - generic [ref=e3764]: alexg@everc.com
+                - cell "Active" [ref=e3765]
+                - cell "Beta Testers Org Admin" [ref=e3767]:
+                  - generic [ref=e3768]:
+                    - generic [ref=e3769]: Beta Testers
+                    - generic [ref=e3770]: Org Admin
+                - cell [ref=e3771]:
+                  - button [ref=e3772] [cursor=pointer]
+              - row [ref=e3778]:
+                - cell "ronc@everc.com ronc@everc.com" [ref=e3779]:
+                  - generic [ref=e3780]:
+                    - generic [ref=e3781]: ronc@everc.com
+                    - generic [ref=e3782]: ronc@everc.com
+                - cell "Active" [ref=e3783]
+                - cell "Org Admin" [ref=e3785]
+                - cell [ref=e3788]:
+                  - button [ref=e3789] [cursor=pointer]
+              - row [ref=e3795]:
+                - cell "eyalc@everc.com eyalc@everc.com" [ref=e3796]:
+                  - generic [ref=e3797]:
+                    - generic [ref=e3798]: eyalc@everc.com
+                    - generic [ref=e3799]: eyalc@everc.com
+                - cell "Active" [ref=e3800]
+                - cell "Org Admin" [ref=e3802]
+                - cell [ref=e3805]:
+                  - button [ref=e3806] [cursor=pointer]
+              - row [ref=e3812]:
+                - cell "jeebuk@everc.com jeebuk@everc.com" [ref=e3813]:
+                  - generic [ref=e3814]:
+                    - generic [ref=e3815]: jeebuk@everc.com
+                    - generic [ref=e3816]: jeebuk@everc.com
+                - cell "Active" [ref=e3817]
+                - cell "Org Admin" [ref=e3819]
+                - cell [ref=e3822]:
+                  - button [ref=e3823] [cursor=pointer]
+              - row [ref=e3829]:
+                - cell "anton antonr@everc.com" [ref=e3830]:
+                  - generic [ref=e3831]:
+                    - generic [ref=e3832]: anton
+                    - generic [ref=e3833]: antonr@everc.com
+                - cell "Active" [ref=e3834]
+                - cell "Beta Testers Org Admin" [ref=e3836]:
+                  - generic [ref=e3837]:
+                    - generic [ref=e3838]: Beta Testers
+                    - generic [ref=e3839]: Org Admin
+                - cell [ref=e3840]:
+                  - button [ref=e3841] [cursor=pointer]
+              - row [ref=e3847]:
+                - cell "Rami Rosenblum rami.rosenblum@g2risksolutions.com" [ref=e3848]:
+                  - generic [ref=e3849]:
+                    - generic [ref=e3850]: Rami Rosenblum
+                    - generic [ref=e3851]: rami.rosenblum@g2risksolutions.com
+                - cell "Active" [ref=e3852]
+                - cell "Beta Testers Org Admin" [ref=e3854]:
+                  - generic [ref=e3855]:
+                    - generic [ref=e3856]: Beta Testers
+                    - generic [ref=e3857]: Org Admin
+                - cell [ref=e3858]:
+                  - button [ref=e3859] [cursor=pointer]
+              - row [ref=e3865]:
+                - cell "Judit Hazan judit.hazan@g2risksolutions.com" [ref=e3866]:
+                  - generic [ref=e3867]:
+                    - generic [ref=e3868]: Judit Hazan
+                    - generic [ref=e3869]: judit.hazan@g2risksolutions.com
+                - cell "Active" [ref=e3870]
+                - cell "Org Admin" [ref=e3872]
+                - cell [ref=e3875]:
+                  - button [ref=e3876] [cursor=pointer]
+              - row [ref=e3882]:
+                - cell "Satlaj.Sachan@g2risksolutions.com satlaj.sachan@g2risksolutions.com" [ref=e3883]:
+                  - generic [ref=e3884]:
+                    - generic [ref=e3885]: Satlaj.Sachan@g2risksolutions.com
+                    - generic [ref=e3886]: satlaj.sachan@g2risksolutions.com
+                - cell "Active" [ref=e3887]
+                - cell "Org Admin" [ref=e3889]
+                - cell [ref=e3892]:
+                  - button [ref=e3893] [cursor=pointer]
+              - row [ref=e3899]:
+                - cell "doronm@everc.com doronm@everc.com" [ref=e3900]:
+                  - generic [ref=e3901]:
+                    - generic [ref=e3902]: doronm@everc.com
+                    - generic [ref=e3903]: doronm@everc.com
+                - cell "Active" [ref=e3904]
+                - cell "Org Admin" [ref=e3906]
+                - cell [ref=e3909]:
+                  - button [ref=e3910] [cursor=pointer]
+              - row [ref=e3916]:
+                - cell "ashwini.kumar@g2risksolutions.com ashwini.kumar@g2risksolutions.com" [ref=e3917]:
+                  - generic [ref=e3918]:
+                    - generic [ref=e3919]: ashwini.kumar@g2risksolutions.com
+                    - generic [ref=e3920]: ashwini.kumar@g2risksolutions.com
+                - cell "Active" [ref=e3921]
+                - cell "Risk Manager - Internal" [ref=e3923]
+                - cell [ref=e3926]:
+                  - button [ref=e3927] [cursor=pointer]
+              - row [ref=e3933]:
+                - cell "Avremy avraham.back@g2risksolutions.com" [ref=e3934]:
+                  - generic [ref=e3935]:
+                    - generic [ref=e3936]: Avremy
+                    - generic [ref=e3937]: avraham.back@g2risksolutions.com
+                - cell "Active" [ref=e3938]
+                - cell "Risk Manager - Internal" [ref=e3940]
+                - cell [ref=e3943]:
+                  - button [ref=e3944] [cursor=pointer]
+              - row [ref=e3950]:
+                - cell "roman.gavryliuk@g2risksolutions.com roman.gavryliuk@g2risksolutions.com" [ref=e3951]:
+                  - generic [ref=e3952]:
+                    - generic [ref=e3953]: roman.gavryliuk@g2risksolutions.com
+                    - generic [ref=e3954]: roman.gavryliuk@g2risksolutions.com
+                - cell "Active" [ref=e3955]
+                - cell "Org Admin" [ref=e3957]
+                - cell [ref=e3960]:
+                  - button [ref=e3961] [cursor=pointer]
+              - row [ref=e3967]:
+                - cell "Reut Mugami reutm@everc.com" [ref=e3968]:
+                  - generic [ref=e3969]:
+                    - generic [ref=e3970]: Reut Mugami
+                    - generic [ref=e3971]: reutm@everc.com
+                - cell "Active" [ref=e3972]
+                - cell "Org Admin" [ref=e3974]
+                - cell [ref=e3977]:
+                  - button [ref=e3978] [cursor=pointer]
+              - row [ref=e3984]:
+                - cell "lola.guerrero@g2risksolutions.com lola.guerrero@g2risksolutions.com" [ref=e3985]:
+                  - generic [ref=e3986]:
+                    - generic [ref=e3987]: lola.guerrero@g2risksolutions.com
+                    - generic [ref=e3988]: lola.guerrero@g2risksolutions.com
+                - cell "Active" [ref=e3989]
+                - cell "Org Admin" [ref=e3991]
+                - cell [ref=e3994]:
+                  - button [ref=e3995] [cursor=pointer]
+              - row [ref=e4001]:
+                - cell "abdel.jimoh@g2risksolutions.com abdel.jimoh@g2risksolutions.com" [ref=e4002]:
+                  - generic [ref=e4003]:
+                    - generic [ref=e4004]: abdel.jimoh@g2risksolutions.com
+                    - generic [ref=e4005]: abdel.jimoh@g2risksolutions.com
+                - cell "Active" [ref=e4006]
+                - cell "Org Admin" [ref=e4008]
+                - cell [ref=e4011]:
+                  - button [ref=e4012] [cursor=pointer]
+              - row [ref=e4018]:
+                - cell "persona-sim@everc.com persona-sim@everc.com" [ref=e4019]:
+                  - generic [ref=e4020]:
+                    - generic [ref=e4021]: persona-sim@everc.com
+                    - generic [ref=e4022]: persona-sim@everc.com
+                - cell "Active" [ref=e4023]
+                - cell "Org Admin" [ref=e4025]
+                - cell [ref=e4028]:
+                  - button [ref=e4029] [cursor=pointer]
+              - row [ref=e4035]:
+                - cell "Doron - Internal analyst test doron.muravnik@g2risksolutions.com" [ref=e4036]:
+                  - generic [ref=e4037]:
+                    - generic [ref=e4038]: Doron - Internal analyst test
+                    - generic [ref=e4039]: doron.muravnik@g2risksolutions.com
+                - cell "Active" [ref=e4040]
+                - cell "Risk Analyst - Internal" [ref=e4042]
+                - cell [ref=e4045]:
+                  - button [ref=e4046] [cursor=pointer]
+              - row [ref=e4052]:
+                - cell "Sergey Assignee test 3bed5ec0-a3ab-4080-9a37-d311199caa09@emailhook.site" [ref=e4053]:
+                  - generic [ref=e4054]:
+                    - generic [ref=e4055]: Sergey Assignee test
+                    - generic [ref=e4056]: 3bed5ec0-a3ab-4080-9a37-d311199caa09@emailhook.site
+                - cell "Active" [ref=e4057]
+                - cell "Org Admin" [ref=e4059]
+                - cell [ref=e4062]:
+                  - button [ref=e4063] [cursor=pointer]
+              - row [ref=e4069]:
+                - cell "Maryna A maryna.altsyvanovich@g2risksolutions.com" [ref=e4070]:
+                  - generic [ref=e4071]:
+                    - generic [ref=e4072]: Maryna A
+                    - generic [ref=e4073]: maryna.altsyvanovich@g2risksolutions.com
+                - cell "Active" [ref=e4074]
+                - cell "Org Admin" [ref=e4076]
+                - cell [ref=e4079]:
+                  - button [ref=e4080] [cursor=pointer]
+              - row [ref=e4086]:
+                - cell "Kevin Kuhlmann kevin.kuhlmann@g2risksolutions.com" [ref=e4087]:
+                  - generic [ref=e4088]:
+                    - generic [ref=e4089]: Kevin Kuhlmann
+                    - generic [ref=e4090]: kevin.kuhlmann@g2risksolutions.com
+                - cell "Active" [ref=e4091]
+                - cell [ref=e4093]
+                - cell [ref=e4095]:
+                  - button [ref=e4096] [cursor=pointer]
+              - row [ref=e4102]:
+                - cell "mikhaily@everc.com mikhaily@everc.com" [ref=e4103]:
+                  - generic [ref=e4104]:
+                    - generic [ref=e4105]: mikhaily@everc.com
+                    - generic [ref=e4106]: mikhaily@everc.com
+                - cell "Active" [ref=e4107]
+                - cell "Org Admin" [ref=e4109]
+                - cell [ref=e4112]:
+                  - button [ref=e4113] [cursor=pointer]
+              - row [ref=e4119]:
+                - cell "steliana.ifrim@g2risksolutions.com steliana.ifrim@g2risksolutions.com" [ref=e4120]:
+                  - generic [ref=e4121]:
+                    - generic [ref=e4122]: steliana.ifrim@g2risksolutions.com
+                    - generic [ref=e4123]: steliana.ifrim@g2risksolutions.com
+                - cell "Active" [ref=e4124]
+                - cell [ref=e4126]
+                - cell [ref=e4128]:
+                  - button [ref=e4129] [cursor=pointer]
+              - row [ref=e4135]:
+                - cell "aries@everc.com aries@everc.com" [ref=e4136]:
+                  - generic [ref=e4137]:
+                    - generic [ref=e4138]: aries@everc.com
+                    - generic [ref=e4139]: aries@everc.com
+                - cell "Blocked" [ref=e4140]
+                - cell [ref=e4142]
+                - cell [ref=e4144]:
+                  - button [ref=e4145] [cursor=pointer]
+              - row [ref=e4151]:
+                - cell "talh@everc.com talh@everc.com" [ref=e4152]:
+                  - generic [ref=e4153]:
+                    - generic [ref=e4154]: talh@everc.com
+                    - generic [ref=e4155]: talh@everc.com
+                - cell "Active" [ref=e4156]
+                - cell "Org Admin" [ref=e4158]
+                - cell [ref=e4161]:
+                  - button [ref=e4162] [cursor=pointer]
+              - row [ref=e4168]:
+                - cell "dora@everc.com dora@everc.com" [ref=e4169]:
+                  - generic [ref=e4170]:
+                    - generic [ref=e4171]: dora@everc.com
+                    - generic [ref=e4172]: dora@everc.com
+                - cell "Active" [ref=e4173]
+                - cell "Org Admin" [ref=e4175]
+                - cell [ref=e4178]:
+                  - button [ref=e4179] [cursor=pointer]
+              - row [ref=e4185]:
+                - cell "yairm@everc.com yairm@everc.com" [ref=e4186]:
+                  - generic [ref=e4187]:
+                    - generic [ref=e4188]: yairm@everc.com
+                    - generic [ref=e4189]: yairm@everc.com
+                - cell "Active" [ref=e4190]
+                - cell "Org Admin" [ref=e4192]
+                - cell [ref=e4195]:
+                  - button [ref=e4196] [cursor=pointer]
+              - row [ref=e4202]:
+                - cell "sensenc@everc.com sensenc@everc.com" [ref=e4203]:
+                  - generic [ref=e4204]:
+                    - generic [ref=e4205]: sensenc@everc.com
+                    - generic [ref=e4206]: sensenc@everc.com
+                - cell "Active" [ref=e4207]
+                - cell "Org Admin" [ref=e4209]
+                - cell [ref=e4212]:
+                  - button [ref=e4213] [cursor=pointer]
+              - row [ref=e4219]:
+                - cell "gals@everc.com gals@everc.com" [ref=e4220]:
+                  - generic [ref=e4221]:
+                    - generic [ref=e4222]: gals@everc.com
+                    - generic [ref=e4223]: gals@everc.com
+                - cell "Active" [ref=e4224]
+                - cell "Org Admin" [ref=e4226]
+                - cell [ref=e4229]:
+                  - button [ref=e4230] [cursor=pointer]
+              - row [ref=e4236]:
+                - cell "Franz Reinhoefer franz.reinhoefer@g2risksolutions.com" [ref=e4237]:
+                  - generic [ref=e4238]:
+                    - generic [ref=e4239]: Franz Reinhoefer
+                    - generic [ref=e4240]: franz.reinhoefer@g2risksolutions.com
+                - cell "Invited" [ref=e4241]
+                - cell [ref=e4243]
+                - cell [ref=e4245]:
+                  - button [ref=e4246] [cursor=pointer]
+              - row [ref=e4252]:
+                - cell "Philipp Jostkleigrewe philipp.jostkleigrewe@g2risksolutions.com" [ref=e4253]:
+                  - generic [ref=e4254]:
+                    - generic [ref=e4255]: Philipp Jostkleigrewe
+                    - generic [ref=e4256]: philipp.jostkleigrewe@g2risksolutions.com
+                - cell "Invited" [ref=e4257]
+                - cell [ref=e4259]
+                - cell [ref=e4261]:
+                  - button [ref=e4262] [cursor=pointer]
+              - row [ref=e4268]:
+                - cell "Marcus Schurig marcus.schurig@g2risksolutions.com" [ref=e4269]:
+                  - generic [ref=e4270]:
+                    - generic [ref=e4271]: Marcus Schurig
+                    - generic [ref=e4272]: marcus.schurig@g2risksolutions.com
+                - cell "Invited" [ref=e4273]
+                - cell [ref=e4275]
+                - cell [ref=e4277]:
+                  - button [ref=e4278] [cursor=pointer]
+              - row [ref=e4284]:
+                - cell "Philipp Rauchbach philipp.rauchbach@g2risksolutions.com" [ref=e4285]:
+                  - generic [ref=e4286]:
+                    - generic [ref=e4287]: Philipp Rauchbach
+                    - generic [ref=e4288]: philipp.rauchbach@g2risksolutions.com
+                - cell "Invited" [ref=e4289]
+                - cell [ref=e4291]
+                - cell [ref=e4293]:
+                  - button [ref=e4294] [cursor=pointer]
+              - row [ref=e4300]:
+                - cell "Gabriela Cernalev gabriela.cernalev@g2risksolutions.com" [ref=e4301]:
+                  - generic [ref=e4302]:
+                    - generic [ref=e4303]: Gabriela Cernalev
+                    - generic [ref=e4304]: gabriela.cernalev@g2risksolutions.com
+                - cell "Invited" [ref=e4305]
+                - cell [ref=e4307]
+                - cell [ref=e4309]:
+                  - button [ref=e4310] [cursor=pointer]
+              - row [ref=e4316]:
+                - cell "edbdccc3-d9dc-4633-a6c4-466a678e8d54@emailhook.site edbdccc3-d9dc-4633-a6c4-466a678e8d54@emailhook.site" [ref=e4317]:
+                  - generic [ref=e4318]:
+                    - generic [ref=e4319]: edbdccc3-d9dc-4633-a6c4-466a678e8d54@emailhook.site
+                    - generic [ref=e4320]: edbdccc3-d9dc-4633-a6c4-466a678e8d54@emailhook.site
+                - cell "Invited" [ref=e4321]
+                - cell [ref=e4323]
+                - cell [ref=e4325]:
+                  - button [ref=e4326] [cursor=pointer]
+              - row [ref=e4332]:
+                - cell "maryna.altsyvanovich@gmail.com maryna.altsyvanovich@gmail.com" [ref=e4333]:
+                  - generic [ref=e4334]:
+                    - generic [ref=e4335]: maryna.altsyvanovich@gmail.com
+                    - generic [ref=e4336]: maryna.altsyvanovich@gmail.com
+                - cell "Active" [ref=e4337]
+                - cell "Risk Manager - External Org Admin" [ref=e4339]:
+                  - generic [ref=e4340]:
+                    - generic [ref=e4341]: Risk Manager - External
+                    - generic [ref=e4342]: Org Admin
+                - cell [ref=e4343]:
+                  - button [ref=e4344] [cursor=pointer]
+              - row [ref=e4350]:
+                - cell "Alla Gmail allaaugust@gmail.com" [ref=e4351]:
+                  - generic [ref=e4352]:
+                    - generic [ref=e4353]: Alla Gmail
+                    - generic [ref=e4354]: allaaugust@gmail.com
+                - cell "Active" [ref=e4355]
+                - cell "Risk Manager - External Risk Manager - External • General Portfolio" [ref=e4357]:
+                  - generic [ref=e4358]:
+                    - generic [ref=e4359]: Risk Manager - External
+                    - generic "Risk Manager - External • General Portfolio" [ref=e4360]
+                - cell [ref=e4361]:
+                  - button [ref=e4362] [cursor=pointer]
+              - row [ref=e4368]:
+                - cell "Avremy - Private avremyback@gmail.com" [ref=e4369]:
+                  - generic [ref=e4370]:
+                    - generic [ref=e4371]: Avremy - Private
+                    - generic [ref=e4372]: avremyback@gmail.com
+                - cell "Active" [ref=e4373]
+                - cell "Risk Analyst - External • Avremy's test portfolio Risk Manager - Internal • General Portfolio" [ref=e4375]:
+                  - generic [ref=e4376]:
+                    - generic "Risk Analyst - External • Avremy's test portfolio" [ref=e4377]
+                    - generic "Risk Manager - Internal • General Portfolio" [ref=e4378]
+                - cell [ref=e4379]:
+                  - button [ref=e4380] [cursor=pointer]
+              - row [ref=e4386]:
+                - cell "Yoav Tulpan yoav.tulpan@g2risksolutions.com" [ref=e4387]:
+                  - generic [ref=e4388]:
+                    - generic [ref=e4389]: Yoav Tulpan
+                    - generic [ref=e4390]: yoav.tulpan@g2risksolutions.com
+                - cell "Active" [ref=e4391]
+                - cell "Org Admin" [ref=e4393]
+                - cell [ref=e4396]:
+                  - button [ref=e4397] [cursor=pointer]
+              - row [ref=e4403]:
+                - cell "muralidhar mikkilineni muralidhar.mikkilineni@everc.com" [ref=e4404]:
+                  - generic [ref=e4405]:
+                    - generic [ref=e4406]: muralidhar mikkilineni
+                    - generic [ref=e4407]: muralidhar.mikkilineni@everc.com
+                - cell "Active" [ref=e4408]
+                - cell "Risk Manager - External" [ref=e4410]
+                - cell [ref=e4413]:
+                  - button [ref=e4414] [cursor=pointer]
+              - row [ref=e4420]:
+                - cell "muralidhar.m96@gmail.com muralidhar.m96@gmail.com" [ref=e4421]:
+                  - generic [ref=e4422]:
+                    - generic [ref=e4423]: muralidhar.m96@gmail.com
+                    - generic [ref=e4424]: muralidhar.m96@gmail.com
+                - cell "Active" [ref=e4425]
+                - cell "Risk Analyst - External" [ref=e4427]
+                - cell [ref=e4430]:
+                  - button [ref=e4431] [cursor=pointer]
+              - row [ref=e4437]:
+                - cell "aelita.av@gmail.com aelita.av@gmail.com" [ref=e4438]:
+                  - generic [ref=e4439]:
+                    - generic [ref=e4440]: aelita.av@gmail.com
+                    - generic [ref=e4441]: aelita.av@gmail.com
+                - cell "Active" [ref=e4442]
+                - cell "Risk Manager - Internal" [ref=e4444]
+                - cell [ref=e4447]:
+                  - button [ref=e4448] [cursor=pointer]
+              - row [ref=e4454]:
+                - cell "Mohan Krishnegowda kmohan990@gmail.com" [ref=e4455]:
+                  - generic [ref=e4456]:
+                    - generic [ref=e4457]: Mohan Krishnegowda
+                    - generic [ref=e4458]: kmohan990@gmail.com
+                - cell "Active" [ref=e4459]
+                - cell "Risk Analyst - Internal" [ref=e4461]
+                - cell [ref=e4464]:
+                  - button [ref=e4465] [cursor=pointer]
+              - row [ref=e4471]:
+                - cell "Mohan Krishnegowda mohan.krishnegowda@g2risksolutions.com" [ref=e4472]:
+                  - generic [ref=e4473]:
+                    - generic [ref=e4474]: Mohan Krishnegowda
+                    - generic [ref=e4475]: mohan.krishnegowda@g2risksolutions.com
+                - cell "Active" [ref=e4476]
+                - cell "Org Admin" [ref=e4478]
+                - cell [ref=e4481]:
+                  - button [ref=e4482] [cursor=pointer]
+              - row [ref=e4488]:
+                - cell "ext-risk-manager@example.com ext-risk-manager@example.com" [ref=e4489]:
+                  - generic [ref=e4490]:
+                    - generic [ref=e4491]: ext-risk-manager@example.com
+                    - generic [ref=e4492]: ext-risk-manager@example.com
+                - cell "Active" [ref=e4493]
+                - cell "Risk Manager - External" [ref=e4495]
+                - cell [ref=e4498]:
+                  - button [ref=e4499] [cursor=pointer]
+              - row [ref=e4505]:
+                - cell "shmuel.blitz+prod@g2risksolutions.com shmuel.blitz+prod@g2risksolutions.com" [ref=e4506]:
+                  - generic [ref=e4507]:
+                    - generic [ref=e4508]: shmuel.blitz+prod@g2risksolutions.com
+                    - generic [ref=e4509]: shmuel.blitz+prod@g2risksolutions.com
+                - cell "Active" [ref=e4510]
+                - cell "Org Admin" [ref=e4512]
+                - cell [ref=e4515]:
+                  - button [ref=e4516] [cursor=pointer]
+              - row [ref=e4522]:
+                - cell "Adi Test Gmail adigevag2@gmail.com" [ref=e4523]:
+                  - generic [ref=e4524]:
+                    - generic [ref=e4525]: Adi Test Gmail
+                    - generic [ref=e4526]: adigevag2@gmail.com
+                - cell "Active" [ref=e4527]
+                - cell [ref=e4529]
+                - cell [ref=e4531]:
+                  - button [ref=e4532] [cursor=pointer]
+              - row [ref=e4538]:
+                - cell "Test sergeyk1@everc.com" [ref=e4539]:
+                  - generic [ref=e4540]:
+                    - generic [ref=e4541]: Test
+                    - generic [ref=e4542]: sergeyk1@everc.com
+                - cell "Invited" [ref=e4543]
+                - cell [ref=e4545]
+                - cell [ref=e4547]:
+                  - button [ref=e4548] [cursor=pointer]
+              - row [ref=e4554]:
+                - cell "Jane Doe danafrid89@gmail.com" [ref=e4555]:
+                  - generic [ref=e4556]:
+                    - generic [ref=e4557]: Jane Doe
+                    - generic [ref=e4558]: danafrid89@gmail.com
+                - cell "Invited" [ref=e4559]
+                - cell [ref=e4561]
+                - cell [ref=e4563]:
+                  - button [ref=e4564] [cursor=pointer]
+              - row [ref=e4570]:
+                - cell "ext-risk-analyst@example.com ext-risk-analyst@example.com" [ref=e4571]:
+                  - generic [ref=e4572]:
+                    - generic [ref=e4573]: ext-risk-analyst@example.com
+                    - generic [ref=e4574]: ext-risk-analyst@example.com
+                - cell "Invited" [ref=e4575]
+                - cell "Risk Analyst - External" [ref=e4577]
+                - cell [ref=e4580]:
+                  - button [ref=e4581] [cursor=pointer]
+              - row [ref=e4587]:
+                - cell "NA na@na.com" [ref=e4588]:
+                  - generic [ref=e4589]:
+                    - generic [ref=e4590]: NA
+                    - generic [ref=e4591]: na@na.com
+                - cell "Invited" [ref=e4592]
+                - cell [ref=e4594]
+                - cell [ref=e4596]:
+                  - button [ref=e4597] [cursor=pointer]
+              - row [ref=e4603]:
+                - cell "yair.mayer@g2risksolutions.com yair.mayer@g2risksolutions.com" [ref=e4604]:
+                  - generic [ref=e4605]:
+                    - generic [ref=e4606]: yair.mayer@g2risksolutions.com
+                    - generic [ref=e4607]: yair.mayer@g2risksolutions.com
+                - cell "Invited" [ref=e4608]
+                - cell [ref=e4610]
+                - cell [ref=e4612]:
+                  - button [ref=e4613] [cursor=pointer]
+              - row [ref=e4619]:
+                - cell "ron.cohen@g2risksolutions.com ron.cohen@g2risksolutions.com" [ref=e4620]:
+                  - generic [ref=e4621]:
+                    - generic [ref=e4622]: ron.cohen@g2risksolutions.com
+                    - generic [ref=e4623]: ron.cohen@g2risksolutions.com
+                - cell "Invited" [ref=e4624]
+                - cell [ref=e4626]
+                - cell [ref=e4628]:
+                  - button [ref=e4629] [cursor=pointer]
+              - row [ref=e4635]:
+                - cell "sandrine.lagrange@g2risksolutions.com sandrine.lagrange@g2risksolutions.com" [ref=e4636]:
+                  - generic [ref=e4637]:
+                    - generic [ref=e4638]: sandrine.lagrange@g2risksolutions.com
+                    - generic [ref=e4639]: sandrine.lagrange@g2risksolutions.com
+                - cell "Invited" [ref=e4640]
+                - cell [ref=e4642]
+                - cell [ref=e4644]:
+                  - button [ref=e4645] [cursor=pointer]
+  - dialog [ref=e4652]:
+    - generic [ref=e4654]:
+      - button "Close" [ref=e4655] [cursor=pointer]:
+        - img "close" [ref=e4656]
+      - generic [ref=e4659]: User Profile
+    - generic [ref=e4662]:
+      - generic [ref=e4663]:
+        - generic [ref=e4664]: AG
+        - generic [ref=e4665]:
+          - generic [ref=e4666]:
+            - generic [ref=e4667]: Adi Test Gmail
+            - generic [ref=e4668]: Active
+          - generic [ref=e4669]: adigevag2@gmail.com • Created at Nov 14, 2026
+      - generic [ref=e4670]:
+        - tablist [ref=e4671]:
+          - tab "User Details" [selected] [ref=e4675] [cursor=pointer]
+        - tabpanel "User Details" [ref=e4678]:
+          - generic [ref=e4679]:
+            - generic [ref=e4681]:
+              - generic [ref=e4682]: Full Name
+              - textbox "Full Name" [ref=e4683]: Adi Test Gmail
+            - generic [ref=e4684]:
+              - generic [ref=e4685]: Email Address
+              - textbox "Email Address" [disabled] [ref=e4686]: adigevag2@gmail.com
+          - generic [ref=e4687]:
+            - heading "Tenant-level roles" [level=3] [ref=e4688]
+            - paragraph [ref=e4689]: Select which role to apply to this user on the tenant level. Portfolio-level roles and permissions can be managed inside the portfolio settings.
+            - generic "Tenant-level role" [ref=e4690] [cursor=pointer]:
+              - generic [ref=e4691]:
+                - combobox "Tenant-level role" [expanded] [active] [ref=e4693]:
+                  - listbox [ref=e4731]:
+                    - option "Org Admin Manages users, roles, configuration, API credentials, and tenant-level settings for their tenant" [ref=e4732]:
+                      - generic [ref=e4734]:
+                        - generic [ref=e4735]: Org Admin
+                        - generic [ref=e4736]: Manages users, roles, configuration, API credentials, and tenant-level settings for their tenant
+                - generic:
+                  - generic:
+                    - generic: Choose a role
+                    - generic: Role description will appear here
+          - generic [ref=e4694]:
+            - heading "User’s Portfolios" [level=3] [ref=e4695]
+            - paragraph [ref=e4696]: This area is informative only. Portfolio-level roles and permissions can be managed inside each portfolio’s settings.
+            - generic [ref=e4697]:
+              - img "No portfolios yet" [ref=e4699]
+              - paragraph [ref=e4724]: No portfolios yet
+              - paragraph [ref=e4725]: Assign a portfolio role in portfolio settings to see it here.
+    - generic [ref=e4727]:
+      - button "Cancel" [ref=e4728] [cursor=pointer]
+      - button "Save Changes" [disabled] [ref=e4730]
