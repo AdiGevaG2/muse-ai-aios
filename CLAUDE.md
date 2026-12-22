@@ -75,6 +75,8 @@ log it as an open decision and continue.
 - Never fabricate a metric. Know its definition, population, time range,
   denominator, and limits; keep measured data separate from estimates.
 - Verify before claiming done, fixed, tested, or passed.
+- A claim that something is missing, absent, or not tracked names the check
+  behind it. A partial check supports "not found in X", never "does not exist".
 - Never store credentials anywhere. A blocked path gets one line.
 - Never invent placeholder actors ("the caller"); phrase around the request or
   flag the actor as open.

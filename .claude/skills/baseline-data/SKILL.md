@@ -78,6 +78,10 @@ never create or modify Looker content.
   becomes a PRD target nobody can hit or verify.
 - Verify event and property names against the project before using them. An
   unconfirmed event name is not a fact — flag it and ask.
+- Before saying an event or property is missing, list all events with
+  `active_only=False`. The default shows only events marked active in Lexicon
+  and hides most Atlas events. State what was checked; a narrower search
+  supports "not found in X", not "not tracked".
 - Break funnels down by cohort or platform. Aggregate-only figures hide the
   drop-off these numbers exist to expose.
 - Read-only. Creating dashboards, cohorts, or saved reports is an external write
