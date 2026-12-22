@@ -57,6 +57,18 @@ being built, or planned in the near term.
 - Prototype: required when `outputs/<feature-name>/prototype/` holds a
   prototype. The section holds only the `Open prototype` link. Omit the
   section only when no prototype exists.
+- Screenshots are required whenever a prototype exists, wherever it is saved
+  (PM rule, 2026-12-20). Never skip them. If the browser tool blocks
+  `file://`, serve the folder with `python3 -m http.server` and capture from
+  `http://127.0.0.1`. If capture still fails, stop and tell the PM before
+  handoff.
+- Anything the doc requires that the prototype does not show gets a note
+  directly below the item (or its screenshot): `> **@Dana Fridman, not in the
+  prototype:** <what to add>` (PM rule, 2026-12-20). On Confluence it becomes
+  a note panel per the publish skill.
+- Tooltips: list every tooltip and hover text the prototype shows, with its
+  exact wording, under the item it belongs to (PM rule, 2026-12-20). Find them
+  in the prototype code, not only by hovering.
 - Screenshots: 4-5, captured from the prototype per
   `../_shared/prototype-screenshots.md`: the entry screen, the main action,
   one error, the confirmation, and the empty state if the flow has one. Never
@@ -236,4 +248,11 @@ When a mini PRD is saved to Confluence, render the requirements this way
   indent as the header (`margin-left: 30px`), with typed numbers ("1. ...").
   Confluence cannot indent a real list, so these are paragraphs, not `<ol>`.
 - Bullets inside a step go one level deeper (`margin-left: 60px`, "• ...").
+- A screenshot under an indented step must line up with that step's text.
+  Confluence cannot indent an image, and an inline image renders as a
+  thumbnail. So bake the indent into the image: add a white left margin of
+  30 display pixels (`30 x image width / display width` image pixels), upload
+  it as `<name>-indent.png`, and set the figure width to display width + 30
+  (700 becomes 730), `align-start`. A screenshot under a non-indented heading
+  gets no margin. Check the result in a PDF export before reporting done.
 - Every update sends the full page body, and the page keeps its parent page.
